@@ -11,10 +11,10 @@ h2 { font-size: clamp(28px, 3.4vw, 44px); font-weight: 800; line-height: 1.25; }
 h3 { font-size: clamp(19px, 1.5vw, 22px); font-weight: 700; line-height: 1.4; letter-spacing: -0.025em; }
 p { margin: 0; }
 .lead { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.75; color: var(--t2); }
-.eyebrow { margin-bottom: 18px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); }
+.eyebrow { margin-bottom: 18px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--green); }
 .wrap { width: 100%; max-width: calc(var(--wrap) + var(--gut) * 2); margin: 0 auto; padding: 0 var(--gut); }
 .sr, .hp { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 16px; border-radius: 8px; background: var(--ink); color: #fff; text-decoration: none; }
 .skip:focus { top: 12px; }
-:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
 .ln { display: block; }

@@ -7,7 +7,7 @@ export const direction: {
   purpose: 'brand';
   style: Pick;
   overrides: Pick;
-  palette: Record<'paper' | 'cream' | 'grey' | 'yellow' | 'yellow-deep' | 'blue' | 'ink', Pick>;
+  palette: Record<'paper' | 'cream' | 'yellow' | 'yellow-deep' | 'green' | 'ink', Pick>;
   display: Pick;
   logo: Pick;
   photos: Pick;
@@ -18,14 +18,14 @@ export const direction: {
   purpose: 'brand',
   style: { value: '밝은 국제 교육 브랜드 — 화이트 바탕, 노랑은 버튼·강조 영역에만, 큰 사진, 넓은 여백, 한·영 병기 소제목', basis: '밝고 심플·세련, 화이트+밝은 노랑 중심, 어두운 배경 피함, 여행사·유학원이 아닌 국제 교육 브랜드', from: 'user:2026-12-02 지시' },
   overrides: { value: '영상 배경·박스 금지·11섹션·효과 5개 규칙 적용 안 함', basis: '유저가 화이트 바탕과 여백, 카드형 정보 정리를 원함 — 철칙 6에 따라 유저 지시 우선', from: 'user:2026-12-02 지시' },
+  // 2026-12-03 사장님이 지정한 컬러 팔레트 5색(화이트·옐로우·크림·그린·차콜). 이전 가이드라인 값(#FFE356·Light Grey·명함 파랑 포인트)을 대체한다.
   palette: {
-    paper: { value: '#ffffff', basis: '화이트 중심', from: 'user:2026-12-02 지시' },
-    cream: { value: '#fff8dc', basis: 'Soft Cream — 강조 영역 바탕', from: 'user:2026-12-02 웹사이트 가이드라인 6' },
-    grey: { value: '#f7f8f5', basis: 'Light Grey — 섹션 구분 바탕', from: 'user:2026-12-02 웹사이트 가이드라인 6' },
-    yellow: { value: '#ffe356', basis: '워크북 표지 노랑(밝은 노랑 지시와 일치)', from: 'user:2026-12-02 EQA 자료 — EduQuest_Discovery_Cover.png' },
-    'yellow-deep': { value: '#e5bc2e', basis: '워크북 표지 아래 물결의 진노랑', from: 'user:2026-12-02 EQA 자료 — EduQuest_Discovery_Cover.png' },
-    blue: { value: '#0052a3', basis: '명함 로고 파랑. 보조 색은 최종 로고 확정 전까지 바꾸지 않음(가이드라인 6) — 지금은 로고·영문 소제목·링크에만', from: 'user:2026-12-02 EQA 자료 — EduQuest BC.jpg' },
-    ink: { value: '#263238', basis: 'Charcoal — 제목·본문 글자', from: 'user:2026-12-02 웹사이트 가이드라인 6' },
+    paper: { value: '#ffffff', basis: '화이트 — 기본 배경', from: 'user:2026-12-03 컬러 팔레트 지정' },
+    yellow: { value: '#ffdc40', basis: '옐로우 — 메인 컬러(버튼·강조 영역)', from: 'user:2026-12-03 컬러 팔레트 지정' },
+    cream: { value: '#fff8dc', basis: '크림 — 보조 배경', from: 'user:2026-12-03 컬러 팔레트 지정' },
+    green: { value: '#245844', basis: '그린 — 포인트(영문 소제목·링크·강조)', from: 'user:2026-12-03 컬러 팔레트 지정' },
+    ink: { value: '#263238', basis: '차콜 — 본문', from: 'user:2026-12-03 컬러 팔레트 지정' },
+    'yellow-deep': { value: '#e6bf1a', basis: '옐로우 #FFDC40 을 어둡게 — 흰 바탕 위 작은 글머리표·선택 테두리가 보이도록', from: 'user:2026-12-03 컬러 팔레트 지정' },
   },
   display: { value: 'Pretendard Variable', basis: 'EQA 프로그램 안내서가 나눔고딕 계열 고딕 — 같은 결의 현대 한글 고딕, 한·영 모두 지원(영어 버전 대비)', from: 'user:2026-12-02 EQA 자료 — EQA 프로그램 최종/Document fonts' },
   logo: { value: '명함의 스탬프 글자 EQA + EDUQUEST AUSTRALIA 워드마크(투명 PNG로 추출)', basis: '업체가 실제 쓰는 로고', from: 'user:2026-12-02 EQA 자료 — EduQuest BC.jpg' },

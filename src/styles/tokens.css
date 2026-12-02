@@ -1,12 +1,11 @@
 /* 색·글꼴은 data/direction.ts 와 같아야 한다(direction.test.ts). */
 :root {
-  --paper: #ffffff;        /* 바탕 화이트 — 사용자 지시 */
-  --cream: #fff8dc;        /* Soft Cream — 가이드라인 6 */
-  --grey: #f7f8f5;         /* Light Grey — 가이드라인 6 */
-  --yellow: #ffe356;       /* 워크북 표지 노랑 — 메인 포인트 */
-  --yellow-deep: #e5bc2e;  /* 워크북 표지 물결 아래 진노랑 */
-  --blue: #0052a3;         /* 명함 로고 파랑 */
-  --ink: #263238;          /* Charcoal — 가이드라인 6 */
+  --paper: #ffffff;        /* 화이트 — 기본 배경 */
+  --cream: #fff8dc;        /* 크림 — 보조 배경 */
+  --yellow: #ffdc40;       /* 옐로우 — 메인 컬러 */
+  --yellow-deep: #e6bf1a;  /* 옐로우를 어둡게 — 작은 글머리표·선택 테두리용 */
+  --green: #245844;        /* 그린 — 포인트(영문 소제목·링크·강조) */
+  --ink: #263238;          /* 차콜 — 본문 */
 
   --t1: #263238;
   --t2: #4c5a61;

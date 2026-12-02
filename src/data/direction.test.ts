@@ -27,7 +27,8 @@ describe('direction — 결정마다 근거', () => {
   });
   it('어두운 바탕 금지(유저 지시): 바탕색은 밝다', () => {
     const lum = (hex: string) => { const n = parseInt(hex.slice(1), 16); return (0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255)) / 255; };
-    for (const k of ['paper', 'cream', 'grey', 'yellow'] as const) expect(lum(direction.palette[k].value)).toBeGreaterThan(0.85);
+    for (const k of ['paper', 'cream'] as const) expect(lum(direction.palette[k].value)).toBeGreaterThan(0.9);
+    expect(lum(direction.palette.yellow.value)).toBeGreaterThan(0.8);
   });
 });
 
@@ -36,4 +37,10 @@ it('그림자·그라데이션·알약 모서리를 쓰지 않는다(가이드�
   expect(css).not.toMatch(/box-shadow:\s*0 \d+px \d{2}px/);
   expect(css).not.toMatch(/linear-gradient/);
   expect(css).not.toMatch(/border-radius:\s*999px/);
+});
+
+it('사장님 팔레트 5색 그대로(2026-12-03)', () => {
+  expect(Object.fromEntries(['paper', 'yellow', 'cream', 'green', 'ink'].map((k) => [k, cssVar(k)]))).toEqual({ paper: '#ffffff', yellow: '#ffdc40', cream: '#fff8dc', green: '#245844', ink: '#263238' });
+  const css = readFileSync(new URL('../styles/site.css', import.meta.url), 'utf8');
+  expect(css).not.toMatch(/var\(--(blue|grey)\)/);
 });

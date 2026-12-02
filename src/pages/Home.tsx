@@ -33,7 +33,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec sec--grey" id="programs">
+      <section className="sec sec--cream" id="programs">
         <div className="wrap">
           <Head en={h.programs.en} h={h.programs.h} />
           <div className="progs">
@@ -101,7 +101,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec sec--grey">
+      <section className="sec sec--cream">
         <div className="wrap">
           <Head en={h.samples.en} h={h.samples.h} lead={h.samples.lead} />
           <div className="tsums">
