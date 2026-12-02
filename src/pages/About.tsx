@@ -1,0 +1,44 @@
+import { useT } from '../i18n';
+import { PageHero, Head, Photo, CtaBand } from '../components/Parts';
+import { facts } from '../data/facts';
+
+export function About() {
+  const { t } = useT();
+  const a = t.about;
+  return (
+    <>
+      <PageHero {...a.hero} />
+      <section className="sec">
+        <div className="wrap">
+          <div className="quote rv"><p className="quote__en">{t.brand.tagline}</p><p>{t.brand.taglineKo}</p></div>
+          <Head h={a.mission.h} />
+          <div className="cols3">{a.mission.list.map((m) => <div key={m.h} className="col rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
+        </div>
+      </section>
+      <section className="sec sec--cream">
+        <div className="wrap">
+          <Head h={a.values.h} />
+          <div className="cols4">{a.values.list.map((m, i) => <div key={m.h} className="col rv"><span className="steps__n">{String(i + 1).padStart(2, '0')}</span><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
+        </div>
+      </section>
+      <section className="sec">
+        <div className="wrap split">
+          <div className="split__img rv"><Photo img={a.company.img} /></div>
+          <div>
+            <Head h={a.company.h} lead={a.company.lead} />
+            <dl className="dl rv">{a.company.rows.map((r) => <div key={r.k}><dt>{r.k}</dt><dd>{r.v}</dd></div>)}</dl>
+            <p className="more"><a className="arrow" href={facts.abn.url} target="_blank" rel="noreferrer">{a.company.lookup}</a></p>
+          </div>
+        </div>
+      </section>
+      <section className="sec sec--yellow">
+        <div className="wrap">
+          <Head h={a.perth.h} />
+          <div className="cols3">{a.perth.list.map((m) => <div key={m.h} className="col rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
+          <p className="src">출처: <a href={facts.sunshine.url} target="_blank" rel="noreferrer">Wikipedia — Perth</a></p>
+        </div>
+      </section>
+      <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
+    </>
+  );
+}

@@ -1,30 +1,51 @@
 import { useEffect, useState } from 'react';
-import { useC } from '../lib/i18n';
-import './header.css';
+import { useT, langs } from '../i18n';
 
-// 늘 보이는 투명 헤더: 상호 · 메뉴 5개(대표 지정) · 언어 · 문의. 내리면 짙은 막이 깔림. 폰은 메뉴 띠가 로고 아래(옆으로 밀기).
-export function Header({ route }: { route: string }) {
-  const { c, lang, setLang } = useC();
-  const [solid, setSolid] = useState(false);
+export function Header({ page }: { page: string }) {
+  const { t, lang, setLang } = useT();
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
-    const on = () => setSolid(scrollY > 40);
+    const on = () => setScrolled(scrollY > 8);
     on();
     addEventListener('scroll', on, { passive: true });
     return () => removeEventListener('scroll', on);
   }, []);
+  useEffect(() => { setOpen(false); }, [page]);
+  useEffect(() => {
+    document.documentElement.classList.toggle('menu-open', open);
+    if (!open) return;
+    const k = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    addEventListener('keydown', k);
+    return () => removeEventListener('keydown', k);
+  }, [open]);
+  const cur = (href: string) => href.replace('#/', '') === page;
   return (
-    <header className={`hd${solid ? ' is-solid' : ''}`}>
+    <header className={`hd${scrolled ? ' hd--s' : ''}`}>
+      <a className="skip" href="#main">{t.skip}</a>
       <div className="hd__in wrap">
-        <a className="hd__mark" href="#/">EQ Australia</a>
-        <nav className="hd__nav" aria-label="Menu">
-          {c.nav.map(([l, h]) => <a key={h} href={h} aria-current={route === h || (h !== '#/' && route.startsWith(h + '/')) ? 'page' : undefined}>{l}</a>)}
+        <a className="hd__logo" href="#/" aria-label={`${t.brand.name} 홈`}>
+          <img src="/logo/eqa.png" alt="" width="58" height="36" />
+          <span className="hd__wm"><img src="/logo/wordmark.png" alt={t.brand.name} width="190" height="26" /></span>
+        </a>
+        <nav className="hd__nav" aria-label="주요 메뉴">
+          {t.nav.map((n) => <a key={n.href} href={n.href} aria-current={cur(n.href) ? 'page' : undefined}>{n.label}</a>)}
         </nav>
-        <button className="hd__lang" type="button" onClick={() => setLang(lang === 'en' ? 'ko' : 'en')} lang={lang === 'en' ? 'ko' : 'en'}>{c.langLabel}</button>
-        <a className="hd__cta" href="#/contact">{c.enquire}</a>
+        <div className="hd__end">
+          {langs.length > 1 && <button className="hd__lang" type="button" onClick={() => setLang(lang === 'ko' ? 'en' : 'ko')}>{lang === 'ko' ? 'EN' : '한국어'}</button>}
+          <a className="btn btn--y hd__cta" href={t.ctaHref}>{t.cta}</a>
+          <button className="hd__burger" type="button" aria-expanded={open} aria-controls="mnav" onClick={() => setOpen(!open)}>
+            <span className="sr">{open ? t.close : t.menu}</span><i /><i />
+          </button>
+        </div>
       </div>
-      <nav className="hd__strip" aria-label="Menu">
-        {c.nav.map(([l, h]) => <a key={h} href={h} aria-current={route === h || (h !== '#/' && route.startsWith(h + '/')) ? 'page' : undefined}>{l}</a>)}
-      </nav>
+      <div id="mnav" className={`mnav${open ? ' mnav--o' : ''}`} hidden={!open}>
+        <nav className="wrap" aria-label="모바일 메뉴">
+          <a href="#/" aria-current={page === 'home' ? 'page' : undefined}>홈</a>
+          {t.nav.map((n) => <a key={n.href} href={n.href} aria-current={cur(n.href) ? 'page' : undefined}>{n.label}</a>)}
+          <a className="btn btn--y" href={t.ctaHref}>{t.cta}</a>
+        </nav>
+      </div>
     </header>
   );
 }

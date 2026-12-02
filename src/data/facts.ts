@@ -15,7 +15,7 @@ export const facts = {
   wowhoju: { value: 'WoW Hoju', source: 'ABN Lookup — business name registered 2022-06-07', url: ABRH, asOf: '2026-11-01' },
   beyondperth: { value: 'Beyond Perth', source: 'ABN Lookup — business name registered 2025-07-11', url: ABRH, asOf: '2026-11-01' },
   phone: { value: '+61 416 471 983', source: 'wowhoju.com.au · beyondperth.com.au contact', url: 'https://beyondperth.com.au/', asOf: '2026-11-01' },
-  email: { value: 'info@wowhoju.com.au', source: 'wowhoju.com.au contact', url: 'https://wowhoju.com.au/about-us/', asOf: '2026-11-01' },
+  email: { value: 'info@eqaustralia.com.au', source: 'EduQuest Australia 명함(대표 제공) · 대표 지시 2026-12-02', asOf: '2026-12-02' },
   hiace: { value: 12, source: 'Beyond Perth services — 12-seater Toyota HiAce', url: BP, asOf: '2026-11-01' },
   coaster: { value: 19, source: 'Beyond Perth services — 19-seater Toyota Coaster', url: BP, asOf: '2026-11-01' },
   policy: { value: 'Short-Term School Visits/Study Tours by Overseas Students in Public Schools', source: 'WA Department of Education policy (v1.2, 2018-08-22)', url: POLICY, asOf: '2018-08-22' },

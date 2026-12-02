@@ -1,0 +1,27 @@
+# EduQuest Australia 홈페이지 — 작업 기록
+
+- 주소: https://eqaustralia-gamma.vercel.app (Vercel uni-e36e/eqaustralia) · GitHub unimks/eqaustralia
+- 2026-12-02 전면 리뉴얼(브랜치 redesign-2026-12 → main). 이전 버전(어두운 영상형 v1)은 git 기록에 있음.
+
+## 방향 (근거는 src/data/direction.ts)
+- 사용자 지시: 화이트+밝은 노랑, 밝고 심플·세련, 큰 교육 활동 사진, 넓은 여백, 어두운 배경 금지, 국제 교육 브랜드.
+  → premium-brand-site 고정 규칙(영상 배경·박스 금지·11섹션·효과 5개)은 유저 지시 우선으로 적용 안 함.
+- 색: 워크북 표지 노랑 #ffe356·아이보리 #fcf9ee·글자 #1f2d29, 명함 로고 파랑 #0052a3. 글꼴 Pretendard.
+- 로고: 명함(Desktop/EQA/EQA 파일/EduQuest BC.jpg)에서 투명 PNG로 추출 → public/logo/ (원본 벡터 받으면 교체).
+- 메뉴: perthstudytours.au 처럼 평평한 메뉴 + 상담·견적 버튼 고정. educatingadventures.com 의 Sample itineraries·Get a quote 구조.
+
+## 구조
+- 페이지(해시 주소): #/ · #/about · #/students(#exchange) · #/teachers · #/experiences · #/itineraries/{students|teachers} · #/contact
+- 문구: src/i18n/ko.ts 한 곳. 영어 추가 = 같은 모양으로 en.ts 만들고 src/i18n/index.tsx 의 dict 에 넣기 → 헤더에 언어 버튼 자동 표시. 일정(tours.ts)은 이미 영어본 있음.
+- 사실·수치: src/data/facts.ts, 대표 일정: src/data/tours.ts(제안서 원문, 학교 이름 금지·기관 방문은 "협의").
+- 사진: Desktop/EQA 폴더에서 골라 public/img/e_*.webp. Getty(Unsplash+)는 대표가 구독 확인(2026-12-02). 출처 모르는 웹 이미지·셔터스톡·AI 이미지는 안 씀.
+
+## 문의 폼
+- FormSubmit → info@eqaustralia.com.au (명함 이메일, 대표 지시). info@ 메일함으로 온 "Activate Form" 링크를 한 번 눌러야 수신 시작.
+
+## 대기
+- [ ] info@eqaustralia.com.au FormSubmit 활성화
+- [ ] 실제 프로그램 운영 사진 받으면 교체(특히 학생·교사 활동)
+- [ ] 로고 원본(벡터) 받으면 교체
+- [ ] 영어 버전(en.ts)
+- [ ] 도메인 eqaustralia.com.au 연결 시 index.html 의 noindex 제거

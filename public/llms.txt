@@ -1,8 +1,11 @@
-# EQ Australia
+# EduQuest Australia
+> 서호주 퍼스의 글로벌 교육 프로그램 전문 기업. 한국 초·중·고 학생과 선생님을 위한 학생 스터디 투어, 현지 학교 교류, 교사 해외연수, 교육 체험, 맞춤형 교육 프로그램. Learning Beyond the Classroom.
 
-> Destination management in Perth, Western Australia for overseas schools, education offices, travel agencies, universities and delegations: study tours, school visits, transport, accommodation, Korean–English interpreting and daily on-site coordination. (Unofficial proposal draft by H&H Studio.)
+- 회사 소개: /#/about
+- 학생 스터디 투어(현지 학교 교류 포함): /#/students
+- 교사 연수: /#/teachers
+- 교육 체험: /#/experiences
+- 샘플 일정(초등학생 8일 · 교사 10일): /#/itineraries
+- 상담·견적 문의: /#/contact — info@eqaustralia.com.au · +61 416 471 983
 
-- Operator: Madang Group Pty Ltd, ABN 14 606 553 333 (https://abr.business.gov.au/ABN/View?abn=14606553333)
-- Sister businesses: WoW Hoju (https://wowhoju.com.au/), Beyond Perth charter transport — 12-seat Toyota HiAce, 19-seat Toyota Coaster (https://beyondperth.com.au/services/)
-- WA public school visits: principal approval, comprehensive travel insurance, public liability A$10m–20m, Working With Children Checks, supervisors with students at all times (WA Department of Education policy: https://www.education.wa.edu.au/dl/kkzq2ed)
-- Contact: +61 416 471 983 · info@wowhoju.com.au
+운영: Madang Group Pty Ltd (ABN 14 606 553 333), Perth, Western Australia.
