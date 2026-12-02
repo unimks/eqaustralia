@@ -28,10 +28,11 @@ export const ko = {
 
   home: {
     hero: {
-      eyebrow: 'EduQuest Australia · Perth, Western Australia',
-      en: 'The World Is Your Classroom.',
-      ko: '교실을 넘어, 세상이 배움의 공간이 되다.',
-      lead: '학생과 교사를 위한 서호주 맞춤형 국제 교육 프로그램',
+      eyebrow: 'EDUQUEST AUSTRALIA',
+      en: 'Beyond the Classroom',
+      ko: '교실을 넘어, 세상을 배우다',
+      mottoEn: 'Explore. Discover. Grow.',
+      mottoKo: '탐험하고, 발견하고, 성장하다.',
       primary: '프로그램 살펴보기',
       primaryHref: '/#programs',
       secondary: '상담·견적 문의',

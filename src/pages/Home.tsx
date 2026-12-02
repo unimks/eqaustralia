@@ -9,10 +9,10 @@ export function Home() {
     <>
       <section className="hero">
         <div className="wrap">
-          <div className="hero__txt">
+          <div className="hero__txt hero__txt--c">
             <p className="eyebrow">{h.hero.eyebrow}</p>
             <h1><span className="hero__en" lang="en">{h.hero.en}</span><span className="hero__ko">{h.hero.ko}</span></h1>
-            <p className="lead">{h.hero.lead}</p>
+            <p className="hero__motto"><span lang="en">{h.hero.mottoEn}</span><span>{h.hero.mottoKo}</span></p>
             <p className="hero__btns">
               <a className="btn btn--y" href={h.hero.primaryHref}>{h.hero.primary}</a>
               <a className="btn btn--line" href={t.ctaHref}>{h.hero.secondary}</a>
