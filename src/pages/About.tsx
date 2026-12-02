@@ -22,6 +22,14 @@ export function About() {
         </div>
       </section>
       <section className="sec">
+        <div className="wrap">
+          <Head h={a.perth.h} />
+          <div className="cols3">{a.perth.list.map((m) => <div key={m.h} className="col rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
+          <p className="src">출처: <a href={facts.sunshine.url} target="_blank" rel="noreferrer">Wikipedia — Perth</a></p>
+        </div>
+      </section>
+      <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
+      <section className="sec" id="company">
         <div className="wrap split">
           <div className="split__img rv"><Photo img={a.company.img} /></div>
           <div>
@@ -31,14 +39,6 @@ export function About() {
           </div>
         </div>
       </section>
-      <section className="sec sec--yellow">
-        <div className="wrap">
-          <Head h={a.perth.h} />
-          <div className="cols3">{a.perth.list.map((m) => <div key={m.h} className="col rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
-          <p className="src">출처: <a href={facts.sunshine.url} target="_blank" rel="noreferrer">Wikipedia — Perth</a></p>
-        </div>
-      </section>
-      <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
     </>
   );
 }
