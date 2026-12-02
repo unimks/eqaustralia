@@ -9,9 +9,10 @@ export function Photo({ img, className = '', eager = false, sizes = '(max-width:
   );
 }
 
-export function Head({ h, lead, center = false, children }: { h: string; lead?: string; center?: boolean; children?: ReactNode }) {
+export function Head({ en, h, lead, center = false, children }: { en?: string; h: string; lead?: string; center?: boolean; children?: ReactNode }) {
   return (
     <div className={`head rv${center ? ' head--c' : ''}`}>
+      {en && <p className="en" lang="en">{en}</p>}
       <h2>{h}</h2>
       {lead && <p className="lead">{lead}</p>}
       {children}
@@ -34,11 +35,11 @@ export function PageHero({ eyebrow, h, lead, img }: { eyebrow: string; h: string
   );
 }
 
-export function CtaBand({ h, d, btn, href }: { h: string; d: string; btn: string; href: string }) {
+export function CtaBand({ en = 'Request a Proposal', h, d, btn, href }: { en?: string; h: string; d: string; btn: string; href: string }) {
   return (
     <section className="ctab">
       <div className="wrap ctab__in rv">
-        <div><h2>{h}</h2><p>{d}</p></div>
+        <div><p className="en" lang="en">{en}</p><h2>{h}</h2><p>{d}</p></div>
         <a className="btn btn--dark" href={href}>{btn}</a>
       </div>
     </section>

@@ -26,7 +26,7 @@ export default function App() {
 
   useEffect(() => { document.documentElement.lang = lang; }, [lang]);
   useEffect(() => {
-    const label = t.nav.find((n) => n.href === `#/${page}`)?.label ?? (page === 'contact' ? t.cta : '');
+    const label = t.nav.find((n) => n.href === `/${page}`)?.label ?? (page === 'contact' ? t.cta : '');
     document.title = label ? `${label} — ${t.brand.name}` : t.meta.title;
     if (route.anchor) requestAnimationFrame(() => document.getElementById(route.anchor)?.scrollIntoView());
     else window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });

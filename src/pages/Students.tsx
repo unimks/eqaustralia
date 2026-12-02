@@ -34,7 +34,7 @@ export function Students() {
       <section className="sec sec--yellow">
         <div className="wrap">
           <Head h={s.sample.h} />
-          <div className="tsums tsums--one"><TourSummary tour={tour} href="#/itineraries/students" label={s.sample.link} /></div>
+          <div className="tsums tsums--one"><TourSummary tour={tour} href="/itineraries/students" label={s.sample.link} /></div>
         </div>
       </section>
       <section className="sec">

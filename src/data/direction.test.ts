@@ -22,11 +22,18 @@ describe('direction — 결정마다 근거', () => {
     expect(cssVar('display')?.split(',')[0].replace(/['"]/g, '').toLowerCase()).toBe(direction.display.value.toLowerCase());
   });
   it('스타일·로고·사진·구조·효과 근거', () => {
-    for (const k of ['style', 'overrides', 'logo', 'photos', 'structure'] as const) filled(direction[k], k);
+    for (const k of ['style', 'overrides', 'logo', 'photos', 'structure', 'shape'] as const) filled(direction[k], k);
     direction.effects.forEach((e, i) => filled(e, `effects.${i}`));
   });
   it('어두운 바탕 금지(유저 지시): 바탕색은 밝다', () => {
     const lum = (hex: string) => { const n = parseInt(hex.slice(1), 16); return (0.2126 * (n >> 16) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255)) / 255; };
-    for (const k of ['paper', 'cream', 'yellow'] as const) expect(lum(direction.palette[k].value)).toBeGreaterThan(0.85);
+    for (const k of ['paper', 'cream', 'grey', 'yellow'] as const) expect(lum(direction.palette[k].value)).toBeGreaterThan(0.85);
   });
+});
+
+it('그림자·그라데이션·알약 모서리를 쓰지 않는다(가이드라인 5)', () => {
+  const css = readFileSync(new URL('../styles/site.css', import.meta.url), 'utf8') + tokens;
+  expect(css).not.toMatch(/box-shadow:\s*0 \d+px \d{2}px/);
+  expect(css).not.toMatch(/linear-gradient/);
+  expect(css).not.toMatch(/border-radius:\s*999px/);
 });

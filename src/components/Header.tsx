@@ -19,12 +19,12 @@ export function Header({ page }: { page: string }) {
     addEventListener('keydown', k);
     return () => removeEventListener('keydown', k);
   }, [open]);
-  const cur = (href: string) => href.replace('#/', '') === page;
+  const cur = (href: string) => href.replace('/', '') === page;
   return (
     <header className={`hd${scrolled ? ' hd--s' : ''}`}>
       <a className="skip" href="#main">{t.skip}</a>
       <div className="hd__in wrap">
-        <a className="hd__logo" href="#/" aria-label={`${t.brand.name} 홈`}>
+        <a className="hd__logo" href="/" aria-label={`${t.brand.name} 홈`}>
           <img src="/logo/eqa.png" alt="" width="58" height="36" />
           <span className="hd__wm"><img src="/logo/wordmark.png" alt={t.brand.name} width="190" height="26" /></span>
         </a>
@@ -41,7 +41,6 @@ export function Header({ page }: { page: string }) {
       </div>
       <div id="mnav" className={`mnav${open ? ' mnav--o' : ''}`} hidden={!open}>
         <nav className="wrap" aria-label="모바일 메뉴">
-          <a href="#/" aria-current={page === 'home' ? 'page' : undefined}>홈</a>
           {t.nav.map((n) => <a key={n.href} href={n.href} aria-current={cur(n.href) ? 'page' : undefined}>{n.label}</a>)}
           <a className="btn btn--y" href={t.ctaHref}>{t.cta}</a>
         </nav>

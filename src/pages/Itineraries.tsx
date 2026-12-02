@@ -14,7 +14,7 @@ export function Itineraries({ which }: { which: string }) {
         <div className="wrap">
           <div className="tabs" role="tablist" aria-label={s.hero.eyebrow}>
             {(['students', 'teachers'] as const).map((k) => (
-              <a key={k} role="tab" aria-selected={k === key} href={`#/itineraries/${k}`} className={k === key ? 'on' : ''}>{s.tabs[k]}</a>
+              <a key={k} role="tab" aria-selected={k === key} href={`/itineraries/${k}`} className={k === key ? 'on' : ''}>{s.tabs[k]}</a>
             ))}
           </div>
           <div className="itihead rv">
