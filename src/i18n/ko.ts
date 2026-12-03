@@ -133,6 +133,17 @@ export const ko = {
       ],
       custom: { h: '맞춤형 국제 교육 프로그램', d: '방문 목적, 학년, 인원, 기간, 예산에 맞춰 일정을 처음부터 함께 짭니다.', link: '맞춤 상담 요청하기' },
     },
+    places: {
+      en: 'Our Destinations',
+      h: '배움이 시작되는 곳',
+      lead: '호주와 서호주의 특별한 교육 환경을 만나보세요.',
+      more: '자세히 보기',
+      list: [
+        { en: 'Australia', h: '호주 소개', href: '/destinations', img: img('e_whale'), alt: '서호주 바다에서 뛰어오르는 혹등고래' },
+        { en: 'Western Australia', h: '서호주 소개', href: '/destinations', img: img('e_pinnacles'), alt: '피너클스 사막의 석회암 기둥' },
+        { en: 'Perth', h: '왜 퍼스인가?', href: '/destinations', img: img('e_skyline'), alt: '킹스파크에서 본 퍼스 도심' },
+      ],
+    },
     themes: {
       en: 'Learning Experiences',
       h: '서호주가 교실이 됩니다',

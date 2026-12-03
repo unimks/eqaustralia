@@ -128,6 +128,17 @@ export const en: Site = {
       ],
       custom: { h: 'Tailored international education programmes', d: 'We build the itinerary with you from scratch, around your purpose, year level, group size, length and budget.', link: 'Ask for a tailored programme' },
     },
+    places: {
+      en: 'Our Destinations',
+      h: 'Where learning begins',
+      lead: 'Discover the learning environments of Australia and Western Australia.',
+      more: 'Learn more',
+      list: [
+        { en: 'Australia', h: 'About Australia', href: '/destinations', img: img('e_whale'), alt: 'A humpback whale breaching off Western Australia' },
+        { en: 'Western Australia', h: 'About Western Australia', href: '/destinations', img: img('e_pinnacles'), alt: 'Limestone pillars in the Pinnacles Desert' },
+        { en: 'Perth', h: 'Why Perth?', href: '/destinations', img: img('e_skyline'), alt: 'The Perth CBD seen from Kings Park' },
+      ],
+    },
     themes: {
       en: 'Learning Experiences',
       h: 'Western Australia becomes the classroom',
