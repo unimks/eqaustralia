@@ -14,6 +14,7 @@ export const ko = {
   },
   brand: { name: 'EduQuest Australia', short: 'EQA', tagline: 'Learning Beyond the Classroom', taglineKo: '교실 밖에서 배우다' },
   nav: [
+    { label: 'Home', href: '/' },
     { label: '회사 소개', href: '/about' },
     { label: '호주 알아보기', href: '/destinations' },
     { label: '학생 스터디 투어', href: '/students' },

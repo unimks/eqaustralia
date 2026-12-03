@@ -10,6 +10,7 @@ export const en: Site = {
   },
   brand: { name: 'EduQuest Australia', short: 'EQA', tagline: 'Learning Beyond the Classroom', taglineKo: 'Learning beyond the classroom' },
   nav: [
+    { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
     { label: 'Discover Australia', href: '/destinations' },
     { label: 'Study Tours', href: '/students' },

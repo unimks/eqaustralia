@@ -19,7 +19,7 @@ export function Header({ page }: { page: string }) {
     addEventListener('keydown', k);
     return () => removeEventListener('keydown', k);
   }, [open]);
-  const cur = (href: string) => href.replace('/', '') === page;
+  const cur = (href: string) => (href === '/' ? 'home' : href.replace('/', '')) === page;
   const langSwitch = langs.length > 1 && (
     <div className="lsw" role="group" aria-label="Language / 언어">
       {langs.map((l) => (

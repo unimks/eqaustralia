@@ -7,7 +7,7 @@ export function Home() {
   const h = t.home;
   return (
     <>
-      <section className="toppanel hero">
+      <section className="toppanel hero hero--home">
         <div className="wrap">
           <Photo img={h.hero.img} eager className="hero__img" sizes="100vw" />
           <div className="hero__txt hero__txt--c">
