@@ -1,0 +1,340 @@
+// English copy — same shape as ko.ts (type Site). Facts and figures follow ko.ts / data/facts.ts; nothing new is claimed here.
+import type { Site } from './ko';
+
+const img = (k: string) => `/img/${k}`;
+
+export const en: Site = {
+  meta: {
+    title: 'EduQuest Australia — Global education programmes in Western Australia',
+    desc: 'Study tours, local school exchange, teacher professional learning, educational experiences and tailored programmes in Western Australia for Korean schools.',
+  },
+  brand: { name: 'EduQuest Australia', short: 'EQA', tagline: 'Learning Beyond the Classroom', taglineKo: 'Learning beyond the classroom' },
+  nav: [
+    { label: 'About', href: '/about' },
+    { label: 'Study Tours', href: '/students' },
+    { label: 'Teachers', href: '/teachers' },
+    { label: 'Experiences', href: '/experiences' },
+    { label: 'Itineraries', href: '/itineraries' },
+  ],
+  cta: 'Enquire',
+  ctaHref: '/contact',
+  menu: 'Menu',
+  close: 'Close',
+  skip: 'Skip to content',
+
+  home: {
+    hero: {
+      eyebrow: 'EDUQUEST AUSTRALIA',
+      en: 'Learn from the world',
+      ko: 'Beyond the Classroom',
+      mottoEn: 'Explore. Discover. Grow.',
+      mottoKo: 'Programmes designed and run in Perth, Western Australia.',
+      primary: 'Explore programmes',
+      primaryHref: '/#programs',
+      secondary: 'Request a proposal',
+      img: { src: img('e_dunes'), alt: 'Students sitting in a circle among coastal dunes, listening to a teacher (staged image)' },
+    },
+    australia: {
+      en: 'Why Australia?',
+      h: 'Why Australia?',
+      sub: 'A place to experience diversity and learn about a wider world',
+      intro: [
+        'Australia is a nation that spans an entire continent in the Southern Hemisphere, with vast natural landscapes, unique ecosystems, a multicultural society and a modern education system.',
+        'Rainforests and coral reefs, deserts and grasslands, beautiful coastlines, modern cities and a wide range of education and research institutions sit side by side — rich resources for linking many subjects to real experience.',
+        'In a new environment, students observe nature and society first-hand, talk with people from many cultural backgrounds, and extend what they have learned in class.',
+      ],
+      list: [
+        { h: 'Nature & Biodiversity', en: 'Nature & Biodiversity', img: img('e_whale'), alt: 'A humpback whale breaching off Western Australia', d: [
+          'Long geographic isolation gave Australia its own ecosystems — home to kangaroos, koalas, quokkas and native plants found naturally nowhere else.',
+          'Different climates and landscapes make excellent field learning about adaptation and evolution, how ecosystems interact, climate change and conservation.',
+        ] },
+        { h: 'History & Cultural Heritage', en: 'History & Cultural Heritage', img: img('e_boab'), alt: 'The boab tree in Kings Park', d: [
+          'The cultures and histories of Aboriginal and Torres Strait Islander peoples, continuing for tens of thousands of years, are alive in Australia today.',
+          'Traditional ways of seeing the land, knowledge passed down through generations, art and community offer a new perspective on the relationship between people and nature.',
+          'European colonisation, the social change that followed, and the modern society shaped by migrants from many countries are also important topics for understanding history and society.',
+        ] },
+        { h: 'Education & Innovation', en: 'Education & Innovation', img: img('e_campus'), alt: 'Students studying on a university lawn', d: [
+          'Australian education values independent thinking, inquiry, communication, collaboration and problem solving.',
+          'Universities and research institutes work across medicine, life sciences, astronomy, environmental science, renewable energy and artificial intelligence.',
+          'Through local institutions and science centres, students see how academic knowledge is used in society and industry, and broaden their view of future pathways.',
+        ] },
+        { h: 'Multicultural Society & Global Communication', en: 'Multicultural Society & Global Communication', img: img('e_jump'), alt: 'Students from different backgrounds jumping together in the street', d: [
+          'Australia is a multicultural country where people of many languages, faiths and cultural backgrounds live together.',
+          'Experiencing different ways of life and values helps students understand and respect cultural difference and grow as members of a global community.',
+          'Using English in everyday situations builds the confidence to express ideas and connect with others.',
+        ] },
+        { h: 'Australian Lifestyle', en: 'Australian Lifestyle', img: img('e_cottesloe'), alt: 'Cottesloe Beach, Perth', d: [
+          'Life close to nature, outdoor activity, sport and community are defining features of Australian society.',
+          'Seeing how Australians spend time in parks and on beaches, enjoy food from many cultures and take part in community life, students experience the diversity of everyday life and the value of community.',
+        ] },
+      ],
+      outro: 'An educational journey to Australia is more than a visit to a new country — it is a learning process that widens how students understand the world and what they believe they can do.',
+    },
+    aboutUs: {
+      en: 'About Us',
+      h: 'Connecting Korea and Australia through education.',
+      d: 'EduQuest Australia is an international education programme company based in Perth, Western Australia. We use the schools, institutions, nature and culture of Western Australia as places of learning, and design and run programmes for Korean students and teachers.',
+      link: 'About EduQuest',
+    },
+    philosophy: {
+      en: 'Our Philosophy',
+      list: [
+        { icon: 'compass', en: 'Explore', h: 'Go and see for yourself' },
+        { icon: 'bulb', en: 'Discover', h: 'Ask and find out' },
+        { icon: 'sprout', en: 'Grow', h: 'Take it back to class' },
+      ],
+    },
+    vision: { en: 'Our Vision', h: 'Connecting Through Education', ko: 'Linking Korea and Australia through education' },
+    mission: { en: 'Our Mission', h: 'Learning Through Experience', ko: 'We learn by doing' },
+    whatWeDo: {
+      en: 'What We Do',
+      list: [
+        { en: 'School Exchange', h: 'Local school exchange', href: '/students#exchange', img: img('e_hands'), alt: 'Students raising their hands in an Australian classroom' },
+        { en: 'Study Tours', h: 'Student study tours', href: '/students', img: img('e_globe'), alt: 'Students looking at a globe together' },
+        { en: 'Teacher Development', h: 'Teacher professional learning', href: '/teachers', img: img('e_teacher'), alt: 'A teacher in front of a blackboard' },
+      ],
+    },
+    about: {
+      en: 'About EduQuest',
+      h: 'International education designed and run in Western Australia',
+      d: 'EduQuest Australia is an international education programme company based in Perth, Western Australia.',
+      list: [
+        { h: 'Local expertise', d: 'Our Perth team handles everything from school and institution liaison to transport, accommodation and meals.' },
+        { h: 'Educational philosophy', d: 'Depth over volume. We measure a programme by what students learn and remember, not by how many places they visit.' },
+        { h: 'Tailored design', d: 'We start from the learning goals set by the school, then fit the itinerary to the group, length and budget.' },
+      ],
+      link: 'About EduQuest',
+      img: { src: img('e_hero'), alt: 'Students running together on a school lawn' },
+    },
+    programs: {
+      en: 'Our Programs',
+      h: 'Two core programmes',
+      list: [
+        {
+          en: 'Study Tours', h: 'Student study tours',
+          d: 'Primary and secondary programmes that bring together Australian school life, exchange with local students, and nature, science and culture field learning.',
+          inc: ['Primary study tours', 'Secondary study tours', 'Local school exchange', 'Tailored study tours'],
+          href: '/students', link: 'See study tours',
+          img: { src: img('e_hands'), alt: 'Students raising their hands in class' },
+        },
+        {
+          en: 'Professional Learning', h: 'Teacher and institution programmes',
+          d: 'School visits, exchange with local teachers and visits to universities and education institutions, to find new perspectives and apply them in Korean classrooms.',
+          inc: ['Teacher study programmes', 'Programmes for education offices and institutions', 'School visits and teacher exchange'],
+          href: '/teachers', link: 'See teacher programmes',
+          img: { src: img('e_teacher'), alt: 'A teacher in front of a blackboard' },
+        },
+      ],
+      custom: { h: 'Tailored international education programmes', d: 'We build the itinerary with you from scratch, around your purpose, year level, group size, length and budget.', link: 'Ask for a tailored programme' },
+    },
+    themes: {
+      en: 'Learning Experiences',
+      h: 'Western Australia becomes the classroom',
+      lead: 'Choose experiences from six areas linked to the curriculum.',
+      list: [
+        { en: 'School Life & Living English', h: 'School life and everyday English', img: img('e_hall'), alt: 'Students walking down a corridor to class' },
+        { en: 'STEM & Innovation', h: 'Science and technology', img: img('e_globe'), alt: 'Students looking at a globe together' },
+        { en: 'Nature & Wildlife', h: 'Nature and wildlife', img: img('e_quokka'), alt: 'A quokka on Rottnest Island' },
+        { en: 'History & Culture', h: 'History and culture', img: img('e_boatshed'), alt: 'The Blue Boat House on the Swan River, Perth' },
+        { en: 'Sustainability', h: 'Environment and sustainability', img: img('e_treetop'), alt: 'The treetop walkway above the Kings Park bushland' },
+        { en: 'Leadership & Teamwork', h: 'Leadership and teamwork', img: img('e_lookdown'), alt: 'Students in a circle looking down at the camera' },
+      ],
+      link: 'See all experiences',
+    },
+    approach: {
+      en: 'Our Learning Approach',
+      h: 'From seeing to learning',
+      lead: 'Our programmes go beyond visiting places: students observe, ask questions, reflect on the experience and apply what they have learned.',
+      list: [
+        { en: 'Observe', h: 'Observe', d: 'See and listen on site, and notice what is different.' },
+        { en: 'Question', h: 'Question', d: 'Ask local people directly about what makes you wonder "why?".' },
+        { en: 'Reflect', h: 'Reflect', d: 'Look back on each day by writing in the EQA workbook.' },
+        { en: 'Apply', h: 'Apply', d: 'Turn what you learned into presentations, projects and practice in your own classroom.' },
+      ],
+    },
+    why: {
+      en: 'Why EduQuest?',
+      h: 'Why schools work with EduQuest',
+      list: [
+        { en: 'Local Expertise', h: 'Western Australian expertise', d: 'Our Perth team liaises with local schools and institutions and looks after transport, accommodation and meals directly.' },
+        { en: 'Educational Focus', h: 'Designed around learning goals', d: 'Programmes start from the school’s learning goals, not from a sightseeing schedule.' },
+        { en: 'Student Welfare', h: 'Student safety and local support', d: 'We check the WA Department of Education study tour requirements with you before departure, and a coordinator stays with the group in Perth.' },
+        { en: 'Tailored Programs', h: 'Programmes for each school', d: 'We build the itinerary with you around year level, group size, length and budget.' },
+      ],
+      img: { src: img('e_circle'), alt: 'Students sitting in a circle talking with a teacher' },
+    },
+    samples: {
+      en: 'Sample Itineraries',
+      h: 'Sample itineraries',
+      lead: 'Representative itineraries built from real proposals. We rebuild them around your goals and dates.',
+      link: 'See the itinerary',
+    },
+    final: {
+      en: 'Request a Proposal',
+      h: 'Let’s design a programme for your school',
+      d: 'Tell us your learning goals and the year level, group size and timing, and we will send a first itinerary and quote.',
+      btn: 'Request a proposal',
+    },
+  },
+
+  forSchools: {
+    process: {
+      h: 'From first enquiry to return home',
+      list: [
+        { h: 'Enquiry', d: 'We listen to your group, numbers, timing and learning goals.' },
+        { h: 'Programme design', d: 'We build the itinerary from places and activities that fit your goals.' },
+        { h: 'Proposal and quote', d: 'A day-by-day itinerary and costs for the school to review.' },
+        { h: 'Preparation', d: 'School and institution liaison, bookings, insurance and paperwork.' },
+        { h: 'In Perth', d: 'A coordinator is with the group from arrival to departure.' },
+        { h: 'Wrap-up', d: 'We pass activity records and outcomes to the lead teacher.' },
+      ],
+    },
+    safety: {
+      h: 'So schools can feel confident',
+      lead: 'The WA Department of Education sets the following conditions for overseas study tours visiting public schools. We prepare each one with you before departure.',
+      list: ['Principal approval at each school visited', 'Comprehensive travel insurance for every student', 'Public liability insurance of A$10m–20m per claim', 'Working With Children Check for people working with children', 'Supervisors with students at all times'],
+      img: { src: img('e_coaster'), alt: 'A 19-seat Toyota Coaster from sister business Beyond Perth' },
+      cap: '19-seat vehicle from sister business Beyond Perth',
+    },
+  },
+  about: {
+    banner: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD', en: 'Beyond the Classroom', h: 'Beyond the classroom, into a wider world' },
+    intro: {
+      lead: 'Learning does not only happen in the classroom.',
+      list: [
+        'New surroundings, meeting other cultures, and discovering things by seeing and asking first-hand give students a different kind of learning.',
+        'EduQuest Australia (EQA) is an educational travel and international education exchange company based in Perth, Australia. We design and run programmes that connect students, teachers, schools and institutions in Korea and Australia.',
+        'We draw on Western Australia’s natural environment, education infrastructure, cultural diversity and science and research resources to help classroom learning reach into the real world.',
+        'Not a trip to new places, but programmes where students learn through experience, discover through questions and grow through communication.',
+      ],
+    },
+    mission: {
+      h: 'What we do',
+      list: [
+        { h: 'Start from learning goals', d: 'Programmes begin with the goals set by the school or institution, not a sightseeing schedule.' },
+        { h: 'Run locally', d: 'Our Perth team handles school and institution liaison, transport, accommodation, meals and interpreting.' },
+        { h: 'Learning on record', d: 'Student and teacher workbooks turn each day’s experience into thinking and practice.' },
+      ],
+    },
+    values: {
+      h: 'What we stand by',
+      list: [
+        { h: 'Safety', d: 'We check the WA Department of Education overseas study tour conditions, insurance and supervision requirements with you before departure.' },
+        { h: 'Accuracy', d: 'We never call a visit confirmed until it is. School and institution visits are arranged through consultation.' },
+        { h: 'Respect', d: 'We prepare students to engage respectfully with different school cultures and ways of life.' },
+        { h: 'Depth', d: 'Rather than seeing a lot, we make time to look closely and think in one place.' },
+      ],
+    },
+    company: {
+      h: 'Operating company',
+      lead: 'EduQuest Australia is a registered business name of Perth company Madang Group Pty Ltd, which also runs Korean-language WA tours WoW Hoju and charter transport Beyond Perth.',
+      rows: [
+        { k: 'Company', v: 'Madang Group Pty Ltd' },
+        { k: 'ABN', v: '14 606 553 333' },
+        { k: 'Business names', v: 'EduQuest Australia · WoW Hoju · Beyond Perth' },
+        { k: 'Vehicles', v: 'Beyond Perth — 12-seat Toyota HiAce, 19-seat Toyota Coaster' },
+      ],
+      lookup: 'Check on ABN Lookup',
+      img: { src: img('e_skyline'), alt: 'The Perth CBD seen from Kings Park' },
+    },
+    perth: {
+      h: 'Why Perth, Western Australia?',
+      list: [
+        { h: 'One hour from Korea', d: 'Perth is UTC+8, one hour behind Seoul, so there is little jet lag.' },
+        { h: 'Sunny weather', d: 'About 3,200 hours of sunshine a year — well suited to programmes with lots of outdoor learning.' },
+        { h: 'City and nature close together', d: 'Universities and museums, river and Indian Ocean, islands and desert are all within a day’s reach.' },
+      ],
+    },
+  },
+
+  students: {
+    hero: { eyebrow: 'Student Study Tours', h: ['A day of learning', 'with Australian friends'], lead: 'A programme where Korean primary and secondary students join classes at Western Australian schools and explore nature, science and culture on site.', img: { src: img('e_globe'), alt: 'Students looking at a globe together' } },
+    gains: { h: 'What students take home' },
+    exchange: {
+      h: 'Local school exchange',
+      lead: 'Not a trip, but living a day of Australian school life together. The format and length of exchange are agreed with each school.',
+      list: [
+        { h: 'Join regular classes', d: 'Attend lessons and activities in the same classroom as Australian students.' },
+        { h: 'Buddy matching', d: 'Spend breaks, lunch and school life with a local student buddy.' },
+        { h: 'Joint projects', d: 'Learn and present together through museum missions, team tasks and presentations.' },
+        { h: 'School camp', d: 'Take on outdoor camps and team missions with local students.' },
+      ],
+      note: 'Western Australian public schools accept visits from half a day up to four weeks, with each principal’s approval.',
+      img: { src: img('e_hands'), alt: 'Students raising their hands in class' },
+    },
+    levels: {
+      h: 'Shaped for each year level',
+      list: [
+        { h: 'Primary', d: 'A day at an Australian school, wildlife and nature observation, hands-on science — with plenty of rest time.' },
+        { h: 'Middle school', d: 'More buddy exchange and joint projects, science and environment inquiry, and English presentations.' },
+        { h: 'High school', d: 'Class participation plus university campus visits, career exploration and an inquiry report.' },
+      ],
+    },
+    sample: { h: 'Sample itinerary: primary, 8 days', link: 'See the full 8-day itinerary' },
+  },
+
+  teachers: {
+    hero: { eyebrow: 'Teacher Professional Learning', h: ['Experience Australia,', 'rethink education'], lead: 'A professional learning programme where Korean teachers experience Western Australian schools, universities, institutions, nature, science and culture first-hand.', img: { src: img('e_teacher'), alt: 'A teacher in front of a blackboard' } },
+    axes: { h: 'Four pillars of the programme' },
+    includes: {
+      h: 'What the programme includes',
+      list: [
+        { h: 'Lesson observation and matched teaching', d: 'Observe Australian primary lessons, then lead a lesson yourself.' },
+        { h: 'Teacher round tables', d: 'Discuss student guidance, wellbeing, AI in teaching and inclusive education with local teachers.' },
+        { h: 'University and institution visits', d: 'See teacher education and the role of education support bodies. Visits are arranged with each institution.' },
+        { h: 'Action plan', d: 'On the last day, choose one idea to apply at your school and turn it into a plan.' },
+      ],
+      img: { src: img('e_library'), alt: 'A student studying in a library' },
+    },
+    who: { h: 'A good fit for', list: ['Education office overseas teacher programmes', 'School-based teacher groups', 'Subject research groups and teacher clubs', 'Visiting delegations of education officials'] },
+    sample: { h: 'Sample itinerary: teachers, 10 days', link: 'See the full 10-day itinerary', pdf: 'Programme guide (PDF)' },
+  },
+
+  experiences: {
+    hero: { eyebrow: 'Educational Experiences', h: ['All of Western Australia', 'becomes the classroom'], lead: 'We choose places by curriculum-linked themes, and turn experiences into learning with activities before and after each visit.', img: { src: img('e_bikes'), alt: 'Students cycling around the island' } },
+    list: [
+      { h: 'Nature & ecology', d: 'On Rottnest Island, a natural classroom, observe quokkas and coastal ecosystems and learn how people and wildlife live together.', places: ['Rottnest Island', 'Wildlife park', 'Kings Park botanic garden'], subject: 'Science · Environment', img: img('e_quokka') },
+      { h: 'Earth & space', d: 'Meet deep time among the limestone pillars of the Pinnacles, and the Southern Cross and Milky Way under dark skies.', places: ['The Pinnacles', 'Perth Observatory'], subject: 'Earth science', img: img('e_stars') },
+      { h: 'Science inquiry', d: 'Touch, experiment and ask "why?" at hands-on science centres and museums.', places: ['Scitech', 'WA Museum Boola Bardip'], subject: 'Science · Inquiry', img: img('e_kids') },
+      { h: 'Sea & history', d: 'In the port city of Fremantle, explore how the sea shaped Western Australian history and life. Whale watching is possible in season.', places: ['Fremantle', 'WA Maritime Museum', 'Whale watching (seasonal)'], subject: 'History · Society', img: img('e_whale') },
+      { h: 'Culture & diversity', d: 'Learn about Aboriginal culture and connection to Country, migration and multicultural society, and Korea–Australia ties through the Korean War memorial.', places: ['Kings Park', 'WA Museum Boola Bardip'], subject: 'Society · Global citizenship', img: img('e_boab') },
+      { h: 'City & careers', d: 'Walk a university campus, talk with university students, and picture study, work and city life in Western Australia.', places: ['University campus (by arrangement)', 'Perth city'], subject: 'Careers', img: img('e_campus') },
+    ],
+    workbook: { h: 'EQA Workbook', d: 'See, listen, feel, think, record. A workbook with observation points and questions for each place, for short writing, drawings and new English expressions.' },
+    note: 'Places may change with the season, operating schedules and arrangements with each institution.',
+  },
+
+  itineraries: {
+    hero: { eyebrow: 'Sample Itineraries', h: ['Every day', 'leads to learning'], lead: 'Representative itineraries built from real proposals. We rebuild them around your goals, year level and length.' },
+    tabs: { students: 'Primary, 8 days', teachers: 'Teachers, 10 days' },
+    plan: 'Plan',
+    point: 'Learning focus',
+    custom: { h: 'Length and group can change', d: 'From short 3–5 day programmes to two weeks or more, for secondary students and institution groups.', btn: 'Ask for a tailored itinerary' },
+  },
+
+  contact: {
+    hero: { eyebrow: 'Enquiries & Quotes', h: ['What kind of programme', 'do you need?'], lead: 'Leave the details below and we will email a first itinerary and quote within business days.' },
+    f: {
+      org: 'School / organisation', name: 'Contact name', role: 'Position', email: 'Email', phone: 'Phone',
+      type: 'Programme of interest', types: ['Student study tour', 'Local school exchange', 'Teacher programme', 'Educational experiences', 'Tailored programme'],
+      level: 'Participants', levels: ['Primary students', 'Middle school students', 'High school students', 'Teachers / staff', 'Other'],
+      size: 'Expected group size', when: 'Preferred timing', length: 'Preferred length', msg: 'Message',
+      msgPh: 'Tell us about your learning goals, activities you would like to include, budget range and so on.',
+      agree: 'I agree to the collection and use of my personal information (name, phone, email) to answer this enquiry.',
+      send: 'Send enquiry', sending: 'Sending… (this can take up to a minute)',
+      done: 'Your enquiry has been received.', doneD: 'We will reply to the email you provided.', again: 'Send another enquiry',
+      need: ' — please fill in.', badEmail: 'Please check the email address.', needAgree: 'Please agree to the collection and use of personal information.',
+      fail: 'Sending failed. Please try again shortly or contact us by email.',
+      ph: { size: 'e.g. 24 students, 3 teachers', when: 'e.g. late July 2027', length: 'e.g. 8 days' },
+    },
+    side: { h: 'Contact us directly', phone: 'Phone', email: 'Email', hours: 'Perth time (UTC+8), one hour behind Seoul.' },
+  },
+
+  footer: {
+    desc: 'Global education programmes in Perth, Western Australia: student study tours, local school exchange, teacher programmes and educational experiences.',
+    company: 'Madang Group Pty Ltd · ABN 14 606 553 333 · Perth, Western Australia',
+    draft: 'This page is a preview before official launch.',
+    photos: 'Photos: EduQuest Australia and Beyond Perth, Unsplash and Unsplash+ licence.',
+  },
+  common: { more: 'Learn more', back: 'Back to list', day: 'Day' },
+};

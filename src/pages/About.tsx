@@ -3,7 +3,7 @@ import { Head, Photo, CtaBand, Banner } from '../components/Parts';
 import { facts } from '../data/facts';
 
 export function About() {
-  const { t } = useT();
+  const { t, lang } = useT();
   const a = t.about;
   return (
     <>
@@ -31,7 +31,7 @@ export function About() {
         <div className="wrap">
           <Head h={a.perth.h} />
           <div className="cols3">{a.perth.list.map((m) => <div key={m.h} className="col rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
-          <p className="src">출처: <a href={facts.sunshine.url} target="_blank" rel="noreferrer">Wikipedia — Perth</a></p>
+          <p className="src">{lang === 'ko' ? '출처' : 'Source'}: <a href={facts.sunshine.url} target="_blank" rel="noreferrer">Wikipedia — Perth</a></p>
         </div>
       </section>
       <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />

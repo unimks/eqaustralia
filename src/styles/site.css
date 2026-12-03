@@ -19,14 +19,21 @@ a:hover .arrow::after, .arrow:hover::after { transform: translateX(4px); }
 .hd__logo { display: flex; align-items: center; gap: 12px; flex: none; text-decoration: none; }
 .hd__logo > img { width: 54px; height: auto; }
 .hd__wm img { width: 168px; height: auto; }
-.hd__nav { display: flex; gap: clamp(16px, 2vw, 32px); margin-left: auto; }
+.hd__nav { display: flex; gap: clamp(14px, 1.8vw, 32px); margin-left: auto; white-space: nowrap; }
+.hd__end, .lsw button, .hd__cta { white-space: nowrap; }
 .hd__nav a { position: relative; padding: 6px 0; font-size: 16px; font-weight: 600; color: var(--t2); text-decoration: none; transition: color 0.2s; }
 .hd__nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--yellow); transform: scaleX(0); transform-origin: left; transition: transform 0.3s var(--ease); }
 .hd__nav a:hover, .hd__nav a[aria-current] { color: var(--ink); }
 .hd__nav a:hover::after, .hd__nav a[aria-current]::after { transform: scaleX(1); }
 .hd__end { display: flex; align-items: center; gap: 12px; }
 .hd__cta { min-height: 44px; padding: 10px 20px; font-size: 15px; }
-.hd__lang { padding: 8px 10px; border: 0; background: none; font-size: 14px; font-weight: 700; color: var(--t2); cursor: pointer; }
+.lsw { display: flex; align-items: center; }
+.lsw button { padding: 6px 8px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 500; color: var(--t3); cursor: pointer; }
+.lsw button + button { border-left: 1px solid var(--line); }
+.lsw button[aria-pressed='true'] { font-weight: 700; color: var(--ink); }
+.lsw button:hover { color: var(--ink); }
+.mnav .lsw { justify-content: center; margin-top: 8px; }
+.mnav .lsw button { font-size: 16px; padding: 10px 14px; }
 .hd__burger { display: none; position: relative; width: 44px; height: 44px; border: 0; border-radius: 4px; background: transparent; cursor: pointer; }
 .hd__burger i { position: absolute; left: 13px; right: 13px; height: 2px; background: var(--ink); transition: transform 0.3s var(--ease); }
 .hd__burger i:nth-of-type(1) { top: 18px; }
@@ -42,7 +49,7 @@ a:hover .arrow::after, .arrow:hover::after { transform: translateX(4px); }
 .menu-open body { overflow: hidden; }
 @media (max-width: 1100px) { .hd__wm { display: none; } }
 @media (max-width: 960px) {
-  .hd__nav, .hd__cta { display: none; }
+  .hd__nav, .hd__cta, .hd__end > .lsw { display: none; }
   .hd__burger { display: block; }
   .hd__wm { display: block; }
   .hd__end { margin-left: auto; }
