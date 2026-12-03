@@ -301,7 +301,7 @@ export const en: Site = {
 
   students: {
     hero: { eyebrow: 'Student Study Tours', h: ['A day of learning', 'with Australian friends'], lead: 'A programme where Korean primary and secondary students join classes at Western Australian schools and explore nature, science and culture on site.', img: { src: img('e_globe'), alt: 'Students looking at a globe together' } },
-    gains: { h: 'What students take home' },
+    gains: { h: 'New experiences, wider horizons' },
     exchange: {
       h: 'Local school exchange',
       lead: 'Not a trip, but living a day of Australian school life together. The format and length of exchange are agreed with each school.',
