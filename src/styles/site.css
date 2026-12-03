@@ -16,9 +16,9 @@ a:hover .arrow::after, .arrow:hover::after { transform: translateX(4px); }
 .hd { position: sticky; top: 0; z-index: 50; background: #fff; backdrop-filter: saturate(1.4) blur(12px); transition: box-shadow 0.25s; }
 .hd--s { box-shadow: 0 1px 0 var(--line); }
 .hd__in { display: flex; align-items: center; gap: 24px; height: var(--header-h); }
-.hd__logo { display: flex; align-items: center; gap: 12px; flex: none; text-decoration: none; }
-.hd__logo > img { width: 54px; height: auto; }
-.hd__wm img { width: 168px; height: auto; }
+.hd__logo { display: flex; align-items: flex-start; gap: 12px; flex: none; text-decoration: none; }
+.hd__logo > img { width: 46px; height: auto; } /* EQA·EDUQUEST AUSTRALIA 글자 높이 같게(24px), 사장님 2026-12-03 */
+.hd__wm img { display: block; width: 199px; height: auto; }
 .hd__nav { display: flex; gap: clamp(14px, 1.8vw, 32px); margin-left: auto; white-space: nowrap; }
 .hd__end, .lsw button, .hd__cta { white-space: nowrap; }
 .hd__nav a { position: relative; padding: 6px 0; font-size: 16px; font-weight: 600; color: var(--t2); text-decoration: none; transition: color 0.2s; }
@@ -47,15 +47,15 @@ a:hover .arrow::after, .arrow:hover::after { transform: translateX(4px); }
 .mnav a[aria-current] { color: var(--green); }
 .mnav .btn { margin-top: 28px; min-height: 56px; }
 .menu-open body { overflow: hidden; }
-@media (max-width: 1100px) { .hd__wm { display: none; } }
-@media (min-width: 961px) and (max-width: 1100px) { .hd__nav { gap: 12px; } .hd__nav a { font-size: 15px; } .hd__end { gap: 8px; } }
+@media (max-width: 1199px) { .hd__wm { display: none; } }
+@media (min-width: 961px) and (max-width: 1280px) { .hd__nav { gap: 12px; } .hd__nav a { font-size: 15px; } .hd__end { gap: 8px; } }
 @media (max-width: 960px) {
   .hd__nav, .hd__cta, .hd__end > .lsw { display: none; }
   .hd__burger { display: block; }
   .hd__wm { display: block; }
   .hd__end { margin-left: auto; }
 }
-@media (max-width: 400px) { .hd__wm img { width: 132px; } .hd__logo > img { width: 44px; } }
+@media (max-width: 400px) { .hd__wm img { width: 158px; } .hd__logo > img { width: 36px; } .hd__logo { gap: 10px; } }
 
 /* ── 섹션 ── */
 main { display: block; }
