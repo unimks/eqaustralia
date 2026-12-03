@@ -77,16 +77,6 @@ export const en: Site = {
       en: 'About Us',
       h: 'Connecting Korea and Australia through education.',
       d: 'EduQuest Australia is an international education programme company based in Perth, Western Australia. We use the schools, institutions, nature and culture of Western Australia as places of learning, and design and run programmes for Korean students and teachers.',
-      // 회사 소개에서 옮겨 옴(사장님 2026-12-03)
-      more: {
-        lead: 'Learning does not only happen in the classroom.',
-        list: [
-          'New surroundings, meeting other cultures, and discovering things by seeing and asking first-hand give students a different kind of learning.',
-          'EduQuest Australia (EQA) is an educational travel and international education exchange company based in Perth, Australia. We design and run programmes that connect students, teachers, schools and institutions in Korea and Australia.',
-          'We draw on Western Australia’s natural environment, education infrastructure, cultural diversity and science and research resources to help classroom learning reach into the real world.',
-          'Not a trip to new places, but programmes where students learn through experience, discover through questions and grow through communication.',
-        ],
-      },
       link: 'About EduQuest',
     },
     philosophy: {
@@ -143,8 +133,16 @@ export const en: Site = {
     },
     places: {
       en: 'Our Destinations',
-      h: 'Where learning begins',
-      lead: 'Discover the learning environments of Australia and Western Australia.',
+      // 회사 소개 → 홈 About Us → 여기(배움이 시작되는 곳 제목·문구 대신), 사장님 2026-12-03
+      intro: {
+        lead: 'Learning does not only happen in the classroom.',
+        list: [
+          'New surroundings, meeting other cultures, and discovering things by seeing and asking first-hand give students a different kind of learning.',
+          'EduQuest Australia (EQA) is an educational travel and international education exchange company based in Perth, Australia. We design and run programmes that connect students, teachers, schools and institutions in Korea and Australia.',
+          'We draw on Western Australia’s natural environment, education infrastructure, cultural diversity and science and research resources to help classroom learning reach into the real world.',
+          'Not a trip to new places, but programmes where students learn through experience, discover through questions and grow through communication.',
+        ],
+      },
       more: 'Learn more',
       list: [
         { en: 'Australia', h: 'About Australia', href: '/destinations#australia', img: img('e_whale'), alt: 'A humpback whale breaching off Western Australia' },

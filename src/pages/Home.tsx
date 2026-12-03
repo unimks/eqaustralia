@@ -21,10 +21,6 @@ export function Home() {
           <div className="center rv">
             <h2 className="h-regular">{h.aboutUs.h}</h2>
             <p className="center__d">{h.aboutUs.d}</p>
-            <div className="center__more">
-              <p className="center__lead">{h.aboutUs.more.lead}</p>
-              {h.aboutUs.more.list.map((x) => <p key={x} className="center__d">{x}</p>)}
-            </div>
             <p className="more"><a className="arrow" href="/about">{h.aboutUs.link}</a></p>
           </div>
         </div>
@@ -60,8 +56,8 @@ export function Home() {
         <div className="wrap">
           <div className="center rv">
             <p className="num" lang="en">{h.places.en}</p>
-            <h2>{h.places.h}</h2>
-            <p className="center__d">{h.places.lead}</p>
+            <h2>{h.places.intro.lead}</h2>
+            <div className="center__more">{h.places.intro.list.map((x) => <p key={x} className="center__d">{x}</p>)}</div>
           </div>
           <ul className="pcards">
             {h.places.list.map((x) => (
