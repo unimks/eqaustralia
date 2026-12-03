@@ -95,22 +95,6 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec">
-        <div className="wrap">
-          <Head h={h.approach.h} lead={h.approach.lead} center />
-          <ol className="oqra">
-            {h.approach.list.map((a, i) => (
-              <li key={a.en} className="rv">
-                <span className="oqra__n">{String(i + 1).padStart(2, '0')}</span>
-                <p className="oqra__en" lang="en">{a.en}</p>
-                <h3>{a.h}</h3>
-                <p>{a.d}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
       <CtaBand en={h.final.en} h={h.final.h} d={h.final.d} btn={h.final.btn} href={t.ctaHref} />
     </>
   );

@@ -6,6 +6,7 @@ export function Students() {
   const s = t.students;
   const tour = tours.students;
   const th = t.home.themes;
+  const ap = t.home;
   return (
     <>
       <PageHero {...s.hero} />
@@ -13,6 +14,22 @@ export function Students() {
         <div className="wrap">
           <Head h={s.gains.h} lead={tour.values.lead} />
           <div className="cols4">{tour.values.list.map((v) => <div key={v.k} className="col rv"><span className="steps__n">{v.k}</span><h3>{v.t}</h3><p>{v.d}</p></div>)}</div>
+        </div>
+      </section>
+      {/* 홈에서 옮겨 옴: 보는 것에서 배우는 것으로(사장님 2026-12-03) */}
+      <section className="sec">
+        <div className="wrap">
+          <Head h={ap.approach.h} lead={ap.approach.lead} center />
+          <ol className="oqra">
+            {ap.approach.list.map((a, i) => (
+              <li key={a.en} className="rv">
+                <span className="oqra__n">{String(i + 1).padStart(2, '0')}</span>
+                <p className="oqra__en" lang="en">{a.en}</p>
+                <h3>{a.h}</h3>
+                <p>{a.d}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
       {/* 홈에서 옮겨 옴(사장님 2026-12-03) */}
