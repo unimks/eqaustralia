@@ -150,7 +150,7 @@ export const ko = {
       },
       more: '자세히 보기',
       list: [
-        { en: 'Australia', h: '호주 소개', href: '/destinations#australia', img: img('e_whale'), alt: '서호주 바다에서 뛰어오르는 혹등고래' },
+        { en: 'Australia', h: '호주 소개', href: '/destinations#australia', img: img('e_roos'), alt: '노란 들꽃 들판에서 앞발로 겨루는 캥거루 두 마리' }, // Unsplash: Joshua Earle (사장님 제공 2026-12-03)
         { en: 'Western Australia', h: '서호주 소개', href: '/destinations', img: img('e_pinnacles'), alt: '피너클스 사막의 석회암 기둥' },
         { en: 'Perth', h: '왜 퍼스인가?', href: '/destinations', img: img('e_skyline'), alt: '킹스파크에서 본 퍼스 도심' },
       ],
