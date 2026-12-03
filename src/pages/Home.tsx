@@ -53,26 +53,6 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec" id="programs">
-        <div className="wrap">
-          <ul className="wwd">
-            {h.whatWeDo.list.map((x) => (
-              <li key={x.en} className="rv">
-                <a href={x.href}>
-                  <span className="wwd__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
-                  <span className="wwd__en" lang="en">{x.en}</span>
-                  <span className="wwd__ko">{x.h}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <a className="custom rv" href={t.ctaHref}>
-            <div><h3>{h.programs.custom.h}</h3><p>{h.programs.custom.d}</p></div>
-            <span className="arrow">{h.programs.custom.link}</span>
-          </a>
-        </div>
-      </section>
-
       <section className="sec">
         <div className="wrap">
           <div className="center rv">
@@ -92,6 +72,26 @@ export function Home() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="sec" id="programs">
+        <div className="wrap">
+          <ul className="wwd">
+            {h.whatWeDo.list.map((x) => (
+              <li key={x.en} className="rv">
+                <a href={x.href}>
+                  <span className="wwd__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
+                  <span className="wwd__en" lang="en">{x.en}</span>
+                  <span className="wwd__ko">{x.h}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a className="custom rv" href={t.ctaHref}>
+            <div><h3>{h.programs.custom.h}</h3><p>{h.programs.custom.d}</p></div>
+            <span className="arrow">{h.programs.custom.link}</span>
+          </a>
         </div>
       </section>
 
