@@ -46,3 +46,7 @@
 - AutoSSL: Let's Encrypt 발급(만료 2027-03-03, 자동 갱신). http→https, www→주소 하나 301 확인.
 - 다시 올릴 때: `npm run build` → dist 를 zip 으로 나눠 cPanel 파일관리자 public_html 에 올리고 풀기(덮어쓰기). 해시 붙은 옛 assets 파일은 지워도 됨.
 - 남은 일: FormSubmit 활성화(테스트 문의 1건 → info@ 메일의 Activate 클릭), Search Console sitemap 제출, 실제 사진 교체.
+
+## 2026-12-04 페이지별 하단 노란 섹션 (사장님 승인)
+- 문구는 ko.ts / en.ts 의 `bands`(페이지별 영어 소제목·제목·설명·버튼·링크). 컴포넌트는 `<CtaBand page="..." />` 하나.
+- 학생·교사 페이지 버튼 → 샘플 일정, 나머지 → 문의. 문의 페이지는 버튼 없음. 테스트 src/i18n/bands.test.ts.
