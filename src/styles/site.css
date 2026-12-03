@@ -387,16 +387,17 @@ html[lang='ko'] .pcards .arrow { order: 3; }
 .ctab .btn { flex: none; }
 
 /* ── 푸터 ── */
-.ft { padding: clamp(56px, 7vw, 88px) 0 32px; border-top: 1px solid var(--line); background: var(--paper); font-size: 15px; color: var(--t2); }
+.ft { padding: clamp(56px, 7vw, 88px) 0 32px; background: var(--green); font-size: 15px; color: rgba(255, 255, 255, 0.82); } /* 그린 바탕(사장님 2026-12-03) */
 .ft__in { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 40px; }
-.ft__brand img { width: 220px; margin-bottom: 10px; }
-.ft__tag { margin-bottom: 14px; font-weight: 700; color: var(--green); }
+.ft__brand img { width: 220px; margin-bottom: 10px; filter: brightness(0) invert(1); }
+.ft__tag { margin-bottom: 14px; font-weight: 700; color: var(--yellow); }
 .ft__brand p:last-child { max-width: 380px; }
 .ft__nav, .ft__contact { display: flex; flex-direction: column; gap: 10px; }
 .ft a { text-decoration: none; }
-.ft a:hover { color: var(--ink); text-decoration: underline; }
-.ft__contact a { font-weight: 700; color: var(--ink); }
-.ft__bottom { display: grid; gap: 4px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--t3); }
+.ft a { color: inherit; }
+.ft a:hover { color: #fff; text-decoration: underline; }
+.ft__contact a { font-weight: 700; color: #fff; }
+.ft__bottom { display: grid; gap: 4px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.18); font-size: 13px; color: rgba(255, 255, 255, 0.62); }
 
 /* ── 반응형 ── */
 @media (max-width: 1080px) {
