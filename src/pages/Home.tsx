@@ -20,7 +20,7 @@ export function Home() {
       <section className="sec">
         <div className="wrap">
           <div className="center rv">
-            <h2>{h.aboutUs.h}</h2>
+            <h2 className="h-regular">{h.aboutUs.h}</h2>
             <p className="center__d">{h.aboutUs.d}</p>
             <p className="more"><a className="arrow" href="/about">{h.aboutUs.link}</a></p>
           </div>

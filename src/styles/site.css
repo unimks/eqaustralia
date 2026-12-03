@@ -525,3 +525,6 @@ html[lang='ko'] .pban__en { order: 2; margin: 14px 0 0; }
 .divtop > .phero { padding-top: 0; }
 .divtop > .phero > .wrap { position: relative; padding-top: calc(var(--sec) / 2); }
 .divtop > .phero > .wrap::before { content: ''; position: absolute; top: 0; left: var(--gut); right: var(--gut); height: 1px; background: var(--line); }
+
+/* 홈 '교육을 통해 한국과 호주를 연결합니다' 굵기 Regular (사장님 2026-12-03) */
+h2.h-regular { font-weight: 400; letter-spacing: -0.02em; }
