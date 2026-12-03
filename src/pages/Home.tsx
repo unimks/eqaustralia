@@ -129,29 +129,6 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec" id="australia">
-        <div className="wrap">
-          <div className="aus__top rv">
-            <h2>{h.australia.h}</h2>
-            <p className="aus__sub">{h.australia.sub}</p>
-            <div className="aus__intro">{h.australia.intro.map((p) => <p key={p}>{p}</p>)}</div>
-          </div>
-          <ul className="aus">
-            {h.australia.list.map((x) => (
-              <li key={x.en} className="aus__item rv">
-                <span className="aus__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
-                <div>
-                  <p className="en" lang="en">{x.en}</p>
-                  <h3>{x.h}</h3>
-                  {x.d.map((p) => <p key={p}>{p}</p>)}
-                </div>
-              </li>
-            ))}
-          </ul>
-          <p className="aus__outro rv">{h.australia.outro}</p>
-        </div>
-      </section>
-
       <section className="sec">
         <div className="wrap split split--rev">
           <div className="split__img rv"><Photo img={h.why.img} /></div>

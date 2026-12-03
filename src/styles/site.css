@@ -168,6 +168,8 @@ html[lang='ko'] .pcards .arrow { order: 3; }
 
 /* ── 호주 소개 ── */
 .aus__top { max-width: 820px; margin: 0 auto clamp(48px, 7vw, 88px); text-align: center; }
+.aus__h1 { font-size: clamp(28px, 3.4vw, 44px); line-height: 1.25; }
+.aus-top { padding-top: calc(var(--sec) * 0.6); padding-bottom: calc(var(--sec) / 2); }
 .aus__top .en { font-size: 15px; }
 .aus__sub { margin-top: 14px; font-size: clamp(19px, 1.8vw, 24px); font-weight: 700; letter-spacing: -0.025em; color: var(--t2); }
 .aus__intro { display: grid; gap: 14px; margin-top: clamp(28px, 3.5vw, 40px); color: var(--t2); }

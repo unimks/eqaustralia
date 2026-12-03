@@ -139,7 +139,7 @@ export const ko = {
       lead: '호주와 서호주의 특별한 교육 환경을 만나보세요.',
       more: '자세히 보기',
       list: [
-        { en: 'Australia', h: '호주 소개', href: '/destinations', img: img('e_whale'), alt: '서호주 바다에서 뛰어오르는 혹등고래' },
+        { en: 'Australia', h: '호주 소개', href: '/destinations#australia', img: img('e_whale'), alt: '서호주 바다에서 뛰어오르는 혹등고래' },
         { en: 'Western Australia', h: '서호주 소개', href: '/destinations', img: img('e_pinnacles'), alt: '피너클스 사막의 석회암 기둥' },
         { en: 'Perth', h: '왜 퍼스인가?', href: '/destinations', img: img('e_skyline'), alt: '킹스파크에서 본 퍼스 도심' },
       ],

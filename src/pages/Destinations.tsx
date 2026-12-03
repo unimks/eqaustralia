@@ -4,9 +4,33 @@ import { PageHero, CtaBand, src } from '../components/Parts';
 export function Destinations() {
   const { t } = useT();
   const d = t.destinations;
+  const a = t.home.australia;
   return (
     <>
-      <PageHero {...d.hero} />
+      <section className="sec aus-top" id="australia">
+        <div className="wrap">
+          <div className="aus__top rv">
+            <h1 className="aus__h1">{a.h}</h1>
+            <p className="aus__sub">{a.sub}</p>
+            <div className="aus__intro">{a.intro.map((p) => <p key={p}>{p}</p>)}</div>
+          </div>
+          <ul className="aus">
+            {a.list.map((x) => (
+              <li key={x.en} className="aus__item rv">
+                <span className="aus__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
+                <div>
+                  <p className="en" lang="en">{x.en}</p>
+                  <h3>{x.h}</h3>
+                  {x.d.map((p) => <p key={p}>{p}</p>)}
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="aus__outro rv">{a.outro}</p>
+        </div>
+      </section>
+
+      <PageHero {...d.hero} level={2} />
       <section className="sec">
         <div className="wrap">
           <ul className="dgrid">

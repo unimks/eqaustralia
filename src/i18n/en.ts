@@ -134,7 +134,7 @@ export const en: Site = {
       lead: 'Discover the learning environments of Australia and Western Australia.',
       more: 'Learn more',
       list: [
-        { en: 'Australia', h: 'About Australia', href: '/destinations', img: img('e_whale'), alt: 'A humpback whale breaching off Western Australia' },
+        { en: 'Australia', h: 'About Australia', href: '/destinations#australia', img: img('e_whale'), alt: 'A humpback whale breaching off Western Australia' },
         { en: 'Western Australia', h: 'About Western Australia', href: '/destinations', img: img('e_pinnacles'), alt: 'Limestone pillars in the Pinnacles Desert' },
         { en: 'Perth', h: 'Why Perth?', href: '/destinations', img: img('e_skyline'), alt: 'The Perth CBD seen from Kings Park' },
       ],
