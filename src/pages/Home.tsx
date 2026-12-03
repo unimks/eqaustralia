@@ -13,11 +13,6 @@ export function Home() {
           <div className="hero__txt hero__txt--c">
             <p className="eyebrow">{h.hero.eyebrow}</p>
             <h1><span className="hero__ko">{h.hero.ko}</span><span className="hero__en" lang="en">{h.hero.en}</span></h1>
-            <p className="hero__motto"><span lang="en">{h.hero.mottoEn}</span><span>{h.hero.mottoKo}</span></p>
-            <p className="hero__btns">
-              <a className="btn btn--y" href={h.hero.primaryHref}>{h.hero.primary}</a>
-              <a className="btn btn--line" href={t.ctaHref}>{h.hero.secondary}</a>
-            </p>
           </div>
         </div>
       </section>
