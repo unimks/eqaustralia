@@ -34,6 +34,13 @@ export function About() {
           <p className="src">{lang === 'ko' ? '출처' : 'Source'}: <a href={facts.sunshine.url} target="_blank" rel="noreferrer">Wikipedia — Perth</a></p>
         </div>
       </section>
+      <section className="sec">
+        <div className="wrap">
+          <div className="head head--c rv"><h2>{a.services.h}</h2><p className="lead">{a.services.lead}</p></div>
+          <div className="svc">{a.services.list.map((g) => <div key={g.h} className="svc__g rv"><h3>{g.h}</h3><ul className="dots">{g.items.map((i) => <li key={i}>{i}</li>)}</ul></div>)}</div>
+          <p className="svc__q rv">{a.services.quote}</p>
+        </div>
+      </section>
       <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
       <section className="sec" id="company">
         <div className="wrap split">

@@ -212,6 +212,21 @@ export const en: Site = {
     },
   },
   about: {
+    services: {
+      h: 'EQA on-the-ground operations and support',
+      lead: 'EduQuest Australia is a Perth-based education exchange operator. From preparation through to delivery in Western Australia, we provide the services Korean schools and students need for a safer, more effective learning experience.',
+      list: [
+        { h: 'School links and exchange in Australia', items: ['Local schools matched to the Korean school’s goals and students’ ages', 'Advance meetings and programme planning with WA school staff', 'Regular lessons, buddy programmes and student exchange activities arranged', 'Ongoing exchange between Korean and Australian schools supported'] },
+        { h: 'Tailored programme design', items: ['Programmes designed around the school’s goals and its students', 'School, nature, science, history and culture linked as learning', 'Learning themes and key points for each visit', 'Hands-on programmes where students observe, ask and take part'] },
+        { h: 'Transport', items: ['Perth Airport arrival and departure transfers', 'Every transfer between school, accommodation, venues and activities', 'Safe, comfortable vehicles suited to a student group', 'Efficient routes planned around the whole itinerary'] },
+        { h: 'Meals and daily living', items: ['Meal plans and restaurant bookings to fit the schedule', 'Picnic lunches, packed meals and snacks', 'A mix of Korean and local food to experience different food cultures', 'Drinking water and everyday items the programme needs', 'Comfortable daily living for students and accompanying teachers'] },
+        { h: 'Accommodation', items: ['Accommodation chosen for students and accompanying teachers', 'Room plans, bookings and check-in managed', 'Locations chosen with school and programme travel in mind', 'A safe, comfortable stay checked and supported'] },
+        { h: 'Venue and activity bookings', items: ['Advance bookings at museums, science centres, wildlife parks and more', 'Camps, nature and cultural programmes booked and coordinated', 'Activities chosen for students’ ages and learning goals', 'Schedules and programmes agreed in advance with local organisations'] },
+        { h: 'On-site guiding that turns visits into learning', items: ['Each site’s features and learning points introduced before the visit', 'Natural, scientific, historical and cultural meaning explained at the students’ level', 'Field learning built on observation, questions and inquiry, not just sightseeing', 'Support to connect what students experience with their school learning'] },
+        { h: 'Programme delivery and emergency support', items: ['Local delivery and schedule management throughout the programme', 'Flexible timing that considers how students and teachers are feeling', 'Quick adjustments for weather and changing local conditions', 'Local response and communication with the school if the unexpected happens'] },
+      ],
+      quote: '“Connecting schools with schools and learning with experience, we look after every step in Western Australia so students and teachers can focus on learning.”',
+    },
     banner: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD', en: 'Beyond the Classroom', h: 'Beyond the classroom, into a wider world' },
     intro: {
       pre: [
