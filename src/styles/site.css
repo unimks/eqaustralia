@@ -111,6 +111,18 @@ main { display: block; }
 .hero .hero__img { display: block; width: 100%; height: clamp(300px, 64vh, 720px); object-fit: cover; object-position: center 55%; border-radius: var(--r3); }
 .hero .hero__txt { padding-top: clamp(32px, 4vw, 52px); }
 
+/* ── 교육 여행지 ── */
+.dgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(36px, 4vw, 56px) clamp(16px, 2vw, 28px); margin: 0 0 clamp(32px, 4vw, 48px); padding: 0; list-style: none; }
+.dcard__img { display: block; overflow: hidden; margin-bottom: 18px; border-radius: var(--r2); aspect-ratio: 4 / 3; }
+.dcard__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
+.dcard:hover .dcard__img img { transform: scale(1.03); }
+.dcard__area { margin-bottom: 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; color: var(--green); }
+.dcard__h { font-size: clamp(21px, 1.8vw, 26px); line-height: 1.3; }
+.dcard__en { margin-top: 2px; font-size: 14px; color: var(--t3); }
+.dcard__d { margin: 12px 0 14px; color: var(--t2); line-height: 1.75; }
+@media (max-width: 960px) { .dgrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .dgrid { grid-template-columns: 1fr; } }
+
 /* ── 번호 붙은 섹션 이름: 01 — ABOUT US ── */
 .num { margin-bottom: 14px; font-size: 14px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--t3); }
 .num--c { text-align: center; }

@@ -6,6 +6,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { Home } from './pages/Home';
 import { About } from './pages/About';
+import { Destinations } from './pages/Destinations';
 import { Students } from './pages/Students';
 import { Teachers } from './pages/Teachers';
 import { Experiences } from './pages/Experiences';
@@ -13,7 +14,7 @@ import { Itineraries } from './pages/Itineraries';
 import { Contact } from './pages/Contact';
 import './styles/site.css';
 
-const PAGES = ['home', 'about', 'students', 'teachers', 'experiences', 'itineraries', 'contact'];
+const PAGES = ['home', 'about', 'destinations', 'students', 'teachers', 'experiences', 'itineraries', 'contact'];
 
 export default function App() {
   const [lang, setL] = useState<Lang>(initialLang);
@@ -38,6 +39,7 @@ export default function App() {
       <main id="main" tabIndex={-1} key={key}>
         {page === 'home' && <Home />}
         {page === 'about' && <About />}
+        {page === 'destinations' && <Destinations />}
         {page === 'students' && <Students />}
         {page === 'teachers' && <Teachers />}
         {page === 'experiences' && <Experiences />}

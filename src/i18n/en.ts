@@ -11,6 +11,7 @@ export const en: Site = {
   brand: { name: 'EduQuest Australia', short: 'EQA', tagline: 'Learning Beyond the Classroom', taglineKo: 'Learning beyond the classroom' },
   nav: [
     { label: 'About', href: '/about' },
+    { label: 'Destinations', href: '/destinations' },
     { label: 'Study Tours', href: '/students' },
     { label: 'Teachers', href: '/teachers' },
     { label: 'Experiences', href: '/experiences' },
@@ -249,6 +250,22 @@ export const en: Site = {
         { h: 'City and nature close together', d: 'Universities and museums, river and Indian Ocean, islands and desert are all within a day’s reach.' },
       ],
     },
+  },
+
+  destinations: {
+    hero: { eyebrow: 'Destinations', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
+    list: [
+      { h: 'Kings Park & Botanic Garden', en: 'Kings Park & Botanic Garden', area: 'Perth city', d: 'A large inner-city park with a botanic garden of Western Australian native plants, a treetop walkway above the bushland, and views over the city and Swan River.', subjects: ['Science · Environment', 'History'], img: img('e_treetop'), alt: 'The treetop walkway above the Kings Park bushland' },
+      { h: 'Swan River & Perth City', en: 'Swan River & Perth City', area: 'Perth city', d: 'Walking Elizabeth Quay and the riverside, students see how the city grew around the river and what life in a modern Australian city looks like.', subjects: ['Society · Geography'], img: img('e_boatshed'), alt: 'The Blue Boat House on the Swan River, Perth' },
+      { h: 'Scitech', en: 'Scitech', area: 'Perth', d: 'A hands-on science centre where students touch, experiment and start their inquiry from the question "why?".', subjects: ['Science · Inquiry'], img: img('e_kids'), alt: 'Children doing a hands-on science activity' },
+      { h: 'Perth Observatory', en: 'Perth Observatory', area: 'Perth Hills', d: 'Away from city lights in the hills, students observe the southern night sky, the Southern Cross and the Milky Way.', subjects: ['Earth science', 'Astronomy'], img: img('e_stars'), alt: 'The Milky Way over Western Australia' },
+      { h: 'Rottnest Island', en: 'Rottnest Island', area: 'Off the Perth coast', d: 'A ferry ride away, the whole island is a natural classroom: quokkas, coastal ecosystems and how people and wildlife share one place.', subjects: ['Ecology', 'Conservation'], img: img('e_rottnest'), alt: 'Clear water and coastline on Rottnest Island' },
+      { h: 'Fremantle', en: 'Fremantle', area: 'Port city south-west of Perth', d: 'A port city for exploring how the sea shaped Western Australian history and life, with the Maritime Museum and UNESCO World Heritage-listed Fremantle Prison. Whale watching is possible in season.', subjects: ['History · Society', 'Marine'], img: img('e_whale'), alt: 'A humpback whale breaching off Western Australia' },
+      { h: 'Cottesloe Beach', en: 'Cottesloe Beach', area: 'Perth’s western coast', d: 'Perth’s best-known beach on the Indian Ocean, for coastal ecology, ocean safety and Australia’s outdoor lifestyle.', subjects: ['Environment', 'Lifestyle'], img: img('e_cottesloe'), alt: 'Cottesloe Beach, Perth' },
+      { h: 'The Pinnacles', en: 'The Pinnacles, Nambung National Park', area: 'North of Perth', d: 'Thousands of limestone pillars rising from the sand in Nambung National Park, for observing erosion, deposition and dry-climate landscapes.', subjects: ['Earth science', 'Geography'], img: img('e_pinnacles'), alt: 'Limestone pillars in the Pinnacles Desert' },
+      { h: 'University Campuses', en: 'University Campuses', area: 'Perth (by arrangement)', d: 'Walking a campus and talking with university students, students picture study and careers in Western Australia. Visits are arranged with each university.', subjects: ['Careers'], img: img('e_campus'), alt: 'Students studying on a university lawn' },
+    ],
+    note: 'Availability and opening hours depend on the season, each venue and bookings, and are confirmed with you before the itinerary is finalised.',
   },
 
   students: {

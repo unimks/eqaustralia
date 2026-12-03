@@ -15,6 +15,7 @@ export const ko = {
   brand: { name: 'EduQuest Australia', short: 'EQA', tagline: 'Learning Beyond the Classroom', taglineKo: '교실 밖에서 배우다' },
   nav: [
     { label: '회사 소개', href: '/about' },
+    { label: '교육 여행지', href: '/destinations' },
     { label: '학생 스터디 투어', href: '/students' },
     { label: '교사 연수', href: '/teachers' },
     { label: '교육 체험', href: '/experiences' },
@@ -256,6 +257,23 @@ export const ko = {
         { h: '도시와 자연이 가까이', d: '대학과 박물관, 강과 인도양, 섬과 사막이 하루 동선 안에 있습니다.' },
       ],
     },
+  },
+
+  // 교육 여행지(사장님 지시 2026-12-03) — 장소 일반 정보만. 방문은 시즌·운영·기관 협의에 따라 확정.
+  destinations: {
+    hero: { eyebrow: '교육 여행지', h: ['서호주의 현장이', '교과서가 됩니다'], lead: '퍼스 도심에서 섬과 사막까지, 교과와 연결되는 서호주의 대표 학습 현장을 소개합니다. 학교의 교육 목표에 맞춰 골라 일정을 짭니다.', img: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진' } },
+    list: [
+      { h: '킹스파크·식물원', en: 'Kings Park & Botanic Garden', area: '퍼스 도심', d: '서호주 토종 식물이 모인 식물원과 숲 위를 걷는 트리톱 워크, 퍼스 도심과 스완강이 내려다보이는 전망이 있는 도심 속 큰 공원입니다.', subjects: ['과학·환경', '역사'], img: img('e_treetop'), alt: '킹스파크 숲 위를 지나는 트리톱 워크' },
+      { h: '스완강과 퍼스 시티', en: 'Swan River & Perth City', area: '퍼스 도심', d: '엘리자베스 키와 스완강변을 걸으며 강과 함께 자란 도시의 모습과 현대 호주 도시의 생활을 살펴봅니다.', subjects: ['사회·지리'], img: img('e_boatshed'), alt: '퍼스 스완강의 블루 보트하우스' },
+      { h: '사이테크', en: 'Scitech', area: '퍼스', d: '직접 만지고 실험하며 배우는 체험형 과학관입니다. "왜 그럴까?"라는 질문에서 시작하는 과학 탐구를 경험합니다.', subjects: ['과학·탐구'], img: img('e_kids'), alt: '과학 체험을 하는 어린이들' },
+      { h: '퍼스 천문대', en: 'Perth Observatory', area: '퍼스 힐스', d: '도심의 불빛에서 떨어진 언덕에서 남반구의 밤하늘과 남십자성, 은하수를 관측합니다.', subjects: ['지구과학', '천문'], img: img('e_stars'), alt: '은하수가 보이는 서호주의 밤하늘' },
+      { h: '로트네스트섬', en: 'Rottnest Island', area: '퍼스 앞바다', d: '페리로 건너가는 섬 전체가 자연 교실입니다. 쿼카와 해안 생태를 관찰하고, 사람과 야생동물이 함께 사는 법을 배웁니다.', subjects: ['생태', '환경 보전'], img: img('e_rottnest'), alt: '로트네스트섬의 맑은 바다와 해안' },
+      { h: '프리맨틀', en: 'Fremantle', area: '퍼스 남서쪽 항구도시', d: '바다가 서호주의 역사와 생활에 준 영향을 탐구하는 항구도시입니다. 해양박물관과 유네스코 세계유산 프리맨틀 교도소가 있고, 시즌에는 고래 워칭도 할 수 있습니다.', subjects: ['역사·사회', '해양'], img: img('e_whale'), alt: '서호주 바다에서 뛰어오르는 혹등고래' },
+      { h: '코테슬로 해변', en: 'Cottesloe Beach', area: '퍼스 서쪽 해안', d: '인도양을 마주한 퍼스의 대표 해변입니다. 해안 생태와 바다 안전, 호주의 야외 생활문화를 직접 봅니다.', subjects: ['환경', '생활문화'], img: img('e_cottesloe'), alt: '퍼스 코테슬로 해변' },
+      { h: '피너클스 사막', en: 'The Pinnacles, Nambung National Park', area: '퍼스 북쪽', d: '모래 위로 수많은 석회암 기둥이 솟은 남붕 국립공원의 사막입니다. 침식과 퇴적, 건조 기후의 자연을 관찰합니다.', subjects: ['지구과학', '지리'], img: img('e_pinnacles'), alt: '피너클스 사막의 석회암 기둥' },
+      { h: '대학 캠퍼스', en: 'University Campuses', area: '퍼스 (협의)', d: '대학 캠퍼스를 걷고 대학생과 이야기하며 서호주의 공부와 진로를 미리 그려 봅니다. 방문은 대학과 협의해 진행합니다.', subjects: ['진로'], img: img('e_campus'), alt: '대학 캠퍼스 잔디밭에서 공부하는 학생들' },
+    ],
+    note: '방문 가능 여부와 운영 시간은 시즌, 기관 사정, 예약에 따라 달라지며 일정 확정 전에 함께 확인합니다.',
   },
 
   students: {
