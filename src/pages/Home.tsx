@@ -1,9 +1,8 @@
 import { useT } from '../i18n';
 import { Photo, Head, CtaBand, src, Icon } from '../components/Parts';
-import { TourSummary } from '../components/Itinerary';
 
 export function Home() {
-  const { t, tours } = useT();
+  const { t } = useT();
   const h = t.home;
   return (
     <>
@@ -136,16 +135,6 @@ export function Home() {
           <div>
             <Head h={h.why.h} />
             <dl className="rows rows--en rv">{h.why.list.map((x) => <div key={x.en}><dt><span className="en" lang="en">{x.en}</span>{x.h}</dt><dd>{x.d}</dd></div>)}</dl>
-          </div>
-        </div>
-      </section>
-
-      <section className="sec sec--cream">
-        <div className="wrap">
-          <Head h={h.samples.h} lead={h.samples.lead} center />
-          <div className="tsums">
-            <TourSummary tour={tours.students} href="/itineraries/students" label={h.samples.link} />
-            <TourSummary tour={tours.teachers} href="/itineraries/teachers" label={h.samples.link} />
           </div>
         </div>
       </section>
