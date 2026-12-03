@@ -243,7 +243,9 @@ export const ko = {
       ],
       quote: '“학교와 학교를 연결하고, 배움과 경험을 연결하며, 학생과 교사가 교육에 집중할 수 있도록 서호주 현지에서 모든 과정을 세심하게 지원합니다.”',
     },
-    banner: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진', en: 'Beyond the Classroom', h: '교실을 넘어, 더 넓은 세상으로' },
+    banner: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진', // 사장님 제공 문구(2026-12-04) — '교실을 넘어, 더 넓은 세상으로' 대체
+      eyebrow: 'ABOUT US', h: '교육으로 한국과 호주를 잇다', en: 'Connecting Korea and Australia Through Education',
+      lead: 'EduQuest Australia는 서호주 퍼스를 기반으로 한국과 호주의 학교, 학생, 교사를 연결하는 교육 교류 및 스터디 투어 전문 기업입니다. 현지 교육 환경에 대한 이해를 바탕으로 학교의 교육 목표에 맞는 프로그램을 기획하고 운영합니다.' },
     intro: {
       // 사장님 제공 문구(2026-12-03) — '배움은 교실 안에서만…' 위
       pre: [

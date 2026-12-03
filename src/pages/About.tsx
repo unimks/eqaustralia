@@ -6,7 +6,7 @@ export function About() {
   const a = t.about;
   return (
     <>
-      <Banner img={a.banner} en={a.banner.en} h={a.banner.h} />
+      <Banner img={a.banner} en={a.banner.en} h={a.banner.h} eyebrow={a.banner.eyebrow} lead={a.banner.lead} />
       <section className="sec aintro">
         <div className="wrap aintro__in rv">
           <div className="aintro__pre">{a.intro.pre.map((x) => <p key={x}>{x}</p>)}</div>

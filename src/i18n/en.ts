@@ -236,7 +236,8 @@ export const en: Site = {
       ],
       quote: '“Connecting schools with schools and learning with experience, we look after every step in Western Australia so students and teachers can focus on learning.”',
     },
-    banner: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD', en: 'Beyond the Classroom', h: 'Beyond the classroom, into a wider world' },
+    banner: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD', eyebrow: 'ABOUT US', h: 'Connecting Korea and Australia Through Education', en: '',
+      lead: 'Based in Perth, Western Australia, EduQuest Australia specialises in educational exchange and study tours that connect schools, students and teachers in Korea and Australia. Drawing on our understanding of the local education landscape, we design and run programmes around each school’s learning goals.' },
     intro: {
       pre: [
         'EduQuest Australia (EQA) is a Perth-based company specialising in international education exchange and the design and delivery of education programmes. We connect schools and education institutions in Korea and Australia, offering local school exchange, overseas learning experiences for students, teacher professional learning, and visits to universities and research institutions.',

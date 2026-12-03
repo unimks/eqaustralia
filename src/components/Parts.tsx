@@ -54,13 +54,15 @@ export function CtaBand({ page }: { page: BandKey }) {
 }
 
 /** 페이지 맨 위: 홈과 같은 모양 — 크림 패널 안 둥근 사진, 그 아래 가운데 제목(한글 손글씨 메인 + 영어 작게) */
-export function Banner({ img, en, h }: { img: Img; en: string; h: string }) {
+export function Banner({ img, en, h, eyebrow, lead }: { img: Img; en: string; h: string; eyebrow?: string; lead?: string }) {
   return (
     <section className="toppanel hero">
       <div className="wrap">
         <Photo img={img} eager className="hero__img" sizes="100vw" />
         <div className="hero__txt hero__txt--c">
-          <h1><span className="hero__ko">{h}</span><span className="hero__en" lang="en">{en}</span></h1>
+          {eyebrow && <p className="eyebrow" lang="en">{eyebrow}</p>}
+          <h1><span className="hero__ko">{h}</span>{en && <span className="hero__en" lang="en">{en}</span>}</h1>
+          {lead && <p className="lead hero__lead">{lead}</p>}
         </div>
       </div>
     </section>
