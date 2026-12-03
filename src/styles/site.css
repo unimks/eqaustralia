@@ -429,3 +429,34 @@ main { display: block; }
   .tabs { gap: 20px; }
   .tabs a { font-size: 16px; }
 }
+
+/* ── 한국어 페이지: 한글이 메인(위·크게), 영어는 아래 작게 (사장님 2026-12-03) ── */
+html[lang='ko'] .philo li { display: flex; flex-direction: column; align-items: center; }
+html[lang='ko'] .philo__ko { order: 1; margin-top: 0; font-size: clamp(22px, 2vw, 28px); font-weight: 700; letter-spacing: -0.03em; color: var(--ink); }
+html[lang='ko'] .philo__en { order: 2; margin-top: 4px; font-size: 15px; font-weight: 500; letter-spacing: 0; color: var(--t3); }
+html[lang='ko'] .vm__box { display: flex; flex-direction: column; }
+html[lang='ko'] .vm__ko { order: 1; margin-top: 0; font-size: clamp(22px, 2.2vw, 30px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.35; color: var(--ink); }
+html[lang='ko'] .vm__h { order: 2; margin-top: 8px; font-size: 16px; font-weight: 500; letter-spacing: 0; color: var(--t2); }
+html[lang='ko'] .wwd a { display: flex; flex-direction: column; }
+html[lang='ko'] .wwd__ko { order: 1; margin-top: 0; font-size: 18px; font-weight: 700; color: var(--ink); }
+html[lang='ko'] .wwd__en { order: 2; margin-top: 2px; font-size: 15px; font-weight: 500; color: var(--t3); }
+html[lang='ko'] .tcard a { display: flex; flex-direction: column; }
+html[lang='ko'] .tcard__h { order: 1; }
+html[lang='ko'] .tcard .en { order: 2; margin: 4px 0 0; }
+html[lang='ko'] .oqra li { display: flex; flex-direction: column; }
+html[lang='ko'] .oqra h3 { order: 1; margin: 0 0 6px; font-size: clamp(26px, 2.6vw, 36px); font-weight: 800; line-height: 1.15; letter-spacing: -0.03em; color: var(--ink); }
+html[lang='ko'] .oqra__en { order: 2; margin-bottom: 12px; font-size: 17px; font-weight: 700; letter-spacing: 0; color: var(--green); }
+html[lang='ko'] .oqra li > p:last-child { order: 3; }
+html[lang='ko'] .aus__item > div { display: flex; flex-direction: column; }
+html[lang='ko'] .aus__item > div > * { order: 3; }
+html[lang='ko'] .aus__item h3 { order: 1; margin-bottom: 4px; }
+html[lang='ko'] .aus__item .en { order: 2; margin-bottom: 12px; }
+html[lang='ko'] .rows--en dt { display: flex; flex-direction: column; }
+html[lang='ko'] .rows--en dt .en { order: 2; margin: 4px 0 0; }
+html[lang='ko'] .ctab__in > div { display: flex; flex-direction: column; }
+html[lang='ko'] .ctab__in > div > * { order: 3; }
+html[lang='ko'] .ctab h2 { order: 1; }
+html[lang='ko'] .ctab .en { order: 2; margin: 8px 0 0; }
+html[lang='ko'] .pban__txt { display: flex; flex-direction: column; align-items: center; }
+html[lang='ko'] .pban h1 { order: 1; }
+html[lang='ko'] .pban__en { order: 2; margin: 14px 0 0; }
