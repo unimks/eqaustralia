@@ -7,6 +7,7 @@ export function About() {
   const a = t.about;
   return (
     <>
+      <Photo img={a.banner} eager className="pbanner" sizes="100vw" />
       <PageHero {...a.hero} />
       <section className="sec">
         <div className="wrap">
