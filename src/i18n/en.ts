@@ -39,7 +39,7 @@ export const en: Site = {
       en: 'Why Australia?',
       h: 'Why Australia?',
       sub: 'A place to experience diversity and learn about a wider world',
-      eyebrow: 'Discover Australia',
+      eyebrow: 'Why Australia?',
       img: { src: img('e_roo'), alt: 'A kangaroo looking straight ahead in front of bushland' },
       intro: [
         'Australia is a nation that spans an entire continent in the Southern Hemisphere, with vast natural landscapes, unique ecosystems, a multicultural society and a modern education system.',
@@ -266,7 +266,7 @@ export const en: Site = {
   },
 
   destinations: {
-    hero: { eyebrow: 'Learning sites in WA', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
+    hero: { eyebrow: 'Discover Australia', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
     list: [
       { h: 'Kings Park & Botanic Garden', en: 'Kings Park & Botanic Garden', area: 'Perth city', d: 'A large inner-city park with a botanic garden of Western Australian native plants, a treetop walkway above the bushland, and views over the city and Swan River.', subjects: ['Science · Environment', 'History'], img: img('e_treetop'), alt: 'The treetop walkway above the Kings Park bushland' },
       { h: 'Swan River & Perth City', en: 'Swan River & Perth City', area: 'Perth city', d: 'Walking Elizabeth Quay and the riverside, students see how the city grew around the river and what life in a modern Australian city looks like.', subjects: ['Society · Geography'], img: img('e_boatshed'), alt: 'The Blue Boat House on the Swan River, Perth' },
