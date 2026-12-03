@@ -284,9 +284,16 @@ export const en: Site = {
   destinations: {
     top: {
       img: { src: img('e_city'), alt: 'The Perth CBD and Swan River from Kings Park at sunset' },
-      en: 'Perth & Western Australia',
-      h: 'From city to nature, learning without borders',
-      d: 'Perth, the capital of Western Australia, sits on the Swan River and the Indian Ocean. University and museums in the city, and islands, desert and sea nearby, mean students can learn from both city and nature within a day.',
+      en: 'WHY PERTH?',
+      h: 'Why Perth?',
+      sub: 'Where Earth’s Ancient Past Meets the Future',
+      subEn: 'Perth and Western Australia',
+      d: [
+        'Western Australia holds ancient rocks that record the Earth’s early history, traces of early life, landscapes formed over hundreds of millions of years and unique ecosystems. This natural heritage is a living textbook for exploring the history of the Earth, how it changes and how life evolved.',
+        'Perth, the state capital, is the gateway to this ancient landscape and a city where advanced science and technology, future industries, education and research are growing. Through marine science, astronomy, life sciences, advanced resources and renewable energy, students can learn how nature and people, science and technology connect.',
+        'Perth is also a multicultural city. Exchanges with local schools let students experience Australian teaching and culture first-hand and broaden their outlook by talking with people from different backgrounds.',
+        'From the Earth’s long history to the science and technology that will shape our future, Perth and Western Australia are a special place to turn textbook knowledge into real experience and discover new questions and possibilities.',
+      ],
       whyH: 'Why Perth & Western Australia?',
       list: [
         { h: 'A Welcoming Environment', en: 'A Welcoming Environment', img: img('e_bridge'), alt: 'The Elizabeth Quay bridge and the Perth CBD' },

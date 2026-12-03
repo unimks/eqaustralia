@@ -14,7 +14,9 @@ export function Destinations() {
           <div className="dtop__txt">
             <p className="num" lang="en">{top.en}</p>
             <h1>{top.h}</h1>
-            <p className="center__d">{top.d}</p>
+            <p className="dtop__sub">{top.sub}</p>
+            <p className="dtop__subEn" lang="en">{top.subEn}</p>
+            <div className="dtop__d">{top.d.map((p) => <p key={p}>{p}</p>)}</div>
           </div>
           <h2 className="dtop__why" lang="en">{top.whyH}</h2>
           <ul className="wgrid">
