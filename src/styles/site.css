@@ -104,7 +104,7 @@ main { display: block; }
 
 /* ── 맨 위 크림 패널(헤더가 그 위에 얹힘) ── */
 /* 메뉴는 흰 바탕(사장님 2026-12-03), 크림 패널은 메뉴 아래에서 시작 */
-.toppanel { margin: 0 10px; padding: clamp(10px, 1.4vw, 20px) 0 clamp(36px, 4.5vw, 64px); border-radius: 22px; background: var(--cream); }
+.toppanel { margin: 0 10px; padding: clamp(10px, 1.4vw, 20px) 0 clamp(36px, 4.5vw, 64px); border-radius: 0; background: var(--cream); }
 .toppanel > .wrap { padding-inline: clamp(10px, 1.4vw, 20px); }
 .hero .hero__img { display: block; width: 100%; height: clamp(300px, 64vh, 720px); object-fit: cover; object-position: center 55%; border-radius: var(--r3); }
 .hero .hero__txt { padding-top: clamp(32px, 4vw, 52px); }
@@ -405,7 +405,7 @@ main { display: block; }
   .wwd { grid-template-columns: 1fr; }
   .philo { gap: 8px; }
   .philo__en { font-size: 19px; }
-  .toppanel { margin-inline: 6px; border-radius: 16px; }
+  .toppanel { margin-inline: 6px; }
   .toppanel > .wrap { padding-inline: 8px; }
   .toppanel { padding-top: 8px; }
   .cols4 { grid-template-columns: 1fr; }
