@@ -22,34 +22,10 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec" id="australia">
-        <div className="wrap">
-          <div className="aus__top rv">
-            <p className="num" lang="en">01 — {h.australia.en}</p>
-            <h2>{h.australia.h}</h2>
-            <p className="aus__sub">{h.australia.sub}</p>
-            <div className="aus__intro">{h.australia.intro.map((p) => <p key={p}>{p}</p>)}</div>
-          </div>
-          <ul className="aus">
-            {h.australia.list.map((x) => (
-              <li key={x.en} className="aus__item rv">
-                <span className="aus__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
-                <div>
-                  <p className="en" lang="en">{x.en}</p>
-                  <h3>{x.h}</h3>
-                  {x.d.map((p) => <p key={p}>{p}</p>)}
-                </div>
-              </li>
-            ))}
-          </ul>
-          <p className="aus__outro rv">{h.australia.outro}</p>
-        </div>
-      </section>
-
       <section className="sec">
         <div className="wrap">
           <div className="center rv">
-            <p className="num" lang="en">02 — {h.aboutUs.en}</p>
+            <p className="num" lang="en">01 — {h.aboutUs.en}</p>
             <h2>{h.aboutUs.h}</h2>
             <p className="center__d">{h.aboutUs.d}</p>
             <p className="more"><a className="arrow" href="/about">{h.aboutUs.link}</a></p>
@@ -59,7 +35,7 @@ export function Home() {
 
       <section className="sec">
         <div className="wrap">
-          <p className="num num--c rv" lang="en">03 — {h.philosophy.en}</p>
+          <p className="num num--c rv" lang="en">02 — {h.philosophy.en}</p>
           <ul className="philo">
             {h.philosophy.list.map((x) => (
               <li key={x.en} className="rv">
@@ -71,7 +47,7 @@ export function Home() {
           </ul>
           <div className="vm">
             <div className="vm__box vm__box--y rv">
-              <p className="num" lang="en">04 — {h.vision.en}</p>
+              <p className="num" lang="en">03 — {h.vision.en}</p>
               <p className="vm__h" lang="en">{h.vision.h}</p>
               <p className="vm__ko">{h.vision.ko}</p>
             </div>
@@ -86,7 +62,7 @@ export function Home() {
 
       <section className="sec" id="programs">
         <div className="wrap">
-          <p className="num num--c rv" lang="en">05 — {h.whatWeDo.en}</p>
+          <p className="num num--c rv" lang="en">04 — {h.whatWeDo.en}</p>
           <ul className="wwd">
             {h.whatWeDo.list.map((x) => (
               <li key={x.en} className="rv">
@@ -107,7 +83,7 @@ export function Home() {
 
       <section className="sec">
         <div className="wrap">
-          <Head num="06" en={h.themes.en} h={h.themes.h} lead={h.themes.lead} center />
+          <Head num="05" en={h.themes.en} h={h.themes.h} lead={h.themes.lead} center />
           <ul className="tgrid">
             {h.themes.list.map((x) => (
               <li key={x.en} className="tcard rv">
@@ -125,7 +101,7 @@ export function Home() {
 
       <section className="sec">
         <div className="wrap">
-          <Head num="07" en={h.approach.en} h={h.approach.h} lead={h.approach.lead} center />
+          <Head num="06" en={h.approach.en} h={h.approach.h} lead={h.approach.lead} center />
           <ol className="oqra">
             {h.approach.list.map((a, i) => (
               <li key={a.en} className="rv">
@@ -136,6 +112,30 @@ export function Home() {
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className="sec" id="australia">
+        <div className="wrap">
+          <div className="aus__top rv">
+            <p className="num" lang="en">07 — {h.australia.en}</p>
+            <h2>{h.australia.h}</h2>
+            <p className="aus__sub">{h.australia.sub}</p>
+            <div className="aus__intro">{h.australia.intro.map((p) => <p key={p}>{p}</p>)}</div>
+          </div>
+          <ul className="aus">
+            {h.australia.list.map((x) => (
+              <li key={x.en} className="aus__item rv">
+                <span className="aus__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
+                <div>
+                  <p className="en" lang="en">{x.en}</p>
+                  <h3>{x.h}</h3>
+                  {x.d.map((p) => <p key={p}>{p}</p>)}
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="aus__outro rv">{h.australia.outro}</p>
         </div>
       </section>
 
