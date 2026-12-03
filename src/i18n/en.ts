@@ -39,13 +39,15 @@ export const en: Site = {
       en: 'Why Australia?',
       h: 'Why Australia?',
       sub: 'A place to experience diversity and learn about a wider world',
+      eyebrow: 'Discover Australia',
+      img: { src: img('e_whale'), alt: 'A humpback whale breaching off Western Australia' },
       intro: [
         'Australia is a nation that spans an entire continent in the Southern Hemisphere, with vast natural landscapes, unique ecosystems, a multicultural society and a modern education system.',
         'Rainforests and coral reefs, deserts and grasslands, beautiful coastlines, modern cities and a wide range of education and research institutions sit side by side — rich resources for linking many subjects to real experience.',
         'In a new environment, students observe nature and society first-hand, talk with people from many cultural backgrounds, and extend what they have learned in class.',
       ],
       list: [
-        { h: 'Nature & Biodiversity', en: 'Nature & Biodiversity', img: img('e_whale'), alt: 'A humpback whale breaching off Western Australia', d: [
+        { h: 'Nature & Biodiversity', en: 'Nature & Biodiversity', img: img('e_quokka'), alt: 'A quokka on Rottnest Island', d: [
           'Long geographic isolation gave Australia its own ecosystems — home to kangaroos, koalas, quokkas and native plants found naturally nowhere else.',
           'Different climates and landscapes make excellent field learning about adaptation and evolution, how ecosystems interact, climate change and conservation.',
         ] },
@@ -264,7 +266,7 @@ export const en: Site = {
   },
 
   destinations: {
-    hero: { eyebrow: 'Discover Australia', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
+    hero: { eyebrow: 'Learning sites in WA', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
     list: [
       { h: 'Kings Park & Botanic Garden', en: 'Kings Park & Botanic Garden', area: 'Perth city', d: 'A large inner-city park with a botanic garden of Western Australian native plants, a treetop walkway above the bushland, and views over the city and Swan River.', subjects: ['Science · Environment', 'History'], img: img('e_treetop'), alt: 'The treetop walkway above the Kings Park bushland' },
       { h: 'Swan River & Perth City', en: 'Swan River & Perth City', area: 'Perth city', d: 'Walking Elizabeth Quay and the riverside, students see how the city grew around the river and what life in a modern Australian city looks like.', subjects: ['Society · Geography'], img: img('e_boatshed'), alt: 'The Blue Boat House on the Swan River, Perth' },

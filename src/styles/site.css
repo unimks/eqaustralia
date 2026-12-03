@@ -134,6 +134,10 @@ html[lang='ko'] .pcards .arrow { order: 3; }
 .dcard__h { font-size: clamp(21px, 1.8vw, 26px); line-height: 1.3; }
 .dcard__en { margin-top: 2px; font-size: 14px; color: var(--t3); }
 .dcard__d { margin: 12px 0 14px; color: var(--t2); line-height: 1.75; }
+.dcard__d + .dcard__d { margin-top: -4px; }
+.phero__more { margin-top: 18px; }
+.phero__more p { color: var(--t2); line-height: 1.8; }
+.phero__more p + p { margin-top: 10px; }
 @media (max-width: 960px) { .dgrid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .dgrid { grid-template-columns: 1fr; } }
 

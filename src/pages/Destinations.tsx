@@ -7,22 +7,16 @@ export function Destinations() {
   const a = t.home.australia;
   return (
     <>
-      <section className="sec aus-top" id="australia">
+      <div id="australia"><PageHero eyebrow={a.eyebrow} h={[a.h]} lead={a.sub} more={a.intro} img={a.img} /></div>
+      <section className="sec">
         <div className="wrap">
-          <div className="aus__top rv">
-            <h1 className="aus__h1">{a.h}</h1>
-            <p className="aus__sub">{a.sub}</p>
-            <div className="aus__intro">{a.intro.map((p) => <p key={p}>{p}</p>)}</div>
-          </div>
-          <ul className="aus">
+          <ul className="dgrid">
             {a.list.map((x) => (
-              <li key={x.en} className="aus__item rv">
-                <span className="aus__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
-                <div>
-                  <p className="en" lang="en">{x.en}</p>
-                  <h3>{x.h}</h3>
-                  {x.d.map((p) => <p key={p}>{p}</p>)}
-                </div>
+              <li key={x.en} className="dcard rv">
+                <span className="dcard__img"><img src={src(x.img, 800)} srcSet={`${src(x.img, 800)} 800w, ${src(x.img)} 1600w`} sizes="(max-width: 760px) 100vw, 33vw" alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
+                <h2 className="dcard__h">{x.h}</h2>
+                <p className="dcard__en" lang="en">{x.en}</p>
+                {x.d.map((p) => <p key={p} className="dcard__d">{p}</p>)}
               </li>
             ))}
           </ul>

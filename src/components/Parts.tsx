@@ -20,7 +20,7 @@ export function Head({ num, en, h, lead, center = false, children }: { num?: str
   );
 }
 
-export function PageHero({ eyebrow, h, lead, img, level = 1 }: { eyebrow: string; h: string[]; lead: string; img?: Img; level?: 1 | 2 }) {
+export function PageHero({ eyebrow, h, lead, more, img, level = 1 }: { eyebrow: string; h: string[]; lead: string; more?: string[]; img?: Img; level?: 1 | 2 }) {
   const H = level === 1 ? 'h1' : 'h2';
   return (
     <section className={`phero${img ? '' : ' phero--plain'}`}>
@@ -29,6 +29,7 @@ export function PageHero({ eyebrow, h, lead, img, level = 1 }: { eyebrow: string
           <p className="eyebrow">{eyebrow}</p>
           <H className="phero__h">{h.map((l) => <span key={l} className="ln">{l}</span>)}</H>
           <p className="lead">{lead}</p>
+          {more && <div className="phero__more">{more.map((x) => <p key={x}>{x}</p>)}</div>}
         </div>
         {img && <div className="phero__img"><Photo img={img} eager sizes="(max-width: 760px) 100vw, 55vw" /></div>}
       </div>
