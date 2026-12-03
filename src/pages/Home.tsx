@@ -24,12 +24,11 @@ export function Home() {
 
       <section className="sec sec--cream" id="australia">
         <div className="wrap">
-          <div className="aus__top">
-            <div className="head rv">
-              <p className="en"><span lang="en">{h.australia.en}</span> · {h.australia.label}</p>
-              <h2>{h.australia.h}</h2>
-            </div>
-            <div className="aus__intro rv">{h.australia.intro.map((p) => <p key={p}>{p}</p>)}</div>
+          <div className="aus__top rv">
+            <p className="en" lang="en">{h.australia.en}</p>
+            <h2>{h.australia.h}</h2>
+            <p className="aus__sub">{h.australia.sub}</p>
+            <div className="aus__intro">{h.australia.intro.map((p) => <p key={p}>{p}</p>)}</div>
           </div>
           <ul className="aus">
             {h.australia.list.map((x) => (
