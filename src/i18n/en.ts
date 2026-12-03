@@ -40,7 +40,7 @@ export const en: Site = {
       h: 'Why Australia?',
       sub: 'A place to experience diversity and learn about a wider world',
       eyebrow: 'Discover Australia',
-      img: { src: img('e_whale'), alt: 'A humpback whale breaching off Western Australia' },
+      img: { src: img('e_roo'), alt: 'A kangaroo looking straight ahead in front of bushland' },
       intro: [
         'Australia is a nation that spans an entire continent in the Southern Hemisphere, with vast natural landscapes, unique ecosystems, a multicultural society and a modern education system.',
         'Rainforests and coral reefs, deserts and grasslands, beautiful coastlines, modern cities and a wide range of education and research institutions sit side by side — rich resources for linking many subjects to real experience.',
