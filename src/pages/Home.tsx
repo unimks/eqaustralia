@@ -8,6 +8,7 @@ export function Home() {
   return (
     <>
       <section className="hero">
+        <Photo img={h.hero.img} eager className="hero__img" sizes="100vw" />
         <div className="wrap">
           <div className="hero__txt hero__txt--c">
             <p className="eyebrow">{h.hero.eyebrow}</p>
@@ -19,7 +20,6 @@ export function Home() {
             </p>
           </div>
         </div>
-        <div className="wrap wrap--wide"><Photo img={h.hero.img} eager className="hero__img" sizes="100vw" /></div>
       </section>
 
       <section className="sec">
