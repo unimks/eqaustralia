@@ -53,9 +53,12 @@ a:hover .arrow::after, .arrow:hover::after { transform: translateX(4px); }
 main { display: block; }
 .sec { padding: var(--sec) 0; }
 .sec--tight { padding-top: clamp(32px, 5vw, 64px); }
-.sec--cream { background: var(--cream); }
-.sec--grey { background: var(--cream); } /* 예전 이름 — 크림과 같음 */
-.sec--yellow { background: var(--cream); }
+/* 모든 페이지 바탕은 흰색(사장님 지시 2026-12-03). 예전 크림 섹션 이름은 남겨 두고 흰색으로.
+   흰 섹션이 이어질 때는 여백을 한 번만 두고 가는 선으로 나눈다. */
+.sec--cream, .sec--grey, .sec--yellow { background: var(--paper); }
+.sec + .sec { padding-top: 0; }
+.sec + .sec > .wrap { position: relative; padding-top: var(--sec); }
+.sec + .sec > .wrap::before { content: ''; position: absolute; top: 0; left: var(--gut); right: var(--gut); height: 1px; background: var(--line); }
 .head { max-width: 760px; margin-bottom: clamp(36px, 5vw, 64px); }
 .head--c { margin-inline: auto; text-align: center; }
 .head h2 + .lead { margin-top: 18px; }
@@ -307,7 +310,7 @@ main { display: block; }
 .ctab .btn { flex: none; }
 
 /* ── 푸터 ── */
-.ft { padding: clamp(56px, 7vw, 88px) 0 32px; background: var(--cream); font-size: 15px; color: var(--t2); }
+.ft { padding: clamp(56px, 7vw, 88px) 0 32px; border-top: 1px solid var(--line); background: var(--paper); font-size: 15px; color: var(--t2); }
 .ft__in { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 40px; }
 .ft__brand img { width: 220px; margin-bottom: 10px; }
 .ft__tag { margin-bottom: 14px; font-weight: 700; color: var(--green); }
