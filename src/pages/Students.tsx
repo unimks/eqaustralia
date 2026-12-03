@@ -72,7 +72,7 @@ export function Students() {
           <div className="cols3">{tour.support.list.map((g) => <div key={g.k} className="col col--line rv"><h3>{g.k}</h3><ul className="dots">{g.items.map((i) => <li key={i}>{i}</li>)}</ul></div>)}</div>
         </div>
       </section>
-      <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
+      <CtaBand page="students" />
     </>
   );
 }

@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { useT } from '../i18n';
-import { PageHero } from '../components/Parts';
+import { PageHero, CtaBand } from '../components/Parts';
 import { facts } from '../data/facts';
 
 // 상담·견적 문의 — 메일 앱을 열지 않고 페이지에서 바로 info@eqaustralia.com.au 로 보냄(FormSubmit).
@@ -92,6 +92,7 @@ export function Contact() {
           </aside>
         </div>
       </section>
+      <CtaBand page="contact" />
     </>
   );
 }

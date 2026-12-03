@@ -31,7 +31,7 @@ export function Experiences() {
           <div><h2>{e.workbook.h}</h2><p className="lead">{e.workbook.d}</p></div>
         </div>
       </section>
-      <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
+      <CtaBand page="experiences" />
     </>
   );
 }

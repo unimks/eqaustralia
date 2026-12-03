@@ -352,7 +352,6 @@ export const en: Site = {
     tabs: { students: 'Primary, 8 days', teachers: 'Teachers, 10 days' },
     plan: 'Plan',
     point: 'Learning focus',
-    custom: { h: 'Length and group can change', d: 'From short 3–5 day programmes to two weeks or more, for secondary students and institution groups.', btn: 'Ask for a tailored itinerary' },
   },
 
   contact: {
@@ -371,6 +370,18 @@ export const en: Site = {
       ph: { size: 'e.g. 24 students, 3 teachers', when: 'e.g. late July 2027', length: 'e.g. 8 days' },
     },
     side: { h: 'Contact us directly', phone: 'Phone', email: 'Email', hours: 'Perth time (UTC+8), one hour behind Seoul.' },
+  },
+
+  // Per-page closing band (CtaBand). Contact has no button.
+  bands: {
+    home: { en: 'Request a Proposal', h: 'Let’s design a programme for your school', d: 'Tell us your learning goals and the year level, group size and timing, and we will send a first itinerary and quote.', btn: 'Request a proposal', href: '/contact' },
+    about: { en: 'Korea × Australia', h: 'Connecting Korea and Australia through education', d: 'Based in Perth, EQA connects Korean schools with Western Australian places of learning. From school links to on-the-ground support, we will talk you through how we can work together.', btn: 'Talk to EQA', href: '/contact' },
+    students: { en: 'Learning in the World', h: 'Learning beyond the classroom, out in the world', d: 'A study tour where students learn by seeing, asking and doing. Start with the sample itinerary to see how each day is built.', btn: 'See the student sample itinerary', href: '/itineraries/students' },
+    teachers: { en: 'Learning in the World', h: 'Learning beyond the classroom, out in the world', d: 'Professional learning that takes teachers into Australian education settings. See how it fits together in the sample itinerary.', btn: 'See the teacher sample itinerary', href: '/itineraries/teachers' },
+    experiences: { en: 'Learning in the World', h: 'Learning beyond the classroom, out in the world', d: 'Choose from science, nature, history and culture experiences, and we will build the ones that match your school’s goals into the itinerary.', btn: 'Ask about experiences', href: '/contact' },
+    destinations: { en: 'An Open Classroom', h: 'Western Australia: one vast, open classroom', d: 'We link places across Perth and Western Australia to your curriculum themes and shape them into one itinerary.', btn: 'Ask about destinations', href: '/contact' },
+    itineraries: { en: 'Your Own Itinerary', h: 'Every school has its own learning goals', d: 'A sample itinerary is a starting point. We rebuild it around your goals, year level, group size, length and budget.', btn: 'Plan your school’s itinerary', href: '/contact' },
+    contact: { en: 'Start with EQA', h: 'A new chapter of learning begins with EQA', d: 'Nothing needs to be settled yet. Just tell us roughly when and who, and we can start planning together.' },
   },
 
   footer: {

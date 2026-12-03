@@ -1,3 +1,4 @@
+import { useT } from '../i18n';
 import type { ReactNode } from 'react';
 import type { Img } from '../i18n/ko';
 
@@ -37,12 +38,16 @@ export function PageHero({ eyebrow, h, lead, more, img, level = 1 }: { eyebrow: 
   );
 }
 
-export function CtaBand({ en = 'Request a Proposal', h, d, btn, href }: { en?: string; h: string; d: string; btn: string; href: string }) {
+/** 페이지 하단 노란 섹션 — 문구·버튼·링크는 i18n bands[page]. 버튼이 없으면(문의 페이지) 글만 */
+export type BandKey = 'home' | 'about' | 'students' | 'teachers' | 'experiences' | 'destinations' | 'itineraries' | 'contact';
+export function CtaBand({ page }: { page: BandKey }) {
+  const { t } = useT();
+  const b: { en: string; h: string; d: string; btn?: string; href?: string } = t.bands[page];
   return (
     <section className="ctab">
       <div className="wrap ctab__in rv">
-        <div><p className="en" lang="en">{en}</p><h2>{h}</h2><p>{d}</p></div>
-        <a className="btn btn--dark" href={href}>{btn}</a>
+        <div><p className="en" lang="en">{b.en}</p><h2>{b.h}</h2><p>{b.d}</p></div>
+        {b.btn && b.href && <a className="btn btn--dark" href={b.href}>{b.btn}</a>}
       </div>
     </section>
   );

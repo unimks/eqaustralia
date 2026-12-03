@@ -363,7 +363,6 @@ export const ko = {
     tabs: { students: '초등학생 8일', teachers: '교사 연수 10일' },
     plan: '주요 일정',
     point: '학습 포인트',
-    custom: { h: '기간과 대상은 바꿀 수 있어요', d: '3~5일 짧은 일정부터 2주 이상까지, 중·고등학생과 교육기관 단체에 맞춰 새로 짭니다.', btn: '맞춤 일정 문의' },
   },
 
   contact: {
@@ -382,6 +381,18 @@ export const ko = {
       ph: { size: '예) 학생 24명, 인솔 3명', when: '예) 2027년 7월 말', length: '예) 8일' },
     },
     side: { h: '직접 연락하기', phone: '전화', email: '이메일', hours: '퍼스 시간(UTC+8) 기준, 서울보다 1시간 늦습니다.' },
+  },
+
+  // 페이지별 하단 노란 섹션(CtaBand) 문구 — 사장님 2026-12-04 승인. 문의 페이지는 버튼 없음.
+  bands: {
+    home: { en: 'Request a Proposal', h: '우리 학교에 맞는 프로그램, 함께 설계해요', d: '학교의 교육 목표와 참가 학생·선생님의 학년, 인원, 시기를 알려 주시면 그에 맞는 첫 일정안과 견적을 보내 드립니다.', btn: '상담·견적 문의하기', href: '/contact' },
+    about: { en: 'Korea × Australia', h: '교육으로 연결되는 한국과 호주', d: '퍼스에 기반을 둔 EQA가 한국 학교와 서호주 교육 현장을 연결합니다. 학교 연결부터 현지 운영까지, 함께할 방법을 상담으로 안내해 드립니다.', btn: 'EQA와 상담하기', href: '/contact' },
+    students: { en: 'Learning in the World', h: '교실을 넘어, 세상 속에서 배우다', d: '학생들이 직접 보고 묻고 경험하며 배우는 스터디 투어, 샘플 일정으로 하루하루의 구성을 먼저 확인해 보세요.', btn: '학생 투어 샘플 일정 보기', href: '/itineraries/students' },
+    teachers: { en: 'Learning in the World', h: '교실을 넘어, 세상 속에서 배우다', d: '호주 교육 현장을 직접 보고 배우는 교사 연수, 샘플 일정으로 구성을 확인해 보세요.', btn: '교사 연수 샘플 일정 보기', href: '/itineraries/teachers' },
+    experiences: { en: 'Learning in the World', h: '교실을 넘어, 세상 속에서 배우다', d: '과학·자연·역사·문화 체험 가운데 우리 학교 교육 목표에 맞는 활동을 골라 일정에 담아 드립니다.', btn: '체험 프로그램 문의하기', href: '/contact' },
+    destinations: { en: 'An Open Classroom', h: '서호주, 하나의 거대한 열린 교실', d: '퍼스와 서호주 곳곳의 방문지를 수업 주제와 연결해 하나의 일정으로 구성해 드립니다.', btn: '방문지 구성 문의하기', href: '/contact' },
+    itineraries: { en: 'Your Own Itinerary', h: '모든 학교에는 저마다의 교육 목표가 있습니다', d: '샘플 일정은 출발점입니다. 학교의 목표와 학년, 인원, 기간, 예산에 맞춰 일정을 새로 짭니다.', btn: '우리 학교 일정 상담하기', href: '/contact' },
+    contact: { en: 'Start with EQA', h: '새로운 배움의 시작, EQA와 함께', d: '아직 정해진 것이 없어도 괜찮습니다. 생각하고 계신 시기와 대상만 알려 주셔도 함께 계획을 시작합니다.' },
   },
 
   footer: {

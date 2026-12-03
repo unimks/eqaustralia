@@ -19,7 +19,7 @@ export function About() {
           <p className="svc__q rv">{a.services.quote}</p>
         </div>
       </section>
-      <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
+      <CtaBand page="about" />
     </>
   );
 }

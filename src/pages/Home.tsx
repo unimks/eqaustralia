@@ -95,7 +95,7 @@ export function Home() {
         </div>
       </section>
 
-      <CtaBand en={h.final.en} h={h.final.h} d={h.final.d} btn={h.final.btn} href={t.ctaHref} />
+      <CtaBand page="home" />
     </>
   );
 }

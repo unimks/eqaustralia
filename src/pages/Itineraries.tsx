@@ -27,7 +27,7 @@ export function Itineraries({ which }: { which: string }) {
           {tour.pdf && <p className="more"><a className="arrow" href={tour.pdf} target="_blank" rel="noreferrer">{tourUi.pdf}</a></p>}
         </div>
       </section>
-      <CtaBand h={s.custom.h} d={s.custom.d} btn={s.custom.btn} href={t.ctaHref} />
+      <CtaBand page="itineraries" />
     </>
   );
 }
