@@ -34,7 +34,7 @@ export default function App() {
 
   return (
     <LangCtx.Provider value={{ lang, setLang }}>
-      <Header page={page} panel={page === 'home' || page === 'about'} />
+      <Header page={page} />
       <main id="main" tabIndex={-1} key={key}>
         {page === 'home' && <Home />}
         {page === 'about' && <About />}

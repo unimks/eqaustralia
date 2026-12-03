@@ -13,7 +13,7 @@
 a:hover .arrow::after, .arrow:hover::after { transform: translateX(4px); }
 
 /* ── 헤더 ── */
-.hd { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, 0.92); backdrop-filter: saturate(1.4) blur(12px); transition: box-shadow 0.25s; }
+.hd { position: sticky; top: 0; z-index: 50; background: #fff; backdrop-filter: saturate(1.4) blur(12px); transition: box-shadow 0.25s; }
 .hd--s { box-shadow: 0 1px 0 var(--line); }
 .hd__in { display: flex; align-items: center; gap: 24px; height: var(--header-h); }
 .hd__logo { display: flex; align-items: center; gap: 12px; flex: none; text-decoration: none; }
@@ -103,10 +103,9 @@ main { display: block; }
 .btn--white:hover { background: #fff; color: var(--ink); }
 
 /* ── 맨 위 크림 패널(헤더가 그 위에 얹힘) ── */
-.toppanel { margin: calc(10px - var(--header-h)) 10px 0; padding: calc(var(--header-h) - 10px) 0 clamp(36px, 4.5vw, 64px); border-radius: 22px; background: var(--cream); }
-.toppanel > .wrap { padding-inline: calc(var(--gut) - 10px); }
-.hd--panel { background: transparent; backdrop-filter: none; }
-.hd--panel .hd__burger { background: transparent; }
+/* 메뉴는 흰 바탕(사장님 2026-12-03), 크림 패널은 메뉴 아래에서 시작 */
+.toppanel { margin: 0 10px; padding: clamp(10px, 1.4vw, 20px) 0 clamp(36px, 4.5vw, 64px); border-radius: 22px; background: var(--cream); }
+.toppanel > .wrap { padding-inline: clamp(10px, 1.4vw, 20px); }
 .hero .hero__img { display: block; width: 100%; height: clamp(300px, 64vh, 720px); object-fit: cover; object-position: center 55%; border-radius: var(--r3); }
 .hero .hero__txt { padding-top: clamp(32px, 4vw, 52px); }
 
@@ -407,7 +406,8 @@ main { display: block; }
   .philo { gap: 8px; }
   .philo__en { font-size: 19px; }
   .toppanel { margin-inline: 6px; border-radius: 16px; }
-  .toppanel > .wrap { padding-inline: calc(var(--gut) - 6px); }
+  .toppanel > .wrap { padding-inline: 8px; }
+  .toppanel { padding-top: 8px; }
   .cols4 { grid-template-columns: 1fr; }
   .oqra { grid-template-columns: 1fr; row-gap: 0; }
   .oqra li, .oqra li + li { padding: 22px 0 26px; border-left: 0; }

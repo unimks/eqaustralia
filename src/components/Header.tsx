@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useT, langs, langLabel } from '../i18n';
 
-export function Header({ page, panel = false }: { page: string; panel?: boolean }) {
+export function Header({ page }: { page: string }) {
   const { t, lang, setLang } = useT();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -28,7 +28,7 @@ export function Header({ page, panel = false }: { page: string; panel?: boolean 
     </div>
   );
   return (
-    <header className={`hd${scrolled ? ' hd--s' : ''}${panel && !scrolled ? ' hd--panel' : ''}`}>
+    <header className={`hd${scrolled ? ' hd--s' : ''}`}>
       <a className="skip" href="#main">{t.skip}</a>
       <div className="hd__in wrap">
         <a className="hd__logo" href="/" aria-label={`${t.brand.name} ${lang === 'ko' ? '홈' : 'home'}`}>
