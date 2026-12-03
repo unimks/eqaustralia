@@ -22,6 +22,31 @@ export function Home() {
         </div>
       </section>
 
+      <section className="sec sec--cream" id="australia">
+        <div className="wrap">
+          <div className="aus__top">
+            <div className="head rv">
+              <p className="en"><span lang="en">{h.australia.en}</span> · {h.australia.label}</p>
+              <h2>{h.australia.h}</h2>
+            </div>
+            <div className="aus__intro rv">{h.australia.intro.map((p) => <p key={p}>{p}</p>)}</div>
+          </div>
+          <ul className="aus">
+            {h.australia.list.map((x) => (
+              <li key={x.en} className="aus__item rv">
+                <span className="aus__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
+                <div>
+                  <p className="en" lang="en">{x.en}</p>
+                  <h3>{x.h}</h3>
+                  {x.d.map((p) => <p key={p}>{p}</p>)}
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="aus__outro rv">{h.australia.outro}</p>
+        </div>
+      </section>
+
       <section className="sec">
         <div className="wrap split">
           <div>
