@@ -69,13 +69,14 @@ const en: Record<'students' | 'teachers', Tour> = {
       ],
     },
     support: {
-      h: [['What we look after', 'in Perth']],
+      h: [['From planning', 'to delivery']],
       list: [
         { k: 'School links', items: ['A local school matched to your goals and ages', 'Lessons, buddies and exchange activities arranged'] },
         { k: 'Programme design', items: ['Learning themes for each visit', 'School, nature, science and culture connected'] },
         { k: 'Transport', items: ['Airport arrival and departure', 'Every transfer in a vehicle sized for the group'] },
         { k: 'Meals and stay', items: ['Restaurants booked, picnic lunches and snacks', 'Accommodation chosen for location and safety'] },
         { k: 'On the ground', items: ['One coordinator for the whole programme', 'Weather and plan changes handled locally'] },
+        { k: 'Safety and emergency response', items: ['WA Department of Education study tour requirements, such as insurance and supervision, checked together before departure', 'Emergency contacts and local response agreed together when the itinerary is confirmed'] },
       ],
     },
     note: 'School lessons, camps and visits are arranged with each school and venue in consultation, and the day order may change with their timetables.',
@@ -186,13 +187,15 @@ const ko: typeof en = {
       ],
     },
     support: {
-      h: [['퍼스 현지에서', '챙기는 것']],
+      h: [['기획부터', '현지 운영까지']],
       list: [
         { k: '현지 학교 연결', items: ['교육목표와 학생 연령에 맞는 현지 학교 연결', '정규수업·버디·학생교류 활동 조율'] },
         { k: '맞춤형 프로그램 기획', items: ['방문지별 학습주제와 교육 포인트', '학교·자연·과학·문화 체험의 교육적 연계'] },
         { k: '차량 및 이동', items: ['공항 픽업·샌딩', '단체에 맞는 차량으로 전 일정 이동'] },
         { k: '식사와 숙박', items: ['식당 사전예약, 피크닉 런치·간식 준비', '위치와 안전을 고려한 숙소 선정'] },
-        { k: '현지 운영과 비상 대응', items: ['전 일정 한 명의 코디네이터', '날씨·일정 변화에 현지에서 바로 대응'] },
+        { k: '현지 운영', items: ['전 일정 한 명의 코디네이터', '날씨·일정 변화에 현지에서 바로 대응'] },
+        // 안전 관리 항목(사장님 2026-12-03): 확정된 안전 정책·보험 조건이 아직 없어 "출발 전 함께 확인"으로만 쓴다.
+        { k: '안전 관리 및 비상 대응', items: ['보험·인솔 감독 등 서호주 교육부 스터디 투어 요건을 출발 전 함께 확인', '비상연락체계와 현지 대응 방법을 일정 확정 때 함께 정리'] },
       ],
     },
     note: '학교 수업·캠프·방문 일정은 각 학교와 기관과의 협의를 통해 진행하며, 학교 시간표에 따라 요일 순서가 바뀔 수 있습니다.',
