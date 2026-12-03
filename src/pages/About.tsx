@@ -1,5 +1,5 @@
 import { useT } from '../i18n';
-import { Head, Photo, CtaBand, Banner } from '../components/Parts';
+import { Head, CtaBand, Banner } from '../components/Parts';
 import { facts } from '../data/facts';
 
 export function About() {
@@ -42,16 +42,6 @@ export function About() {
         </div>
       </section>
       <CtaBand h={t.home.final.h} d={t.home.final.d} btn={t.home.final.btn} href={t.ctaHref} />
-      <section className="sec" id="company">
-        <div className="wrap split">
-          <div className="split__img rv"><Photo img={a.company.img} /></div>
-          <div>
-            <Head h={a.company.h} lead={a.company.lead} />
-            <dl className="dl rv">{a.company.rows.map((r) => <div key={r.k}><dt>{r.k}</dt><dd>{r.v}</dd></div>)}</dl>
-            <p className="more"><a className="arrow" href={facts.abn.url} target="_blank" rel="noreferrer">{a.company.lookup}</a></p>
-          </div>
-        </div>
-      </section>
     </>
   );
 }
