@@ -293,7 +293,7 @@ export const ko = {
   // 호주 알아보기(옛 이름 교육 여행지, 사장님 지시 2026-12-03) — 장소 일반 정보만. 방문은 시즌·운영·기관 협의에 따라 확정.
   destinations: {
     top: {
-      img: { src: img('e_city'), alt: '해 질 무렵 킹스파크에서 내려다본 퍼스 도심과 스완강' },
+      img: { src: img('e_crawley'), alt: '퍼스 스완강 위의 블루 보트하우스와 나무 잔교' }, // Unsplash: Arnel Lampute (사장님 제공 2026-12-03)
       // 사장님 제공 원문(2026-12-03) 그대로
       en: 'WHY PERTH?',
       h: '왜 퍼스인가?',

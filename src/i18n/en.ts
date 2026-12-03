@@ -284,7 +284,7 @@ export const en: Site = {
 
   destinations: {
     top: {
-      img: { src: img('e_city'), alt: 'The Perth CBD and Swan River from Kings Park at sunset' },
+      img: { src: img('e_crawley'), alt: 'The Blue Boat House and its jetty on the Swan River, Perth' },
       en: 'WHY PERTH?',
       h: 'Why Perth?',
       sub: 'Where Earth’s Ancient Past Meets the Future',
