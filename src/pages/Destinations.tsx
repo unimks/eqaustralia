@@ -51,7 +51,7 @@ export function Destinations() {
           <p className="note">{d.note}</p>
         </div>
       </section>
-      <div id="australia"><PageHero eyebrow={a.eyebrow} h={[a.h]} lead={a.sub} more={a.intro} img={a.img} level={2} /></div>
+      <div id="australia" className="divtop"><PageHero eyebrow={a.eyebrow} h={[a.h]} lead={a.sub} more={a.intro} img={a.img} level={2} /></div>
       <section className="sec">
         <div className="wrap">
           <ul className="dgrid">

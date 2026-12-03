@@ -21,7 +21,7 @@
   --r3: 20px;
   --wrap: 1240px;
   --gut: clamp(20px, 4.5vw, 48px);
-  --sec: clamp(72px, 10vw, 136px);
+  --sec: clamp(56px, 7vw, 96px); /* 섹션 간격 줄임(사장님 2026-12-03, 예전 72–136px) */
   --header-h: 76px;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
