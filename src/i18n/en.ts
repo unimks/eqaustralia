@@ -243,23 +243,6 @@ export const en: Site = {
         'Drawing on Western Australia’s natural environment, cultural heritage and education and science infrastructure, we design tailored programmes around each school’s and institution’s learning goals. From planning to delivery on the ground, we support students and teachers to experience, connect and broaden their learning in a new environment.',
       ],
     },
-    mission: {
-      h: 'What we do',
-      list: [
-        { h: 'Start from learning goals', d: 'Programmes begin with the goals set by the school or institution, not a sightseeing schedule.' },
-        { h: 'Run locally', d: 'Our Perth team handles school and institution liaison, transport, accommodation, meals and interpreting.' },
-        { h: 'Learning on record', d: 'Student and teacher workbooks turn each day’s experience into thinking and practice.' },
-      ],
-    },
-    values: {
-      h: 'What we stand by',
-      list: [
-        { h: 'Safety', d: 'We check the WA Department of Education overseas study tour conditions, insurance and supervision requirements with you before departure.' },
-        { h: 'Accuracy', d: 'We never call a visit confirmed until it is. School and institution visits are arranged through consultation.' },
-        { h: 'Respect', d: 'We prepare students to engage respectfully with different school cultures and ways of life.' },
-        { h: 'Depth', d: 'Rather than seeing a lot, we make time to look closely and think in one place.' },
-      ],
-    },
     company: {
       h: 'Operating company',
       lead: 'EduQuest Australia is a registered business name of Perth company Madang Group Pty Ltd, which also runs Korean-language WA tours WoW Hoju and charter transport Beyond Perth.',
@@ -271,14 +254,6 @@ export const en: Site = {
       ],
       lookup: 'Check on ABN Lookup',
       img: { src: img('e_skyline'), alt: 'The Perth CBD seen from Kings Park' },
-    },
-    perth: {
-      h: 'Why Perth, Western Australia?',
-      list: [
-        { h: 'One hour from Korea', d: 'Perth is UTC+8, one hour behind Seoul, so there is little jet lag.' },
-        { h: 'Sunny weather', d: 'About 3,200 hours of sunshine a year — well suited to programmes with lots of outdoor learning.' },
-        { h: 'City and nature close together', d: 'Universities and museums, river and Indian Ocean, islands and desert are all within a day’s reach.' },
-      ],
     },
   },
 

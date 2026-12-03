@@ -1,9 +1,8 @@
 import { useT } from '../i18n';
-import { Head, CtaBand, Banner } from '../components/Parts';
-import { facts } from '../data/facts';
+import { CtaBand, Banner } from '../components/Parts';
 
 export function About() {
-  const { t, lang } = useT();
+  const { t } = useT();
   const a = t.about;
   return (
     <>
@@ -11,26 +10,6 @@ export function About() {
       <section className="sec aintro">
         <div className="wrap aintro__in rv">
           <div className="aintro__pre">{a.intro.pre.map((x) => <p key={x}>{x}</p>)}</div>
-        </div>
-      </section>
-      <section className="sec">
-        <div className="wrap">
-          <div className="quote rv"><p className="quote__en">{t.brand.tagline}</p><p>{t.brand.taglineKo}</p></div>
-          <Head h={a.mission.h} />
-          <div className="cols3">{a.mission.list.map((m) => <div key={m.h} className="col rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
-        </div>
-      </section>
-      <section className="sec sec--cream">
-        <div className="wrap">
-          <Head h={a.values.h} />
-          <div className="cols4">{a.values.list.map((m, i) => <div key={m.h} className="col rv"><span className="steps__n">{String(i + 1).padStart(2, '0')}</span><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
-        </div>
-      </section>
-      <section className="sec">
-        <div className="wrap">
-          <Head h={a.perth.h} />
-          <div className="cols3">{a.perth.list.map((m) => <div key={m.h} className="col rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
-          <p className="src">{lang === 'ko' ? '출처' : 'Source'}: <a href={facts.sunshine.url} target="_blank" rel="noreferrer">Wikipedia — Perth</a></p>
         </div>
       </section>
       <section className="sec">
