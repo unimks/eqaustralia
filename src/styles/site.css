@@ -105,7 +105,7 @@ main { display: block; }
 
 /* ── 맨 위 크림 패널(헤더가 그 위에 얹힘) ── */
 /* 메뉴는 흰 바탕(사장님 2026-12-03), 크림 패널은 메뉴 아래에서 시작 */
-.toppanel { margin: 0 10px; padding: clamp(10px, 1.4vw, 20px) 0 clamp(36px, 4.5vw, 64px); border-radius: 0; background: var(--cream); }
+.toppanel { margin: 0 10px; padding: clamp(10px, 1.4vw, 20px) 0 clamp(36px, 4.5vw, 64px); border-radius: 0; background: transparent; } /* 배경색 없앰(사장님 2026-12-03) */
 .toppanel > .wrap { padding-inline: clamp(10px, 1.4vw, 20px); }
 .toppanel + .sec { padding-top: calc(var(--sec) / 2); } /* 탑 배너 아래 간격 절반(사장님 2026-12-03) */
 .hero .hero__img { display: block; width: 100%; height: clamp(300px, 64vh, 720px); object-fit: cover; object-position: center 55%; border-radius: var(--r3); }
