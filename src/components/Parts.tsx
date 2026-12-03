@@ -20,13 +20,14 @@ export function Head({ en, h, lead, center = false, children }: { en?: string; h
   );
 }
 
-export function PageHero({ eyebrow, h, lead, img }: { eyebrow: string; h: string[]; lead: string; img?: Img }) {
+export function PageHero({ eyebrow, h, lead, img, level = 1 }: { eyebrow: string; h: string[]; lead: string; img?: Img; level?: 1 | 2 }) {
+  const H = level === 1 ? 'h1' : 'h2';
   return (
     <section className={`phero${img ? '' : ' phero--plain'}`}>
       <div className="wrap phero__in">
         <div className="phero__txt">
           <p className="eyebrow">{eyebrow}</p>
-          <h1>{h.map((l) => <span key={l} className="ln">{l}</span>)}</h1>
+          <H className="phero__h">{h.map((l) => <span key={l} className="ln">{l}</span>)}</H>
           <p className="lead">{lead}</p>
         </div>
         {img && <div className="phero__img"><Photo img={img} eager sizes="(max-width: 760px) 100vw, 55vw" /></div>}
@@ -41,6 +42,19 @@ export function CtaBand({ en = 'Request a Proposal', h, d, btn, href }: { en?: s
       <div className="wrap ctab__in rv">
         <div><p className="en" lang="en">{en}</p><h2>{h}</h2><p>{d}</p></div>
         <a className="btn btn--dark" href={href}>{btn}</a>
+      </div>
+    </section>
+  );
+}
+
+/** 페이지 맨 위 큰 사진 + 가운데 제목(영문 작은 글, 한글 메인) */
+export function Banner({ img, en, h }: { img: Img; en: string; h: string }) {
+  return (
+    <section className="pban">
+      <Photo img={img} eager className="pban__img" sizes="100vw" />
+      <div className="wrap pban__txt">
+        <p className="pban__en" lang="en">{en}</p>
+        <h1>{h.split(/(?<=,)\s/).map((part, i) => <span key={part}>{i > 0 && ' '}<span className="nowrap">{part}</span></span>)}</h1>
       </div>
     </section>
   );

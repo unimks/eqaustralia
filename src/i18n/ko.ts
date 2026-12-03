@@ -179,7 +179,7 @@ export const ko = {
     },
   },
   about: {
-    banner: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진' },
+    banner: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진', en: 'Beyond the Classroom', h: '교실을 넘어, 더 넓은 세상으로' },
     hero: { eyebrow: '회사 소개', h: ['교실 밖에서', '배움이 자라도록'], lead: 'EduQuest Australia는 서호주 퍼스에 있는 글로벌 교육 프로그램 전문 기업입니다. 한국의 학생과 선생님이 호주의 교육과 사회를 직접 경험하고, 그 경험을 자기 배움과 교실로 가져가도록 돕습니다.' },
     mission: {
       h: '우리가 하는 일',
