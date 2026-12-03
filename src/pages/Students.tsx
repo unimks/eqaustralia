@@ -1,6 +1,5 @@
 import { useT } from '../i18n';
 import { PageHero, Head, Photo, CtaBand } from '../components/Parts';
-import { TourSummary } from '../components/Itinerary';
 
 export function Students() {
   const { t, tours } = useT();
@@ -29,12 +28,6 @@ export function Students() {
         <div className="wrap">
           <Head h={s.levels.h} />
           <div className="cols3">{s.levels.list.map((m) => <div key={m.h} className="col col--line rv"><h3>{m.h}</h3><p>{m.d}</p></div>)}</div>
-        </div>
-      </section>
-      <section className="sec sec--yellow">
-        <div className="wrap">
-          <Head h={s.sample.h} />
-          <div className="tsums tsums--one"><TourSummary tour={tour} href="/itineraries/students" label={s.sample.link} /></div>
         </div>
       </section>
       <section className="sec">
