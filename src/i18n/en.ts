@@ -366,17 +366,8 @@ export const en: Site = {
   },
 
   experiences: {
-    hero: { eyebrow: 'Educational Experiences', h: ['All of Western Australia', 'becomes the classroom'], lead: 'We choose places by curriculum-linked themes, and turn experiences into learning with activities before and after each visit.', img: { src: img('e_bikes'), alt: 'Students cycling around the island' } },
-    list: [
-      { h: 'Nature & ecology', d: 'On Rottnest Island, a natural classroom, observe quokkas and coastal ecosystems and learn how people and wildlife live together.', places: ['Rottnest Island', 'Wildlife park', 'Kings Park botanic garden'], subject: 'Science · Environment', img: img('e_quokka') },
-      { h: 'Earth & space', d: 'Meet deep time among the limestone pillars of the Pinnacles, and the Southern Cross and Milky Way under dark skies.', places: ['The Pinnacles', 'Perth Observatory'], subject: 'Earth science', img: img('e_stars') },
-      { h: 'Science inquiry', d: 'Touch, experiment and ask "why?" at hands-on science centres and museums.', places: ['Scitech', 'WA Museum Boola Bardip'], subject: 'Science · Inquiry', img: img('e_kids') },
-      { h: 'Sea & history', d: 'In the port city of Fremantle, explore how the sea shaped Western Australian history and life. Whale watching is possible in season.', places: ['Fremantle', 'WA Maritime Museum', 'Whale watching (seasonal)'], subject: 'History · Society', img: img('e_whale') },
-      { h: 'Culture & diversity', d: 'Learn about Aboriginal culture and connection to Country, migration and multicultural society, and Korea–Australia ties through the Korean War memorial.', places: ['Kings Park', 'WA Museum Boola Bardip'], subject: 'Society · Global citizenship', img: img('e_boab') },
-      { h: 'City & careers', d: 'Walk a university campus, talk with university students, and picture study, work and city life in Western Australia.', places: ['University campus (by arrangement)', 'Perth city'], subject: 'Careers', img: img('e_campus') },
-    ],
+    eyebrow: 'Educational Experiences',
     workbook: { h: 'EQA Workbook', d: 'See, listen, feel, think, record. A workbook with observation points and questions for each place, for short writing, drawings and new English expressions.' },
-    note: 'Places may change with the season, operating schedules and arrangements with each institution.',
   },
 
   itineraries: {

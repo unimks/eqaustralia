@@ -542,3 +542,6 @@ h2.h-regular { font-weight: 400; letter-spacing: -0.02em; }
 .dtop__d { max-width: 760px; margin: clamp(24px, 3vw, 36px) auto 0; text-align: left; }
 .dtop__d p { font-size: clamp(16px, 1.2vw, 18px); line-height: 1.85; color: var(--t2); }
 .dtop__d p + p { margin-top: 14px; }
+
+/* 호주 알아보기: 버튼 ↔ 구분선 간격 맞춤 */
+.dtop + .divtop { margin-top: calc(var(--sec) / 4); }
