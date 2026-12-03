@@ -91,7 +91,7 @@ main { display: block; }
 .hero__motto span:last-child { font-size: clamp(16px, 1.3vw, 18px); color: var(--t2); }
 .hero__btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
 /* 메뉴 바로 아래 화면 폭 가득, 틈 없이 */
-.hero .hero__img { display: block; width: 100%; height: clamp(320px, 62vh, 680px); object-fit: cover; object-position: center 45%; border-radius: 0; }
+.hero .hero__img { display: block; width: 100%; height: clamp(320px, 66vh, 720px); object-fit: cover; object-position: center 55%; border-radius: 0; }
 
 /* ── 첫 화면: 사진 위에 글 ── */
 .hero--over { position: relative; display: grid; min-height: clamp(560px, 82vh, 820px); padding: 0; overflow: hidden; color: #fff; }

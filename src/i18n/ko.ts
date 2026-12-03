@@ -36,7 +36,8 @@ export const ko = {
       primary: '프로그램 살펴보기',
       primaryHref: '/#programs',
       secondary: '상담·견적 문의',
-      img: { src: img('e_perth'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진' },
+      // AI 생성 이미지(chatgpt.com, 사장님 제공 2026-12-03) — 실제 운영 사진으로 교체 전까지 시안용
+      img: { src: img('e_dunes'), alt: '모래 언덕 관목 숲에 둥글게 앉아 선생님 설명을 듣는 학생들(연출 이미지)' },
     },
     australia: {
       en: 'Why Australia?',

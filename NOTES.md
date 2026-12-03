@@ -22,6 +22,7 @@
 ## 대기
 - [ ] info@eqaustralia.com.au FormSubmit 활성화
 - [ ] 실제 프로그램 운영 사진 받으면 교체(특히 학생·교사 활동)
+- [ ] 홈 첫 화면 사진 e_dunes 는 AI 생성 이미지(chatgpt.com, 2026-12-03 사장님 지정). 공식 오픈 전 실제 사진으로 바꾸거나 '연출 이미지' 표기 결정 필요(가이드라인 13)
 - [ ] 로고 원본(벡터) 받으면 교체
 - [ ] 영어 버전(en.ts)
 - [ ] 도메인 eqaustralia.com.au 연결 시 index.html 의 noindex 제거
