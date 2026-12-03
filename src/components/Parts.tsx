@@ -47,17 +47,14 @@ export function CtaBand({ en = 'Request a Proposal', h, d, btn, href }: { en?: s
   );
 }
 
-/** 페이지 맨 위: 크림 패널 안 둥근 사진 + 사진 위 가운데 제목(영문 작은 글, 한글 메인) */
+/** 페이지 맨 위: 홈과 같은 모양 — 크림 패널 안 둥근 사진, 그 아래 가운데 제목(한글 손글씨 메인 + 영어 작게) */
 export function Banner({ img, en, h }: { img: Img; en: string; h: string }) {
   return (
-    <section className="toppanel">
+    <section className="toppanel hero">
       <div className="wrap">
-        <div className="pban">
-          <Photo img={img} eager className="pban__img" sizes="100vw" />
-          <div className="pban__txt">
-            <p className="pban__en" lang="en">{en}</p>
-            <h1>{h.split(/(?<=,)\s/).map((part, i) => <span key={part}>{i > 0 && ' '}<span className="nowrap">{part}</span></span>)}</h1>
-          </div>
+        <Photo img={img} eager className="hero__img" sizes="100vw" />
+        <div className="hero__txt hero__txt--c">
+          <h1><span className="hero__ko">{h}</span><span className="hero__en" lang="en">{en}</span></h1>
         </div>
       </div>
     </section>

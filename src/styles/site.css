@@ -107,7 +107,7 @@ main { display: block; }
 /* 메뉴는 흰 바탕(사장님 2026-12-03), 크림 패널은 메뉴 아래에서 시작 */
 .toppanel { margin: 0 10px; padding: clamp(10px, 1.4vw, 20px) 0 clamp(36px, 4.5vw, 64px); border-radius: 0; background: var(--cream); }
 .toppanel > .wrap { padding-inline: clamp(10px, 1.4vw, 20px); }
-.toppanel + .sec:not(.aintro) { padding-top: calc(var(--sec) / 2); } /* 탑 배너 아래 간격 절반(사장님 2026-12-03) */
+.toppanel + .sec { padding-top: calc(var(--sec) / 2); } /* 탑 배너 아래 간격 절반(사장님 2026-12-03) */
 .hero .hero__img { display: block; width: 100%; height: clamp(300px, 64vh, 720px); object-fit: cover; object-position: center 55%; border-radius: var(--r3); }
 .hero .hero__txt { padding-top: clamp(32px, 4vw, 52px); }
 
@@ -276,7 +276,7 @@ main { display: block; }
 .pban__en { margin-bottom: 14px; font-size: clamp(16px, 1.6vw, 22px); font-weight: 700; letter-spacing: 0.04em; color: var(--yellow); text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }
 .pban h1 .nowrap { display: inline-block; }
 .pban h1 { color: #fff; font-size: clamp(32px, 5vw, 64px); text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35); }
-.toppanel + .aintro { padding-top: clamp(56px, 7vw, 96px); }
+.toppanel + .aintro { padding-top: calc(var(--sec) / 2); }
 .phero__h:is(h2) { font-size: clamp(32px, 4.4vw, 56px); line-height: 1.2; }
 .phero { padding: clamp(32px, 6vw, 80px) 0 clamp(48px, 7vw, 96px); }
 .phero__in { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(32px, 5vw, 80px); align-items: center; }
