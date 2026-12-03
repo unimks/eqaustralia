@@ -3,9 +3,9 @@ import { readFileSync, existsSync } from 'node:fs';
 import { ko } from './ko';
 
 const all = JSON.stringify(ko);
-it('필수 메뉴: 회사 소개·학생 스터디 투어·교사 연수·교육 체험·샘플 일정·상담 문의', () => {
+it('필수 메뉴: 회사 소개·학생 스터디 투어·교사 연수·교육 체험·상담 문의 (샘플 일정 메뉴는 사장님 지시로 삭제 2026-12-03, 페이지는 본문 링크로 유지)', () => {
   const labels = ko.nav.map((n) => n.label).concat(ko.cta);
-  for (const m of ['회사 소개', '학생 스터디 투어', '교사 연수', '교육 체험', '샘플 일정', '상담·견적 문의']) expect(labels).toContain(m);
+  for (const m of ['회사 소개', '학생 스터디 투어', '교사 연수', '교육 체험', '상담·견적 문의']) expect(labels).toContain(m);
 });
 it('학교 이름·확정 파트너 단정 없음', () => {
   for (const bad of ['공주', '공식 파트너', '협약', '업계 최고', '1위']) expect(all).not.toContain(bad);

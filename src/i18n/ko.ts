@@ -20,7 +20,6 @@ export const ko = {
     { label: '학생 스터디 투어', href: '/students' },
     { label: '교사 연수', href: '/teachers' },
     { label: '교육 체험', href: '/experiences' },
-    { label: '샘플 일정', href: '/itineraries' },
   ],
   cta: '상담·견적 문의',
   ctaHref: '/contact',

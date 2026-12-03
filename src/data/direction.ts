@@ -30,7 +30,7 @@ export const direction: {
   display: { value: 'Pretendard Variable', basis: 'EQA 프로그램 안내서가 나눔고딕 계열 고딕 — 같은 결의 현대 한글 고딕, 한·영 모두 지원(영어 버전 대비)', from: 'user:2026-12-02 EQA 자료 — EQA 프로그램 최종/Document fonts' },
   logo: { value: '명함의 스탬프 글자 EQA + EDUQUEST AUSTRALIA 워드마크(투명 PNG로 추출)', basis: '업체가 실제 쓰는 로고', from: 'user:2026-12-02 EQA 자료 — EduQuest BC.jpg' },
   photos: { value: '교육 활동 사진은 Unsplash+·Unsplash, 서호주 현장은 대표 촬영·Beyond Perth', basis: '대표가 Unsplash+ 구독 확인, 실제 교육 활동 사진을 크게', from: 'user:2026-12-02 답변' },
-  structure: { value: '평평한 메뉴 5개 + 상담·견적 버튼 고정, 샘플 일정 별도 메뉴', basis: '레퍼런스 1의 간결한 메뉴(Home/About/Study Tours/…/Contact + 상시 예약 버튼), 레퍼런스 2의 Sample itineraries·Get a quote', from: 'https://perthstudytours.au/' },
+  structure: { value: '평평한 메뉴(Home·회사 소개·호주 알아보기·학생 스터디 투어·교사 연수·교육 체험) + 상담·견적 버튼 고정. 샘플 일정은 메뉴에서 빼고 홈·학생·교사 페이지의 링크로만', basis: '레퍼런스 1의 간결한 메뉴(Home/About/Study Tours/…/Contact + 상시 예약 버튼). 샘플 일정 메뉴 삭제는 사장님 지시', from: 'user:2026-12-03 지시' },
   // 가이드라인 5: 과한 애니메이션·그림자·그라데이션·둥근 모서리·카드·아이콘을 피한다 → 효과는 두 가지만.
   effects: [
     { value: '스크롤 시 살짝 올라오는 리빌(16px, 0.6s)', basis: '밝고 활동적이되 차분한 교육 기관 인상, 애니메이션 최소', from: 'user:2026-12-02 웹사이트 가이드라인 5' },

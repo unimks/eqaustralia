@@ -16,7 +16,6 @@ export const en: Site = {
     { label: 'Study Tours', href: '/students' },
     { label: 'Teachers', href: '/teachers' },
     { label: 'Experiences', href: '/experiences' },
-    { label: 'Itineraries', href: '/itineraries' },
   ],
   cta: 'Enquire',
   ctaHref: '/contact',
