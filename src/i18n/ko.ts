@@ -36,7 +36,7 @@ export const ko = {
       primary: '프로그램 살펴보기',
       primaryHref: '/#programs',
       secondary: '상담·견적 문의',
-      img: { src: img('e_hero'), alt: '학교 잔디밭을 함께 달리는 학생들' },
+      img: { src: img('e_perth'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진' },
     },
     about: {
       en: 'About EduQuest',
@@ -48,7 +48,7 @@ export const ko = {
         { h: '맞춤 설계', d: '학교와 기관이 정한 교육 목표에서 출발해 대상, 기간, 예산에 맞게 일정을 짭니다.' },
       ],
       link: '회사 소개 보기',
-      img: { src: img('e_city'), alt: '스완강과 퍼스 시내 전경' },
+      img: { src: img('e_hero'), alt: '학교 잔디밭을 함께 달리는 학생들' },
     },
     programs: {
       en: 'Our Programs',

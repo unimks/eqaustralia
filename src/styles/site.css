@@ -87,7 +87,7 @@ main { display: block; }
 .hero__motto span:last-child { font-size: clamp(16px, 1.3vw, 18px); color: var(--t2); }
 .hero__btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
 .wrap--wide { max-width: calc(1440px + var(--gut) * 2); margin-top: clamp(40px, 6vw, 72px); }
-.hero .hero__img { width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 60%; border-radius: var(--r3); }
+.hero .hero__img { width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 45%; border-radius: var(--r3); }
 
 /* ── 행 목록(가는 선으로만 묶음) ── */
 .rows { display: grid; margin: 32px 0 0; border-top: 1px solid var(--line); }
