@@ -39,3 +39,10 @@
 - 도메인: Crazy Domains에 그대로. A 레코드(@, www)만 VentraIP 서버 IP로 변경. 구글 메일 MX(smtp.google.com)·google-site-verification TXT 는 건드리지 않음.
 - noindex·robots 차단·'시안' 고지 제거, canonical·og:image·JSON-LD url → https://eqaustralia.com.au, sitemap.xml 추가.
 - 공개 후 할 일: AutoSSL 확인, 문의 폼 FormSubmit 활성화 메일 클릭, Google Search Console에 sitemap 제출, og.jpg 초록 로고로 교체.
+
+## 2026-12-03 정식 공개 완료 — https://eqaustralia.com.au
+- VentraIP Select Hosting(cPanel 사용자 eqaustra, 서버 s07af.syd7, IP 110.232.143.165). public_html 에 dist 업로드(10MB 미만 zip 3개로 나눠 올리고 풀기, zip 은 휴지통으로).
+- Crazy Domains A 레코드 @·www → 110.232.143.165 (MX smtp.google.com·TXT 그대로). 
+- AutoSSL: Let's Encrypt 발급(만료 2027-03-03, 자동 갱신). http→https, www→주소 하나 301 확인.
+- 다시 올릴 때: `npm run build` → dist 를 zip 으로 나눠 cPanel 파일관리자 public_html 에 올리고 풀기(덮어쓰기). 해시 붙은 옛 assets 파일은 지워도 됨.
+- 남은 일: FormSubmit 활성화(테스트 문의 1건 → info@ 메일의 Activate 클릭), Search Console sitemap 제출, 실제 사진 교체.
