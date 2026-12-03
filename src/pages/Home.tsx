@@ -111,16 +111,6 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec">
-        <div className="wrap split split--rev">
-          <div className="split__img rv"><Photo img={h.why.img} /></div>
-          <div>
-            <Head h={h.why.h} />
-            <dl className="rows rows--en rv">{h.why.list.map((x) => <div key={x.en}><dt><span className="en" lang="en">{x.en}</span>{x.h}</dt><dd>{x.d}</dd></div>)}</dl>
-          </div>
-        </div>
-      </section>
-
       <CtaBand en={h.final.en} h={h.final.h} d={h.final.d} btn={h.final.btn} href={t.ctaHref} />
     </>
   );
