@@ -91,6 +91,7 @@ export const en: Site = {
     mission: { en: 'Our Mission', h: 'Learning Through Experience', ko: 'We learn by doing' },
     whatWeDo: {
       en: 'What We Do',
+      h: 'Education programmes for students and teachers',
       list: [
         { en: 'School Exchange', h: 'Local school exchange', href: '/students#exchange', img: img('e_hands'), alt: 'Students raising their hands in an Australian classroom' },
         { en: 'Study Tours', h: 'Student study tours', href: '/students', img: img('e_globe'), alt: 'Students looking at a globe together' },

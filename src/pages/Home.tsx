@@ -77,6 +77,7 @@ export function Home() {
 
       <section className="sec" id="programs">
         <div className="wrap">
+          <Head h={h.whatWeDo.h} center />
           <ul className="wwd">
             {h.whatWeDo.list.map((x) => (
               <li key={x.en} className="rv">
