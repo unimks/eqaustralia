@@ -90,6 +90,19 @@ main { display: block; }
 /* 메뉴 바로 아래 화면 폭 가득, 틈 없이 */
 .hero .hero__img { display: block; width: 100%; height: clamp(320px, 62vh, 680px); object-fit: cover; object-position: center 45%; border-radius: 0; }
 
+/* ── 첫 화면: 사진 위에 글 ── */
+.hero--over { position: relative; display: grid; min-height: clamp(560px, 82vh, 820px); padding: 0; overflow: hidden; color: #fff; }
+.hero--over .hero__img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+.hero--over::after { content: ''; position: absolute; inset: 0; background: rgba(20, 30, 34, 0.5); }
+.hero--over .hero__over { position: relative; z-index: 1; display: grid; place-items: center; padding-top: clamp(64px, 8vw, 112px); padding-bottom: clamp(64px, 8vw, 112px); }
+.hero--over .eyebrow { color: #fff; }
+.hero--over .hero__en { color: #fff; text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35); }
+.hero--over .hero__ko, .hero--over .hero__motto, .hero--over .eyebrow { color: #fff; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45); }
+.hero--over .hero__motto span:first-child { color: var(--yellow); }
+.hero--over .hero__motto span:last-child { color: #fff; font-weight: 500; }
+.btn--white { border-color: #fff; background: transparent; color: #fff; }
+.btn--white:hover { background: #fff; color: var(--ink); }
+
 /* ── 호주 소개 ── */
 .aus__top { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(32px, 5vw, 80px); align-items: start; margin-bottom: clamp(40px, 6vw, 72px); }
 .aus__top .head { margin-bottom: 0; }
@@ -319,7 +332,7 @@ main { display: block; }
   .phero__in, .split, .exp, .cgrid, .wb, .prog, .aus__top, .aus__item { grid-template-columns: 1fr; }
   .aus__img { aspect-ratio: 16 / 9; }
   .prog--rev .prog__img { order: 0; }
-  .hero .hero__img { height: auto; aspect-ratio: 16 / 10; }
+  .hero:not(.hero--over) .hero__img { height: auto; aspect-ratio: 16 / 10; }
   .split--rev > :first-child { order: 0; }
   .split__img { aspect-ratio: 4 / 3; }
   .exp--rev .exp__img { order: 0; }
@@ -341,7 +354,7 @@ main { display: block; }
   .oqra { grid-template-columns: 1fr; row-gap: 0; }
   .oqra li, .oqra li + li { padding: 22px 0 26px; border-left: 0; }
   .oqra li + li { border-top-width: 1px; }
-  .hero .hero__img { height: auto; aspect-ratio: 4 / 3; }
+  .hero:not(.hero--over) .hero__img { height: auto; aspect-ratio: 4 / 3; }
   .rows div { grid-template-columns: 1fr; gap: 4px; }
   .steps { grid-template-columns: 1fr; row-gap: 0; }
   .steps li { display: grid; grid-template-columns: 46px 1fr; column-gap: 18px; padding: 0 0 28px; }

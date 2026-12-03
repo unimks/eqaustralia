@@ -7,16 +7,16 @@ export function Home() {
   const h = t.home;
   return (
     <>
-      <section className="hero">
+      <section className="hero hero--over">
         <Photo img={h.hero.img} eager className="hero__img" sizes="100vw" />
-        <div className="wrap">
+        <div className="wrap hero__over">
           <div className="hero__txt hero__txt--c">
             <p className="eyebrow">{h.hero.eyebrow}</p>
             <h1><span className="hero__en" lang="en">{h.hero.en}</span><span className="hero__ko">{h.hero.ko}</span></h1>
             <p className="hero__motto"><span lang="en">{h.hero.mottoEn}</span><span>{h.hero.mottoKo}</span></p>
             <p className="hero__btns">
               <a className="btn btn--y" href={h.hero.primaryHref}>{h.hero.primary}</a>
-              <a className="btn btn--line" href={t.ctaHref}>{h.hero.secondary}</a>
+              <a className="btn btn--white" href={t.ctaHref}>{h.hero.secondary}</a>
             </p>
           </div>
         </div>
