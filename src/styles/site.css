@@ -552,3 +552,14 @@ h2.h-regular { font-weight: 400; letter-spacing: -0.02em; }
 .center__more .center__d { margin-top: 12px; }
 /* 회사 소개: 위 문단만 남아 아래 구분선 없앰 */
 .aintro__pre:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+
+/* 호주 알아보기 '배움의 무대가 되는 퍼스와 서호주' 3칼럼 (사장님 2026-12-03) */
+.dtop__whyw { margin: clamp(48px, 6vw, 80px) 0 clamp(28px, 3.5vw, 44px); padding-top: clamp(40px, 5vw, 64px); border-top: 1px solid var(--line); text-align: center; }
+.dtop__whyw .dtop__why { margin: 0; padding: 0; border: 0; }
+.dtop__whyLead { max-width: 760px; margin: 14px auto 0; font-size: clamp(16px, 1.2vw, 18px); line-height: 1.8; color: var(--t2); word-break: keep-all; }
+.wgrid { grid-template-columns: repeat(3, 1fr); }
+.wgrid__img { aspect-ratio: 16 / 10; }
+.wgrid__en { color: var(--green); }
+.wgrid__d { margin-top: 8px; font-size: 15px; line-height: 1.75; color: var(--t2); }
+@media (max-width: 960px) { .wgrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .wgrid { grid-template-columns: 1fr; } }

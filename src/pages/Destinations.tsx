@@ -18,13 +18,14 @@ export function Destinations() {
             <p className="dtop__subEn" lang="en">{top.subEn}</p>
             <div className="dtop__d">{top.d.map((p) => <p key={p}>{p}</p>)}</div>
           </div>
-          <h2 className="dtop__why" lang="en">{top.whyH}</h2>
+          <div className="dtop__whyw"><h2 className="dtop__why">{top.whyH}</h2><p className="dtop__whyLead">{top.whyLead}</p></div>
           <ul className="wgrid">
             {top.list.map((x) => (
               <li key={x.en} className="rv">
                 <span className="wgrid__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="450" /></span>
                 <span className="wgrid__ko">{x.h}</span>
                 {x.en !== x.h && <span className="wgrid__en" lang="en">{x.en}</span>}
+                <span className="wgrid__d">{x.d}</span>
               </li>
             ))}
           </ul>
