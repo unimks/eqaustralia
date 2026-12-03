@@ -284,7 +284,7 @@ export const en: Site = {
 
   destinations: {
     top: {
-      img: { src: img('e_crawley'), alt: 'The Blue Boat House and its jetty on the Swan River, Perth' },
+      img: { src: img('e_fremantle'), alt: 'The Ferris wheel and skate park at Esplanade Park, Fremantle, at sunset' },
       en: 'WHY PERTH?',
       h: 'Why Perth?',
       sub: 'Where Earth’s Ancient Past Meets the Future',
