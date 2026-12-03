@@ -10,8 +10,7 @@ export function About() {
       <Banner img={a.banner} en={a.banner.en} h={a.banner.h} />
       <section className="sec aintro">
         <div className="wrap aintro__in rv">
-          <div className="aintro__pre">{a.intro.pre.map((x) => <p key={x}>{x}</p>)}</div><p className="aintro__lead">{a.intro.lead}</p>
-          {a.intro.list.map((x) => <p key={x}>{x}</p>)}
+          <div className="aintro__pre">{a.intro.pre.map((x) => <p key={x}>{x}</p>)}</div>
         </div>
       </section>
       <section className="sec">

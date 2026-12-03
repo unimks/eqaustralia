@@ -77,6 +77,16 @@ export const en: Site = {
       en: 'About Us',
       h: 'Connecting Korea and Australia through education.',
       d: 'EduQuest Australia is an international education programme company based in Perth, Western Australia. We use the schools, institutions, nature and culture of Western Australia as places of learning, and design and run programmes for Korean students and teachers.',
+      // 회사 소개에서 옮겨 옴(사장님 2026-12-03)
+      more: {
+        lead: 'Learning does not only happen in the classroom.',
+        list: [
+          'New surroundings, meeting other cultures, and discovering things by seeing and asking first-hand give students a different kind of learning.',
+          'EduQuest Australia (EQA) is an educational travel and international education exchange company based in Perth, Australia. We design and run programmes that connect students, teachers, schools and institutions in Korea and Australia.',
+          'We draw on Western Australia’s natural environment, education infrastructure, cultural diversity and science and research resources to help classroom learning reach into the real world.',
+          'Not a trip to new places, but programmes where students learn through experience, discover through questions and grow through communication.',
+        ],
+      },
       link: 'About EduQuest',
     },
     philosophy: {
@@ -233,13 +243,6 @@ export const en: Site = {
       pre: [
         'EduQuest Australia (EQA) is a Perth-based company specialising in international education exchange and the design and delivery of education programmes. We connect schools and education institutions in Korea and Australia, offering local school exchange, overseas learning experiences for students, teacher professional learning, and visits to universities and research institutions.',
         'Drawing on Western Australia’s natural environment, cultural heritage and education and science infrastructure, we design tailored programmes around each school’s and institution’s learning goals. From planning to delivery on the ground, we support students and teachers to experience, connect and broaden their learning in a new environment.',
-      ],
-      lead: 'Learning does not only happen in the classroom.',
-      list: [
-        'New surroundings, meeting other cultures, and discovering things by seeing and asking first-hand give students a different kind of learning.',
-        'EduQuest Australia (EQA) is an educational travel and international education exchange company based in Perth, Australia. We design and run programmes that connect students, teachers, schools and institutions in Korea and Australia.',
-        'We draw on Western Australia’s natural environment, education infrastructure, cultural diversity and science and research resources to help classroom learning reach into the real world.',
-        'Not a trip to new places, but programmes where students learn through experience, discover through questions and grow through communication.',
       ],
     },
     mission: {

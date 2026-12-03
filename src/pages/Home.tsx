@@ -21,6 +21,10 @@ export function Home() {
           <div className="center rv">
             <h2 className="h-regular">{h.aboutUs.h}</h2>
             <p className="center__d">{h.aboutUs.d}</p>
+            <div className="center__more">
+              <p className="center__lead">{h.aboutUs.more.lead}</p>
+              {h.aboutUs.more.list.map((x) => <p key={x} className="center__d">{x}</p>)}
+            </div>
             <p className="more"><a className="arrow" href="/about">{h.aboutUs.link}</a></p>
           </div>
         </div>
