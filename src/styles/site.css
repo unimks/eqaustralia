@@ -532,6 +532,8 @@ h2.h-regular { font-weight: 400; letter-spacing: -0.02em; }
 /* 회사 소개: EQA 현지 운영 및 지원 서비스 (사장님 원문 2026-12-03) */
 .svc { columns: 2; column-gap: clamp(32px, 5vw, 72px); padding-top: clamp(24px, 3vw, 36px); border-top: 1px dotted var(--line); }
 .svc__g { break-inside: avoid; padding-bottom: clamp(24px, 3vw, 36px); }
+.svc__img { overflow: hidden; margin-bottom: 16px; border-radius: var(--r2); aspect-ratio: 16 / 9; }
+.svc__img img { width: 100%; height: 100%; object-fit: cover; }
 .svc__g h3 { margin-bottom: 10px; font-size: clamp(18px, 1.5vw, 21px); }
 .svc__q { max-width: 860px; margin: clamp(16px, 2vw, 28px) auto 0; font-size: clamp(18px, 1.7vw, 23px); font-weight: 700; line-height: 1.6; text-align: center; color: var(--green); word-break: keep-all; }
 @media (max-width: 760px) { .svc { columns: 1; } }
