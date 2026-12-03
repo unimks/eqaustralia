@@ -91,7 +91,10 @@ main { display: block; }
 .hero__motto span:last-child { font-size: clamp(16px, 1.3vw, 18px); color: var(--t2); }
 .hero__btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
 /* 메뉴 바로 아래 화면 폭 가득, 틈 없이 */
-.hero .hero__img { display: block; width: 100%; height: clamp(320px, 66vh, 720px); object-fit: cover; object-position: center 55%; border-radius: 0; }
+/* 첫 화면: 연한 크림 바탕 위, 둥근 모서리 사진 + 아래 가운데 글 (사장님 시안 2026-12-03) */
+.hero--top { padding: clamp(12px, 1.6vw, 24px) clamp(12px, 1.6vw, 24px) clamp(40px, 5vw, 72px); background: var(--cream); }
+.hero .hero__img { display: block; width: 100%; height: clamp(300px, 62vh, 700px); object-fit: cover; object-position: center 55%; border-radius: clamp(14px, 1.6vw, 22px); }
+.hero--top .wrap { padding-top: clamp(32px, 4vw, 56px); }
 
 /* ── 첫 화면: 사진 위에 글 ── */
 .hero--over { position: relative; display: grid; min-height: clamp(560px, 82vh, 820px); padding: 0; overflow: hidden; color: #fff; }
