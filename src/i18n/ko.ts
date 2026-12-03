@@ -98,7 +98,7 @@ export const ko = {
       en: 'What We Do',
       h: '학생과 교사를 위한 교육 프로그램',
       list: [
-        { en: 'School Exchange', h: '현지 학교 교류', href: '/students#exchange', img: img('e_hands'), alt: '호주 교실에서 손을 드는 학생들' },
+        { en: 'School Exchange', h: '현지 학교 교류', href: '/students#exchange', img: img('e_classtable'), alt: '교실 원탁에 둘러앉아 색깔 도형 블록으로 활동하는 아이들' }, // Unsplash: Curated Lifestyle (사장님 제공 2026-12-03)
         { en: 'Study Tours', h: '학생 스터디 투어', href: '/students', img: img('e_globe'), alt: '지구본을 함께 들여다보는 학생들' },
         { en: 'Teacher Development', h: '교사 연수', href: '/teachers', img: img('e_teacher'), alt: '칠판 앞에서 수업하는 선생님' },
       ],

@@ -93,7 +93,7 @@ export const en: Site = {
       en: 'What We Do',
       h: 'Education programmes for students and teachers',
       list: [
-        { en: 'School Exchange', h: 'Local school exchange', href: '/students#exchange', img: img('e_hands'), alt: 'Students raising their hands in an Australian classroom' },
+        { en: 'School Exchange', h: 'Local school exchange', href: '/students#exchange', img: img('e_classtable'), alt: 'Children around a classroom table working with coloured shape blocks' },
         { en: 'Study Tours', h: 'Student study tours', href: '/students', img: img('e_globe'), alt: 'Students looking at a globe together' },
         { en: 'Teacher Development', h: 'Teacher professional learning', href: '/teachers', img: img('e_teacher'), alt: 'A teacher in front of a blackboard' },
       ],
