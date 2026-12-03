@@ -274,6 +274,24 @@ export const ko = {
 
   // 호주 알아보기(옛 이름 교육 여행지, 사장님 지시 2026-12-03) — 장소 일반 정보만. 방문은 시즌·운영·기관 협의에 따라 확정.
   destinations: {
+    top: {
+      img: { src: img('e_city'), alt: '해 질 무렵 킹스파크에서 내려다본 퍼스 도심과 스완강' },
+      en: 'Perth & Western Australia',
+      h: '도시에서 자연까지, 배움의 경계를 넓히다',
+      d: '서호주의 주도 퍼스는 강과 인도양을 끼고 있는 도시입니다. 도심의 대학과 박물관에서 섬과 사막, 바다까지 가까이 있어, 하루 동선 안에서 도시와 자연을 함께 배울 수 있습니다.',
+      whyH: 'Why Perth & Western Australia?',
+      list: [
+        { h: '쾌적한 도시 환경', en: 'A Welcoming Environment', img: img('e_bridge'), alt: '엘리자베스 키 다리와 퍼스 도심' },
+        { h: '교육기관과 학교 교류', en: 'Education & School Exchange', img: img('e_hands'), alt: '호주 교실에서 손을 드는 학생들' },
+        { h: '세계적으로 독특한 자연환경', en: 'Unique Natural Environment', img: img('e_pinnacles'), alt: '피너클스 사막의 석회암 기둥' },
+        { h: '과학기술과 미래 산업', en: 'Science, Technology & Innovation', img: img('e_stars'), alt: '은하수가 보이는 서호주의 밤하늘' },
+        { h: '역사와 문화적 다양성', en: 'History & Cultural Diversity', img: img('e_boatshed'), alt: '퍼스 스완강의 블루 보트하우스' },
+        { h: '지속가능성', en: 'Sustainability', img: img('e_treetop'), alt: '킹스파크 숲 위를 지나는 트리톱 워크' },
+        { h: '도시와 자연을 연결하는 교육', en: 'Connected Learning Experiences', img: img('e_bikes'), alt: '자전거를 타고 섬을 둘러보는 학생들' },
+        { h: '한국과 1시간의 시차', en: 'Only One Hour Time Difference', img: img('e_cottesloe'), alt: '퍼스 코테슬로 해변' },
+      ],
+      cta: { h: '서호주에서 만나는 새로운 배움', en: 'Discover New Learning Experiences', btn: '교육 프로그램 살펴보기', href: '/#programs' },
+    },
     hero: { eyebrow: '호주 알아보기', h: ['서호주의 현장이', '교과서가 됩니다'], lead: '퍼스 도심에서 섬과 사막까지, 교과와 연결되는 서호주의 대표 학습 현장을 소개합니다. 학교의 교육 목표에 맞춰 골라 일정을 짭니다.', img: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진' } },
     list: [
       { h: '킹스파크·식물원', en: 'Kings Park & Botanic Garden', area: '퍼스 도심', d: '서호주 토종 식물이 모인 식물원과 숲 위를 걷는 트리톱 워크, 퍼스 도심과 스완강이 내려다보이는 전망이 있는 도심 속 큰 공원입니다.', subjects: ['과학·환경', '역사'], img: img('e_treetop'), alt: '킹스파크 숲 위를 지나는 트리톱 워크' },

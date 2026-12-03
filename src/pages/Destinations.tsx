@@ -1,13 +1,39 @@
 import { useT } from '../i18n';
-import { PageHero, CtaBand, src } from '../components/Parts';
+import { PageHero, CtaBand, Photo, src } from '../components/Parts';
 
 export function Destinations() {
   const { t } = useT();
   const d = t.destinations;
   const a = t.home.australia;
+  const top = d.top;
   return (
     <>
-      <PageHero {...d.hero} />
+      <section className="dtop">
+        <div className="wrap">
+          <Photo img={top.img} eager className="dtop__img" sizes="100vw" />
+          <div className="dtop__txt">
+            <p className="num" lang="en">{top.en}</p>
+            <h1>{top.h}</h1>
+            <p className="center__d">{top.d}</p>
+          </div>
+          <h2 className="dtop__why" lang="en">{top.whyH}</h2>
+          <ul className="wgrid">
+            {top.list.map((x) => (
+              <li key={x.en} className="rv">
+                <span className="wgrid__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="450" /></span>
+                <span className="wgrid__ko">{x.h}</span>
+                {x.en !== x.h && <span className="wgrid__en" lang="en">{x.en}</span>}
+              </li>
+            ))}
+          </ul>
+          <div className="dtop__cta rv">
+            <h2>{top.cta.h}</h2>
+            <p lang="en">{top.cta.en}</p>
+            <a className="btn btn--y" href={top.cta.href}>{top.cta.btn} →</a>
+          </div>
+        </div>
+      </section>
+      <PageHero {...d.hero} level={2} />
       <section className="sec">
         <div className="wrap">
           <ul className="dgrid">

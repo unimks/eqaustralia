@@ -266,6 +266,24 @@ export const en: Site = {
   },
 
   destinations: {
+    top: {
+      img: { src: img('e_city'), alt: 'The Perth CBD and Swan River from Kings Park at sunset' },
+      en: 'Perth & Western Australia',
+      h: 'From city to nature, learning without borders',
+      d: 'Perth, the capital of Western Australia, sits on the Swan River and the Indian Ocean. University and museums in the city, and islands, desert and sea nearby, mean students can learn from both city and nature within a day.',
+      whyH: 'Why Perth & Western Australia?',
+      list: [
+        { h: 'A Welcoming Environment', en: 'A Welcoming Environment', img: img('e_bridge'), alt: 'The Elizabeth Quay bridge and the Perth CBD' },
+        { h: 'Education & School Exchange', en: 'Education & School Exchange', img: img('e_hands'), alt: 'Students raising their hands in an Australian classroom' },
+        { h: 'Unique Natural Environment', en: 'Unique Natural Environment', img: img('e_pinnacles'), alt: 'Limestone pillars in the Pinnacles Desert' },
+        { h: 'Science, Technology & Innovation', en: 'Science, Technology & Innovation', img: img('e_stars'), alt: 'The Milky Way over Western Australia' },
+        { h: 'History & Cultural Diversity', en: 'History & Cultural Diversity', img: img('e_boatshed'), alt: 'The Blue Boat House on the Swan River, Perth' },
+        { h: 'Sustainability', en: 'Sustainability', img: img('e_treetop'), alt: 'The treetop walkway above the Kings Park bushland' },
+        { h: 'Connected Learning Experiences', en: 'Connected Learning Experiences', img: img('e_bikes'), alt: 'Students cycling around the island' },
+        { h: 'Only One Hour Time Difference', en: 'Only One Hour Time Difference', img: img('e_cottesloe'), alt: 'Cottesloe Beach, Perth' },
+      ],
+      cta: { h: 'New learning in Western Australia', en: 'Discover New Learning Experiences', btn: 'Explore our programmes', href: '/#programs' },
+    },
     hero: { eyebrow: 'Discover Australia', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
     list: [
       { h: 'Kings Park & Botanic Garden', en: 'Kings Park & Botanic Garden', area: 'Perth city', d: 'A large inner-city park with a botanic garden of Western Australian native plants, a treetop walkway above the bushland, and views over the city and Swan River.', subjects: ['Science · Environment', 'History'], img: img('e_treetop'), alt: 'The treetop walkway above the Kings Park bushland' },
