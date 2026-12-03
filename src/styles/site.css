@@ -111,7 +111,7 @@ main { display: block; }
 .hero .hero__img { display: block; width: 100%; height: clamp(300px, 64vh, 720px); object-fit: cover; object-position: center 55%; border-radius: var(--r3); }
 .hero .hero__txt { padding-top: clamp(32px, 4vw, 52px); }
 
-/* ── 홈: 배움이 시작되는 곳(교육 여행지로 연결) ── */
+/* ── 홈: 배움이 시작되는 곳(호주 알아보기로 연결) ── */
 .pcards { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.6vw, 22px); margin: clamp(28px, 3.5vw, 44px) 0 0; padding: 0; list-style: none; }
 .pcards a { display: flex; flex-direction: column; text-decoration: none; }
 .pcards__img { display: block; overflow: hidden; margin-bottom: 16px; border-radius: var(--r3); aspect-ratio: 3 / 4; }
@@ -125,7 +125,7 @@ html[lang='ko'] .pcards__en { order: 2; margin: 4px 0 8px; font-size: 15px; font
 html[lang='ko'] .pcards .arrow { order: 3; }
 @media (max-width: 760px) { .pcards { grid-template-columns: 1fr; } .pcards__img { aspect-ratio: 4 / 3; } }
 
-/* ── 교육 여행지 ── */
+/* ── 호주 알아보기(/destinations) ── */
 .dgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(36px, 4vw, 56px) clamp(16px, 2vw, 28px); margin: 0 0 clamp(32px, 4vw, 48px); padding: 0; list-style: none; }
 .dcard__img { display: block; overflow: hidden; margin-bottom: 18px; border-radius: var(--r2); aspect-ratio: 4 / 3; }
 .dcard__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }

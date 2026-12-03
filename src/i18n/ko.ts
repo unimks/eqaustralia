@@ -15,7 +15,7 @@ export const ko = {
   brand: { name: 'EduQuest Australia', short: 'EQA', tagline: 'Learning Beyond the Classroom', taglineKo: '교실 밖에서 배우다' },
   nav: [
     { label: '회사 소개', href: '/about' },
-    { label: '교육 여행지', href: '/destinations' },
+    { label: '호주 알아보기', href: '/destinations' },
     { label: '학생 스터디 투어', href: '/students' },
     { label: '교사 연수', href: '/teachers' },
     { label: '교육 체험', href: '/experiences' },
@@ -270,9 +270,9 @@ export const ko = {
     },
   },
 
-  // 교육 여행지(사장님 지시 2026-12-03) — 장소 일반 정보만. 방문은 시즌·운영·기관 협의에 따라 확정.
+  // 호주 알아보기(옛 이름 교육 여행지, 사장님 지시 2026-12-03) — 장소 일반 정보만. 방문은 시즌·운영·기관 협의에 따라 확정.
   destinations: {
-    hero: { eyebrow: '교육 여행지', h: ['서호주의 현장이', '교과서가 됩니다'], lead: '퍼스 도심에서 섬과 사막까지, 교과와 연결되는 서호주의 대표 학습 현장을 소개합니다. 학교의 교육 목표에 맞춰 골라 일정을 짭니다.', img: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진' } },
+    hero: { eyebrow: '호주 알아보기', h: ['서호주의 현장이', '교과서가 됩니다'], lead: '퍼스 도심에서 섬과 사막까지, 교과와 연결되는 서호주의 대표 학습 현장을 소개합니다. 학교의 교육 목표에 맞춰 골라 일정을 짭니다.', img: { src: img('e_perth_about'), alt: '스완강과 엘리자베스 키, 퍼스 도심을 내려다본 항공 사진' } },
     list: [
       { h: '킹스파크·식물원', en: 'Kings Park & Botanic Garden', area: '퍼스 도심', d: '서호주 토종 식물이 모인 식물원과 숲 위를 걷는 트리톱 워크, 퍼스 도심과 스완강이 내려다보이는 전망이 있는 도심 속 큰 공원입니다.', subjects: ['과학·환경', '역사'], img: img('e_treetop'), alt: '킹스파크 숲 위를 지나는 트리톱 워크' },
       { h: '스완강과 퍼스 시티', en: 'Swan River & Perth City', area: '퍼스 도심', d: '엘리자베스 키와 스완강변을 걸으며 강과 함께 자란 도시의 모습과 현대 호주 도시의 생활을 살펴봅니다.', subjects: ['사회·지리'], img: img('e_boatshed'), alt: '퍼스 스완강의 블루 보트하우스' },

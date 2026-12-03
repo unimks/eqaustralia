@@ -11,7 +11,7 @@ export const en: Site = {
   brand: { name: 'EduQuest Australia', short: 'EQA', tagline: 'Learning Beyond the Classroom', taglineKo: 'Learning beyond the classroom' },
   nav: [
     { label: 'About', href: '/about' },
-    { label: 'Destinations', href: '/destinations' },
+    { label: 'Discover Australia', href: '/destinations' },
     { label: 'Study Tours', href: '/students' },
     { label: 'Teachers', href: '/teachers' },
     { label: 'Experiences', href: '/experiences' },
@@ -264,7 +264,7 @@ export const en: Site = {
   },
 
   destinations: {
-    hero: { eyebrow: 'Destinations', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
+    hero: { eyebrow: 'Discover Australia', h: ['Western Australia', 'is the textbook'], lead: 'From the Perth CBD to islands and desert, these are Western Australia’s key learning sites linked to the curriculum. We choose from them to fit each school’s learning goals.', img: { src: img('e_perth_about'), alt: 'Aerial view of the Swan River, Elizabeth Quay and the Perth CBD' } },
     list: [
       { h: 'Kings Park & Botanic Garden', en: 'Kings Park & Botanic Garden', area: 'Perth city', d: 'A large inner-city park with a botanic garden of Western Australian native plants, a treetop walkway above the bushland, and views over the city and Swan River.', subjects: ['Science · Environment', 'History'], img: img('e_treetop'), alt: 'The treetop walkway above the Kings Park bushland' },
       { h: 'Swan River & Perth City', en: 'Swan River & Perth City', area: 'Perth city', d: 'Walking Elizabeth Quay and the riverside, students see how the city grew around the river and what life in a modern Australian city looks like.', subjects: ['Society · Geography'], img: img('e_boatshed'), alt: 'The Blue Boat House on the Swan River, Perth' },
