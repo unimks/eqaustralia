@@ -1,5 +1,5 @@
 import { useT } from '../i18n';
-import { PageHero, Head, Photo, CtaBand, Banner } from '../components/Parts';
+import { Head, Photo, CtaBand, Banner } from '../components/Parts';
 import { facts } from '../data/facts';
 
 export function About() {
@@ -8,7 +8,12 @@ export function About() {
   return (
     <>
       <Banner {...a.banner} img={a.banner} />
-      <PageHero {...a.hero} level={2} />
+      <section className="sec aintro">
+        <div className="wrap aintro__in rv">
+          <p className="aintro__lead">{a.intro.lead}</p>
+          {a.intro.list.map((x) => <p key={x}>{x}</p>)}
+        </div>
+      </section>
       <section className="sec">
         <div className="wrap">
           <div className="quote rv"><p className="quote__en">{t.brand.tagline}</p><p>{t.brand.taglineKo}</p></div>
