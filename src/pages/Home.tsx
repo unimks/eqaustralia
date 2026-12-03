@@ -1,5 +1,5 @@
 import { useT } from '../i18n';
-import { Photo, Head, CtaBand, src } from '../components/Parts';
+import { Photo, Head, CtaBand, src, Icon } from '../components/Parts';
 import { TourSummary } from '../components/Itinerary';
 
 export function Home() {
@@ -7,9 +7,9 @@ export function Home() {
   const h = t.home;
   return (
     <>
-      <section className="hero hero--top">
-        <Photo img={h.hero.img} eager className="hero__img" sizes="100vw" />
+      <section className="toppanel hero">
         <div className="wrap">
+          <Photo img={h.hero.img} eager className="hero__img" sizes="100vw" />
           <div className="hero__txt hero__txt--c">
             <p className="eyebrow">{h.hero.eyebrow}</p>
             <h1><span className="hero__en" lang="en">{h.hero.en}</span><span className="hero__ko">{h.hero.ko}</span></h1>
@@ -22,10 +22,10 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec sec--cream" id="australia">
+      <section className="sec" id="australia">
         <div className="wrap">
           <div className="aus__top rv">
-            <p className="en" lang="en">{h.australia.en}</p>
+            <p className="num" lang="en">01 — {h.australia.en}</p>
             <h2>{h.australia.h}</h2>
             <p className="aus__sub">{h.australia.sub}</p>
             <div className="aus__intro">{h.australia.intro.map((p) => <p key={p}>{p}</p>)}</div>
@@ -47,33 +47,57 @@ export function Home() {
       </section>
 
       <section className="sec">
-        <div className="wrap split">
-          <div>
-            <Head en={h.about.en} h={h.about.h} lead={h.about.d} />
-            <dl className="rows rv">{h.about.list.map((x) => <div key={x.h}><dt>{x.h}</dt><dd>{x.d}</dd></div>)}</dl>
-            <p className="more"><a className="arrow" href="/about">{h.about.link}</a></p>
+        <div className="wrap">
+          <div className="center rv">
+            <p className="num" lang="en">02 — {h.aboutUs.en}</p>
+            <h2>{h.aboutUs.h}</h2>
+            <p className="center__d">{h.aboutUs.d}</p>
+            <p className="more"><a className="arrow" href="/about">{h.aboutUs.link}</a></p>
           </div>
-          <div className="split__img rv"><Photo img={h.about.img} /></div>
         </div>
       </section>
 
-      <section className="sec sec--cream" id="programs">
+      <section className="sec">
         <div className="wrap">
-          <Head en={h.programs.en} h={h.programs.h} />
-          <div className="progs">
-            {h.programs.list.map((p, i) => (
-              <article key={p.h} className={`prog rv${i % 2 ? ' prog--rev' : ''}`}>
-                <a className="prog__img" href={p.href} tabIndex={-1} aria-hidden="true"><Photo img={p.img} sizes="(max-width: 860px) 100vw, 58vw" /></a>
-                <div className="prog__body">
-                  <p className="en">{p.en}</p>
-                  <h3><a href={p.href}>{p.h}</a></h3>
-                  <p>{p.d}</p>
-                  <ul className="inc">{p.inc.map((x) => <li key={x}>{x}</li>)}</ul>
-                  <a className="arrow" href={p.href}>{p.link}</a>
-                </div>
-              </article>
+          <p className="num num--c rv" lang="en">03 — {h.philosophy.en}</p>
+          <ul className="philo">
+            {h.philosophy.list.map((x) => (
+              <li key={x.en} className="rv">
+                <Icon name={x.icon} />
+                <p className="philo__en" lang="en">{x.en}</p>
+                <p className="philo__ko">{x.h}</p>
+              </li>
             ))}
+          </ul>
+          <div className="vm">
+            <div className="vm__box vm__box--y rv">
+              <p className="num" lang="en">04 — {h.vision.en}</p>
+              <p className="vm__h" lang="en">{h.vision.h}</p>
+              <p className="vm__ko">{h.vision.ko}</p>
+            </div>
+            <div className="vm__box vm__box--g rv">
+              <p className="num" lang="en">{h.mission.en}</p>
+              <p className="vm__h" lang="en">{h.mission.h}</p>
+              <p className="vm__ko">{h.mission.ko}</p>
+            </div>
           </div>
+        </div>
+      </section>
+
+      <section className="sec" id="programs">
+        <div className="wrap">
+          <p className="num num--c rv" lang="en">05 — {h.whatWeDo.en}</p>
+          <ul className="wwd">
+            {h.whatWeDo.list.map((x) => (
+              <li key={x.en} className="rv">
+                <a href={x.href}>
+                  <span className="wwd__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
+                  <span className="wwd__en" lang="en">{x.en}</span>
+                  <span className="wwd__ko">{x.h}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
           <a className="custom rv" href={t.ctaHref}>
             <div><h3>{h.programs.custom.h}</h3><p>{h.programs.custom.d}</p></div>
             <span className="arrow">{h.programs.custom.link}</span>
@@ -83,7 +107,7 @@ export function Home() {
 
       <section className="sec">
         <div className="wrap">
-          <Head en={h.themes.en} h={h.themes.h} lead={h.themes.lead} />
+          <Head num="06" en={h.themes.en} h={h.themes.h} lead={h.themes.lead} center />
           <ul className="tgrid">
             {h.themes.list.map((x) => (
               <li key={x.en} className="tcard rv">
@@ -99,9 +123,9 @@ export function Home() {
         </div>
       </section>
 
-      <section className="sec sec--cream">
+      <section className="sec">
         <div className="wrap">
-          <Head en={h.approach.en} h={h.approach.h} lead={h.approach.lead} />
+          <Head num="07" en={h.approach.en} h={h.approach.h} lead={h.approach.lead} center />
           <ol className="oqra">
             {h.approach.list.map((a, i) => (
               <li key={a.en} className="rv">
@@ -119,7 +143,7 @@ export function Home() {
         <div className="wrap split split--rev">
           <div className="split__img rv"><Photo img={h.why.img} /></div>
           <div>
-            <Head en={h.why.en} h={h.why.h} />
+            <Head num="08" en={h.why.en} h={h.why.h} />
             <dl className="rows rows--en rv">{h.why.list.map((x) => <div key={x.en}><dt><span className="en" lang="en">{x.en}</span>{x.h}</dt><dd>{x.d}</dd></div>)}</dl>
           </div>
         </div>
@@ -127,7 +151,7 @@ export function Home() {
 
       <section className="sec sec--cream">
         <div className="wrap">
-          <Head en={h.samples.en} h={h.samples.h} lead={h.samples.lead} />
+          <Head num="09" en={h.samples.en} h={h.samples.h} lead={h.samples.lead} center />
           <div className="tsums">
             <TourSummary tour={tours.students} href="/itineraries/students" label={h.samples.link} />
             <TourSummary tour={tours.teachers} href="/itineraries/teachers" label={h.samples.link} />

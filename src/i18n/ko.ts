@@ -75,6 +75,30 @@ export const ko = {
       ],
       outro: '호주에서의 교육 여행은 새로운 나라를 방문하는 것을 넘어, 세상을 이해하는 방식과 자신의 가능성을 확장하는 배움의 과정입니다.',
     },
+    aboutUs: {
+      en: 'About Us',
+      h: '교육을 통해 한국과 호주를 연결합니다.',
+      d: 'EduQuest Australia는 서호주 퍼스에 기반을 둔 국제 교육 프로그램 전문 기업입니다. 서호주의 학교와 교육기관, 자연과 문화를 배움의 현장으로 삼아 한국의 학생과 선생님을 위한 프로그램을 기획하고 운영합니다.',
+      link: '회사 소개 보기',
+    },
+    philosophy: {
+      en: 'Our Philosophy',
+      list: [
+        { icon: 'compass', en: 'Explore', h: '탐험하고' },
+        { icon: 'bulb', en: 'Discover', h: '발견하고' },
+        { icon: 'sprout', en: 'Grow', h: '성장하다' },
+      ],
+    },
+    vision: { en: 'Our Vision', h: 'Connecting Through Education', ko: '교육으로 한국과 호주를 잇습니다' },
+    mission: { en: 'Our Mission', h: 'Learning Through Experience', ko: '경험을 통해 배웁니다' },
+    whatWeDo: {
+      en: 'What We Do',
+      list: [
+        { en: 'School Exchange', h: '현지 학교 교류', href: '/students#exchange', img: img('e_hands'), alt: '호주 교실에서 손을 드는 학생들' },
+        { en: 'Study Tours', h: '학생 스터디 투어', href: '/students', img: img('e_globe'), alt: '지구본을 함께 들여다보는 학생들' },
+        { en: 'Teacher Development', h: '교사 연수', href: '/teachers', img: img('e_teacher'), alt: '칠판 앞에서 수업하는 선생님' },
+      ],
+    },
     about: {
       en: 'About EduQuest',
       h: '서호주 현지에서 설계하고 운영하는 국제 교육',

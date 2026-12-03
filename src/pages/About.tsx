@@ -7,7 +7,7 @@ export function About() {
   const a = t.about;
   return (
     <>
-      <Banner {...a.banner} img={a.banner} />
+      <Banner img={a.banner} en={a.banner.en} h={a.banner.h} />
       <section className="sec aintro">
         <div className="wrap aintro__in rv">
           <p className="aintro__lead">{a.intro.lead}</p>

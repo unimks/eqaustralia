@@ -9,10 +9,10 @@ export function Photo({ img, className = '', eager = false, sizes = '(max-width:
   );
 }
 
-export function Head({ en, h, lead, center = false, children }: { en?: string; h: string; lead?: string; center?: boolean; children?: ReactNode }) {
+export function Head({ num, en, h, lead, center = false, children }: { num?: string; en?: string; h: string; lead?: string; center?: boolean; children?: ReactNode }) {
   return (
     <div className={`head rv${center ? ' head--c' : ''}`}>
-      {en && <p className="en" lang="en">{en}</p>}
+      {en && <p className={num ? 'num' : 'en'} lang="en">{num ? `${num} — ${en}` : en}</p>}
       <h2>{h}</h2>
       {lead && <p className="lead">{lead}</p>}
       {children}
@@ -47,15 +47,29 @@ export function CtaBand({ en = 'Request a Proposal', h, d, btn, href }: { en?: s
   );
 }
 
-/** 페이지 맨 위 큰 사진 + 가운데 제목(영문 작은 글, 한글 메인) */
+/** 페이지 맨 위: 크림 패널 안 둥근 사진 + 사진 위 가운데 제목(영문 작은 글, 한글 메인) */
 export function Banner({ img, en, h }: { img: Img; en: string; h: string }) {
   return (
-    <section className="pban">
-      <Photo img={img} eager className="pban__img" sizes="100vw" />
-      <div className="wrap pban__txt">
-        <p className="pban__en" lang="en">{en}</p>
-        <h1>{h.split(/(?<=,)\s/).map((part, i) => <span key={part}>{i > 0 && ' '}<span className="nowrap">{part}</span></span>)}</h1>
+    <section className="toppanel">
+      <div className="wrap">
+        <div className="pban">
+          <Photo img={img} eager className="pban__img" sizes="100vw" />
+          <div className="pban__txt">
+            <p className="pban__en" lang="en">{en}</p>
+            <h1>{h.split(/(?<=,)\s/).map((part, i) => <span key={part}>{i > 0 && ' '}<span className="nowrap">{part}</span></span>)}</h1>
+          </div>
+        </div>
       </div>
     </section>
   );
+}
+
+/** 선 아이콘(Our Philosophy 전용) */
+const ICONS: Record<string, ReactNode> = {
+  compass: <><circle cx="12" cy="12" r="9" /><path d="M15.5 8.5l-2 5-5 2 2-5z" /></>,
+  bulb: <><path d="M9 18h6M10 21h4" /><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z" /></>,
+  sprout: <><path d="M12 21v-9" /><path d="M12 12c0-3.5-2.5-6-6-6 0 3.5 2.5 6 6 6z" /><path d="M12 10c0-3 2.2-5.5 5.5-5.5 0 3-2.2 5.5-5.5 5.5z" /></>,
+};
+export function Icon({ name }: { name: string }) {
+  return <svg className="ico" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{ICONS[name]}</svg>;
 }

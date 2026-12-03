@@ -15,10 +15,10 @@
   --display: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
   --sans: var(--display);
 
-  /* 모서리: 과하게 둥글지 않게(가이드라인 5) — 사진·영역 4px, 입력칸 4px */
-  --r1: 4px;
-  --r2: 4px;
-  --r3: 4px;
+  /* 모서리: 사장님 시안(2026-12-03) — 사진·패널은 둥글게, 입력칸은 살짝 */
+  --r1: 8px;
+  --r2: 14px;
+  --r3: 20px;
   --wrap: 1240px;
   --gut: clamp(20px, 4.5vw, 48px);
   --sec: clamp(72px, 10vw, 136px);
