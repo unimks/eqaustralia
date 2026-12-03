@@ -1,11 +1,11 @@
 # EduQuest Australia
 > 서호주 퍼스의 글로벌 교육 프로그램 전문 기업. 한국 초·중·고 학생과 선생님을 위한 학생 스터디 투어, 현지 학교 교류, 교사 해외연수, 교육 체험, 맞춤형 교육 프로그램. Learning Beyond the Classroom.
 
-- 회사 소개: /#/about
-- 학생 스터디 투어(현지 학교 교류 포함): /#/students
-- 교사 연수: /#/teachers
-- 교육 체험: /#/experiences
-- 샘플 일정(초등학생 8일 · 교사 10일): /#/itineraries
-- 상담·견적 문의: /#/contact — info@eqaustralia.com.au · +61 416 471 983
+- 회사 소개: https://eqaustralia.com.au/about
+- 호주 알아보기: https://eqaustralia.com.au/destinations
+- 학생 스터디 투어(현지 학교 교류 포함): https://eqaustralia.com.au/students
+- 교사 연수: https://eqaustralia.com.au/teachers
+- 교육 체험: https://eqaustralia.com.au/experiences
+- 상담·견적 문의: https://eqaustralia.com.au/contact — info@eqaustralia.com.au · +61 416 471 983
 
 운영: Madang Group Pty Ltd (ABN 14 606 553 333), Perth, Western Australia.

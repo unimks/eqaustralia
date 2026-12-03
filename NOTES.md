@@ -33,3 +33,9 @@
 - 사장님 지시로 '기획부터 현지 운영까지' 아래 6번째 항목으로 추가. 기존 '현지 운영과 비상 대응'은 겹치지 않게 '현지 운영'으로 이름만 바꿈.
 - 확정된 안전관리 정책·보험 조건이 없어 내용은 "출발 전 함께 확인 / 일정 확정 때 함께 정리"로만 씀.
 - **확인 필요**: 실제 비상연락체계, 보험 종류·한도, 인솔 감독 비율이 정해지면 이 항목을 구체 문구로 바꿀 것.
+
+## 2026-12-03 정식 공개 준비 (사장님 승인)
+- 호스팅: VentraIP(cPanel). 업로드 파일 = dist/ 전체(.htaccess 포함) → public_html.
+- 도메인: Crazy Domains에 그대로. A 레코드(@, www)만 VentraIP 서버 IP로 변경. 구글 메일 MX(smtp.google.com)·google-site-verification TXT 는 건드리지 않음.
+- noindex·robots 차단·'시안' 고지 제거, canonical·og:image·JSON-LD url → https://eqaustralia.com.au, sitemap.xml 추가.
+- 공개 후 할 일: AutoSSL 확인, 문의 폼 FormSubmit 활성화 메일 클릭, Google Search Console에 sitemap 제출, og.jpg 초록 로고로 교체.

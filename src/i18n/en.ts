@@ -401,7 +401,6 @@ export const en: Site = {
   footer: {
     desc: 'Global education programmes in Perth, Western Australia: student study tours, local school exchange, teacher programmes and educational experiences.',
     company: 'Madang Group Pty Ltd · ABN 14 606 553 333 · Perth, Western Australia',
-    draft: 'This page is a preview before official launch.',
     photos: 'Photos: EduQuest Australia and Beyond Perth, Unsplash and Unsplash+ licence.',
   },
   common: { more: 'Learn more', back: 'Back to list', day: 'Day' },

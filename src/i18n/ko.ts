@@ -412,7 +412,6 @@ export const ko = {
   footer: {
     desc: '서호주 퍼스의 글로벌 교육 프로그램 전문 기업. 학생 스터디 투어, 현지 학교 교류, 교사 연수, 교육 체험.',
     company: 'Madang Group Pty Ltd · ABN 14 606 553 333 · 서호주 퍼스',
-    draft: '이 페이지는 아직 공식 오픈 전의 시안입니다.',
     photos: '사진: EduQuest Australia·Beyond Perth 자체 촬영, Unsplash·Unsplash+ 라이선스.',
   },
   common: { more: '자세히 보기', back: '목록으로', day: '일차' },

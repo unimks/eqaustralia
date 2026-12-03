@@ -23,7 +23,7 @@ export function Footer() {
       </div>
       <div className="wrap ft__bottom">
         <p>{t.footer.company}</p>
-        <p>{t.footer.photos} {t.footer.draft}</p>
+        <p>{t.footer.photos}</p>
         <p>© {new Date().getFullYear()} {t.brand.name}</p>
       </div>
     </footer>

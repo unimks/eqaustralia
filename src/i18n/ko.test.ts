@@ -14,4 +14,5 @@ it('쓰는 사진 파일이 전부 있다', () => {
   const imgs = [...all.matchAll(/\/img\/([a-z_]+)/g)].map((m) => m[1]);
   for (const k of new Set(imgs)) for (const w of [800, 1600]) expect(existsSync(`public/img/${k}-${w}.webp`), `${k}-${w}`).toBe(true);
 });
-it('색인 막힌 시안 고지가 하단에 있다', () => { expect(ko.footer.draft).toBeTruthy(); expect(readFileSync('index.html', 'utf8')).toContain('noindex'); });
+// 정식 공개(사장님 승인 2026-12-03): 검색 차단과 '시안' 고지를 뺀다
+it('정식 공개: noindex 없음, robots 허용, 대표 주소 eqaustralia.com.au', () => { const h = readFileSync('index.html', 'utf8'); expect(h).not.toContain('noindex'); expect(h).toContain('https://eqaustralia.com.au/'); expect(readFileSync('public/robots.txt', 'utf8')).not.toContain('Disallow: /'); expect(all).not.toContain('시안'); });
