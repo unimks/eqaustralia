@@ -1,10 +1,11 @@
 import { useT } from '../i18n';
-import { PageHero, Head, Photo, CtaBand } from '../components/Parts';
+import { PageHero, Head, Photo, CtaBand, src } from '../components/Parts';
 
 export function Students() {
   const { t, tours } = useT();
   const s = t.students;
   const tour = tours.students;
+  const th = t.home.themes;
   return (
     <>
       <PageHero {...s.hero} />
@@ -12,6 +13,24 @@ export function Students() {
         <div className="wrap">
           <Head h={s.gains.h} lead={tour.values.lead} />
           <div className="cols4">{tour.values.list.map((v) => <div key={v.k} className="col rv"><span className="steps__n">{v.k}</span><h3>{v.t}</h3><p>{v.d}</p></div>)}</div>
+        </div>
+      </section>
+      {/* 홈에서 옮겨 옴(사장님 2026-12-03) */}
+      <section className="sec">
+        <div className="wrap">
+          <Head h={th.h} lead={th.lead} center />
+          <ul className="tgrid">
+            {th.list.map((x) => (
+              <li key={x.en} className="tcard rv">
+                <a href="/experiences">
+                  <span className="tcard__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
+                  <span className="en" lang="en">{x.en}</span>
+                  <span className="tcard__h">{x.h}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="more rv"><a className="arrow" href="/experiences">{th.link}</a></p>
         </div>
       </section>
       <section className="sec sec--cream" id="exchange">

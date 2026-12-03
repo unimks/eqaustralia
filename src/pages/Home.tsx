@@ -97,24 +97,6 @@ export function Home() {
 
       <section className="sec">
         <div className="wrap">
-          <Head h={h.themes.h} lead={h.themes.lead} center />
-          <ul className="tgrid">
-            {h.themes.list.map((x) => (
-              <li key={x.en} className="tcard rv">
-                <a href="/experiences">
-                  <span className="tcard__img"><img src={src(x.img, 800)} alt={x.alt} loading="lazy" decoding="async" width="800" height="600" /></span>
-                  <span className="en" lang="en">{x.en}</span>
-                  <span className="tcard__h">{x.h}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <p className="more rv"><a className="arrow" href="/experiences">{h.themes.link}</a></p>
-        </div>
-      </section>
-
-      <section className="sec">
-        <div className="wrap">
           <Head h={h.approach.h} lead={h.approach.lead} center />
           <ol className="oqra">
             {h.approach.list.map((a, i) => (
