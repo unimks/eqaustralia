@@ -22,7 +22,7 @@ export const direction: {
   palette: {
     paper: { value: '#ffffff', basis: '화이트 — 기본 배경', from: 'user:2026-12-03 컬러 팔레트 지정' },
     yellow: { value: '#ffdc40', basis: '옐로우 — 메인 컬러(버튼·강조 영역)', from: 'user:2026-12-03 컬러 팔레트 지정' },
-    cream: { value: '#fff8dc', basis: '크림 — 보조 배경', from: 'user:2026-12-03 컬러 팔레트 지정' },
+    cream: { value: '#f3f0e6', basis: '웜 아이보리 — 보조 배경·맨 위 패널·Vision 상자(옅은 노랑 #FFF8DC 대신)', from: 'user:2026-12-03 색 변경 지시(스크린샷 오전 9.12.18)' },
     green: { value: '#245844', basis: '그린 — 포인트(영문 소제목·링크·강조)', from: 'user:2026-12-03 컬러 팔레트 지정' },
     ink: { value: '#263238', basis: '차콜 — 본문', from: 'user:2026-12-03 컬러 팔레트 지정' },
     'yellow-deep': { value: '#e6bf1a', basis: '옐로우 #FFDC40 을 어둡게 — 흰 바탕 위 작은 글머리표·선택 테두리가 보이도록', from: 'user:2026-12-03 컬러 팔레트 지정' },

@@ -1,7 +1,7 @@
 /* 색·글꼴은 data/direction.ts 와 같아야 한다(direction.test.ts). */
 :root {
   --paper: #ffffff;        /* 화이트 — 기본 배경 */
-  --cream: #fff8dc;        /* 크림 — 보조 배경 */
+  --cream: #f3f0e6;        /* 웜 아이보리 — 보조 배경(사장님 2026-12-03 변경) */
   --yellow: #ffdc40;       /* 옐로우 — 메인 컬러 */
   --yellow-deep: #e6bf1a;  /* 옐로우를 어둡게 — 작은 글머리표·선택 테두리용 */
   --green: #245844;        /* 그린 — 포인트(영문 소제목·링크·강조) */

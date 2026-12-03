@@ -40,7 +40,7 @@ it('그림자·그라데이션·알약 모서리를 쓰지 않는다(가이드�
 });
 
 it('사장님 팔레트 5색 그대로(2026-12-03)', () => {
-  expect(Object.fromEntries(['paper', 'yellow', 'cream', 'green', 'ink'].map((k) => [k, cssVar(k)]))).toEqual({ paper: '#ffffff', yellow: '#ffdc40', cream: '#fff8dc', green: '#245844', ink: '#263238' });
+  expect(Object.fromEntries(['paper', 'yellow', 'cream', 'green', 'ink'].map((k) => [k, cssVar(k)]))).toEqual({ paper: '#ffffff', yellow: '#ffdc40', cream: '#f3f0e6', green: '#245844', ink: '#263238' });
   const css = readFileSync(new URL('../styles/site.css', import.meta.url), 'utf8');
   expect(css).not.toMatch(/var\(--(blue|grey)\)/);
 });
