@@ -50,3 +50,7 @@
 ## 2026-12-04 페이지별 하단 노란 섹션 (사장님 승인)
 - 문구는 ko.ts / en.ts 의 `bands`(페이지별 영어 소제목·제목·설명·버튼·링크). 컴포넌트는 `<CtaBand page="..." />` 하나.
 - 학생·교사 페이지 버튼 → 샘플 일정, 나머지 → 문의. 문의 페이지는 버튼 없음. 테스트 src/i18n/bands.test.ts.
+
+## 2026-12-05 회사 소개 'EQA 현지 운영 및 지원 서비스' 소개글 교체
+- 사장님 새 원문 4문단으로 교체(ko.ts about.services.lead, 문단은 \n\n 로 나눔, About.tsx 가 문단별 <p> 로 그림). 영어(en.ts)는 그대로.
+- 올리는 방법(빠름): VIPcontrol → Web Hosting → eqaustralia.com.au → cPanel 로 들어간 뒤, 바뀐 파일만 UAPI Fileman/upload_files(overwrite=1)로 public_html·public_html/assets 에 올림.
