@@ -566,3 +566,6 @@ h2.h-regular { font-weight: 400; letter-spacing: -0.02em; }
 .wgrid__d { margin-top: 8px; font-size: 15px; line-height: 1.75; color: var(--t2); }
 @media (max-width: 960px) { .wgrid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .wgrid { grid-template-columns: 1fr; } }
+
+/* 회사 소개 서비스 소개글 여러 문단 (2026-12-05) */
+.svc__lead + .svc__lead { margin-top: 14px; }
